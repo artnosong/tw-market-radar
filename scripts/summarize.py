@@ -10,8 +10,9 @@
 import hashlib
 import json
 import os
+import re
 
-from common import DATA, load_json, log, now, save_json
+from common import DATA, _SSL_CTX, load_json, log, now, save_json
 
 CACHE = "ai_cache.json"
 
@@ -70,8 +71,9 @@ def _call_llm(prompt, timeout=60):
         base.rstrip("/") + "/chat/completions", data=body,
         headers={"Content-Type": "application/json",
                  "Authorization": "Bearer " + key})
-    raw = urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8")
+    raw = urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX).read().decode("utf-8")
     txt = json.loads(raw)["choices"][0]["message"]["content"].strip()
+    txt = re.sub(r"(?s)<think>.*?</think>", "", txt).strip()
     if txt.startswith("```"):
         txt = txt.strip("`")
         txt = txt[txt.find("{"):]

@@ -8,6 +8,7 @@ import json
 import logging
 import os
 import re
+import ssl
 import time
 import html as _html
 import urllib.request
@@ -18,8 +19,50 @@ from datetime import datetime, timedelta, timezone
 TZ = timezone(timedelta(hours=8))                      # 台灣時間
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
+
+
+def _load_dotenv(path=None):
+    """純標準庫讀取專案根目錄的 .env（系統環境變數優先，不覆蓋已存在的值）。"""
+    env_path = path or os.path.join(ROOT, ".env")
+    if not os.path.isfile(env_path):
+        return
+    try:
+        with io.open(env_path, encoding="utf-8") as f:
+            for raw in f:
+                line = raw.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                if line.startswith("export "):
+                    line = line[7:].strip()
+                k, v = line.split("=", 1)
+                k, v = k.strip(), v.strip()
+                if not k:
+                    continue
+                if len(v) >= 2 and v[0] == v[-1] and v[0] in ("'", '"'):
+                    v = v[1:-1]
+                elif " #" in v:
+                    v = v.split(" #", 1)[0].strip()
+                os.environ.setdefault(k, v)
+    except OSError:
+        pass
+
+
+_load_dotenv()
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+
+
+def _ssl_context():
+    """建立 SSL context：保留完整憑證與主機名稱驗證，僅移除 Python 3.13 預設的
+    VERIFY_X509_STRICT，避免台灣證交所／櫃買中心憑證因缺少 Subject Key Identifier 被拒。
+    """
+    ctx = ssl.create_default_context()
+    if hasattr(ssl, "VERIFY_X509_STRICT"):
+        ctx.verify_flags &= ~ssl.VERIFY_X509_STRICT
+    return ctx
+
+
+_SSL_CTX = _ssl_context()
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 log = logging.getLogger("radar")
@@ -43,7 +86,7 @@ def fetch(url, timeout=25, retry=2, backoff=2.0):
     for i in range(retry + 1):
         try:
             req = urllib.request.Request(url, headers=UA)
-            return urllib.request.urlopen(req, timeout=timeout).read()
+            return urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX).read()
         except Exception as e:                      # noqa: BLE001 - 來源千奇百怪
             last = e
             if i < retry:
