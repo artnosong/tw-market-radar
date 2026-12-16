@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:30:28.683853+08:00",
+  "generated_at": "2026-12-16T22:53:46.893800+08:00",
   "window_hours": 72,
-  "market_summary": "過去 72 小時，討論度最高的是 金融（96 分，加速 +410%）。注意力正在流向：金融、晶圓代工、機器人。",
-  "ai_enabled": false,
+  "market_summary": "過去 72 小時，討論度最高的是 金融（96 分，加速 +456%）。注意力正在流向：金融、晶圓代工、機器人。",
+  "ai_enabled": true,
   "signals_missing": [],
   "config": {
     "auto_update": true,
@@ -10,9 +10,9 @@
     "repo": "artnosong/tw-market-radar"
   },
   "counts": {
-    "raw": 3255,
-    "in_window": 2659,
-    "events": 2247,
+    "raw": 3256,
+    "in_window": 2663,
+    "events": 2251,
     "quotes": 1380
   },
   "industries": [
@@ -22,11 +22,11 @@
       "name": "金融",
       "group": "傳產",
       "heat_score": 95.9,
-      "acceleration": 410.3,
-      "news_count": 14,
+      "acceleration": 455.6,
+      "news_count": 13,
       "social_mentions": 1,
       "official_events": 17,
-      "event_count": 105,
+      "event_count": 102,
       "market_move": 2.16,
       "coverage": 100,
       "trend": "rising",
@@ -38,17 +38,22 @@
         "official": 100.0,
         "market": 17.7
       },
-      "summary": "金融 熱度分數 96，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "金融業近期焦點集中在金控獲利與整併：中信金合併安泰銀、總資產逾8.1兆，13家金控前11月累計獲利逼近6,907億元且富邦金居冠。同時股市因AI疑慮重挫逾9%，壽險業承壓，6大壽險11月合計虧損52億元，11月獲利年減逾六成，但股票處分利益仍支撐配息。",
       "why_hot": [
-        "過去 72 小時聚出 105 個相關事件，其中綜合媒體報導 14 則",
-        "最近 24 小時的報導量比前兩天平均高出 410%",
-        "有 17 筆官方重大訊息／月營收變動落在這個產業"
+        "中信金安泰銀合併案成為市場焦點",
+        "13家金控11月獲利與前11月累計6907億元",
+        "股市震盪使壽險股承壓、獲利年減逾六成"
       ],
       "key_events": [
-        "3167 大量｜係因本公司有價證券於集中交易市場達公布注意交易資訊標 準，故公布相關財務業務等重大訊息，以利投資人區別瞭解"
+        "快訊／中信金安泰銀合併！總資產逾8.1兆 分行達210家",
+        "13家金控前11月賺6907億！富邦金居冠",
+        "股市巨震壽險承壓！13家金控11月獲利月減36% 前11月仍大賺6907億元",
+        "AI疑慮衝擊台股下跌逾9% 6大壽險11月合計虧52億元",
+        "金控11月獲利一次看》股市震盪拖累、13家獲利年減逾6成 今年累計仍賺6,907億",
+        "2881 富邦金｜公告本公司暨主要子公司115年11月合併自結損益"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.6,
       "stocks": [
         {
           "code": "2881",
@@ -73,7 +78,7 @@
         {
           "code": "2884",
           "name": "玉山金",
-          "highlighted": true
+          "highlighted": false
         }
       ],
       "events": [
@@ -159,6 +164,22 @@
           ]
         },
         {
+          "id": "797cb25502f0adf3",
+          "title": "TWA00 加權指數- 13金控前11月賺6907億！富邦金居冠- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6a2ZCajJIbFBITVMwSTZSWlllbmJnZkNCY0t2UUR0UGpxQkY0LWxhMzhsXzJqc2lnUExWeGpXcE5qWGVvNGdPa1dMOUl6aG5uSWcyTVBCSS0?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T08:05:00+08:00",
+          "industries": [
+            "finance"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "adab69738b5640fa",
           "title": "討論牆 | 股市巨震壽險承壓！13家金控11月獲利月減36% 前11月仍大賺6907億元 - LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43Y3g5NkY3MlBTRmtnTS1XTERtOW95WUdtSmZtd3NrdUxpdnNhSVhhRlZNdjRvWE11d05VX1VocjRkMjBJRVgxN0lQNy1yaDhQSFNaMk9LbVFQeW5PdlFqdERDc0I?oc=5",
@@ -190,22 +211,6 @@
           "source_types": [
             "news"
           ]
-        },
-        {
-          "id": "2cda24f7e4656a56",
-          "title": "金控11月獲利一次看》股市震盪拖累、13家獲利年減逾6成 今年累計仍賺6,907億 - Newtalk新聞",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtQ2kyZ2dJSEZ5cmxCNmhBc2h3ZDk2Yy1hUG5ZTm5rVm13b3N1ZEZNMFBYZTNBWXlLVTY4WUFmM04yN2E0Ti02T1hzandiNF9keV9iajB0N1VjU28?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-15T21:23:29+08:00",
-          "industries": [
-            "finance"
-          ],
-          "source_types": [
-            "news"
-          ]
         }
       ]
     },
@@ -214,8 +219,8 @@
       "id": "foundry",
       "name": "晶圓代工",
       "group": "半導體",
-      "heat_score": 53.4,
-      "acceleration": 262.2,
+      "heat_score": 54.1,
+      "acceleration": 242.1,
       "news_count": 11,
       "social_mentions": 0,
       "official_events": 6,
@@ -224,24 +229,26 @@
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 91.8,
+        "news_volume": 94.2,
         "news_accel": 100.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 37.2,
         "market": 43.2
       },
-      "summary": "晶圓代工 熱度分數 53，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "晶圓代工近72小時聚焦台積電德州建廠，2奈米製程布局海外，最先進製程仍留在台灣。台積電月營收年增63.5%，聯電則通過1389億元建置產能預算。",
       "why_hot": [
-        "過去 72 小時聚出 92 個相關事件，其中綜合媒體報導 11 則",
-        "最近 24 小時的報導量比前兩天平均高出 262%",
-        "有 6 筆官方重大訊息／月營收變動落在這個產業"
+        "台積電德州廠拍板，投入226億美元",
+        "台積電月營收年增63.5%",
+        "聯電通過1389億元建置產能預算"
       ],
       "key_events": [
-        "2330 台積電｜月營收年增 +63.5%"
+        "台積電德州廠拍板！ 226億美元鎖定2奈米製程",
+        "2330 台積電｜月營收年增 +63.5%",
+        "聯電通過1389億元預算 供建置產能"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.9,
       "stocks": [
         {
           "code": "2330",
@@ -256,12 +263,12 @@
         {
           "code": "5347",
           "name": "世界",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "6770",
           "name": "力積電",
-          "highlighted": true
+          "highlighted": false
         }
       ],
       "events": [
@@ -298,23 +305,6 @@
           "published_at": "2026-12-16T19:47:19+08:00",
           "industries": [
             "foundry"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "9623cc585301268e",
-          "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-16T19:45:40+08:00",
-          "industries": [
-            "foundry",
-            "quantum"
           ],
           "source_types": [
             "news"
@@ -387,6 +377,23 @@
           ]
         },
         {
+          "id": "9623cc585301268e",
+          "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T19:45:40+08:00",
+          "industries": [
+            "foundry",
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "04dae721572e4b38",
           "title": "國醫大攜手藥技中心與強生製藥 打造先進製藥雙基地 強化國家藥物韌性 - 台灣民眾電子報",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTHU0QlNZYW9maXFab19zREJ0Y0wwRnhGTk56QkhOUlN2dXFaU2hhczRqMVZPVnNOd3Ata0NZbnd1NXU4R0JTOQ?oc=5",
@@ -409,8 +416,8 @@
       "id": "robotics",
       "name": "機器人",
       "group": "新應用",
-      "heat_score": 52.8,
-      "acceleration": 2077.8,
+      "heat_score": 53.5,
+      "acceleration": 2642.9,
       "news_count": 9,
       "social_mentions": 0,
       "official_events": 9,
@@ -419,34 +426,38 @@
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 85.0,
+        "news_volume": 87.3,
         "news_accel": 100.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 60.9,
         "market": 24.9
       },
-      "summary": "機器人 熱度分數 53，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "機器人與實體AI題材熱度升高，ETF新聞顯示物理AI、算力領升，機器人ETF升3%。和椿攜手安格、晶翔打造250坪機器人數據採集中心，能率布局機器人供應鏈，直得月營收年增39.8%。",
       "why_hot": [
-        "過去 72 小時聚出 95 個相關事件，其中綜合媒體報導 9 則",
-        "最近 24 小時的報導量比前兩天平均高出 2078%",
-        "有 9 筆官方重大訊息／月營收變動落在這個產業"
+        "物理AI、算力領升，機器人ETF升3%",
+        "和椿聯手安格、晶翔打造250坪數據採集中心",
+        "君帆開發液壓系統機器人，能率布局供應鏈"
       ],
       "key_events": [
-        "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、"
+        "和椿250坪機器人數據採集中心試營運！攜晶翔、安格，機器人先訓練驗收再進廠",
+        "能率布局機器人供應鏈，明年營收、毛利率拚雙升",
+        "君帆：半導體製程產品看佳開發液壓系統機器人",
+        "1597 直得｜月營收年增 +39.8%",
+        "人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.82,
       "stocks": [
         {
           "code": "1590",
           "name": "亞德客-KY",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2049",
           "name": "上銀",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "1597",
@@ -456,32 +467,15 @@
         {
           "code": "2308",
           "name": "台達電",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3583",
           "name": "辛耘",
-          "highlighted": true
+          "highlighted": false
         }
       ],
       "events": [
-        {
-          "id": "b930219ac1d98dba",
-          "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 5,
-          "published_at": "2026-12-16T15:58:35+08:00",
-          "industries": [
-            "robotics",
-            "semi-equip"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
         {
           "id": "6c8d1507c0f73a0b",
           "title": "3576 聯合再生｜月營收年增 +59.1%",
@@ -503,6 +497,23 @@
           ]
         },
         {
+          "id": "b930219ac1d98dba",
+          "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 4,
+          "published_at": "2026-12-16T15:58:35+08:00",
+          "industries": [
+            "robotics",
+            "semi-equip"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "4d5741b97f84ac6e",
           "title": "6684 安格- 安格搶進人形機器人市場攜手和椿攻AI 視覺商機- 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qQXdYUXF0RWlTRHRoWFgxQVE3TmZwX1ZaLWNOdkZFaENwaGJXdzRvSFRkdVNCcVZBQW0ta01qSUhNM21fa0Q4LXJlZHJtZVBSc1YwLUVENHo?oc=5",
@@ -519,14 +530,14 @@
           ]
         },
         {
-          "id": "efe62a71d53fbf37",
-          "title": "討論牆 | 人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ0M1MDZwLVdkWG5TS0w1cGpYb09Iczk2NEluWHdCd2VhT0U0UkJBaHVZQm1JMHo0MWNYSEc4Qk9WOEZRejNqMjkzTml5ODlXNDlDdkd6bFlZai1wQWxGSlNRbjA?oc=5",
+          "id": "8b859dcfb3192387",
+          "title": "和椿250坪機器人數據採集中心試營運！攜晶翔、安格，機器人先訓練驗收再進廠 | 魏鑫陽 | 財經 - 風傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tS0dZSGNPRTc1bkxPam9mWF93ZTJhWWVoaTVvSTRxLWt3U19YX0RoSWVHLVFIUnJPWlpYV09kQnRtellqQ3BXbkx3amdCZw?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 3,
-          "published_at": "2026-12-16T16:56:43+08:00",
+          "count": 2,
+          "published_at": "2026-12-16T22:32:00+08:00",
           "industries": [
             "robotics"
           ],
@@ -552,38 +563,6 @@
           ]
         },
         {
-          "id": "4b1dc51b161386f0",
-          "title": "和椿建置機器人數據採集中心助機器人台廠落地- 財經新聞 - PChome Online 新聞",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHplQUNqRDVCak9qcDB0RUZSVHRORm1obFhoS1V0b1hYVmV0TWFoMjFxTXRPN1FaNXJuUmxUVDFRODJTOXE4OTFYaXVNVl8yN0pjdFVrWWdTSG4tS0UxVEhfV1VYd0JNTEFCeGxuQmx0aTIwM3dKTk1EQ2gzcHhHM2c3b240QQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T20:16:38+08:00",
-          "industries": [
-            "robotics"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "6478c8abbd7a0d67",
-          "title": "JAM Project 以演唱《超級機器人大戰》系列 41 首原創主題曲偉業獲金氏世界紀錄認證- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aMjl2UFlwbFVldlRzdUFNUHJPRnhuT2hGZHpad3JLOHJnZ2RLaGxvQWg1OFh0VkxJWVZBcFRrcHBQZEJxTjRqajUxMEl6a1B6dTBJOUZFelo?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T18:02:38+08:00",
-          "industries": [
-            "robotics"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
           "id": "777afd22b542c7d9",
           "title": "12年燒40億美元 交車不到 20 輛！法拉第未來宣布退出電動車製造 - 自由電子報汽車頻道",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KMTNsOTBZcHU3QmVHX2lJNnVRbkxBR2daNjFDMF9MMlgtZDRJMzBFNkU3ZkN4OGVjX3J3ZkUyVVZtYmpwQjRIRXhB?oc=5",
@@ -599,193 +578,35 @@
           "source_types": [
             "news"
           ]
-        }
-      ]
-    },
-    {
-      "rank": 4,
-      "id": "quantum",
-      "name": "量子運算",
-      "group": "新應用",
-      "heat_score": 47.8,
-      "acceleration": 383.9,
-      "news_count": 5,
-      "social_mentions": 0,
-      "official_events": 11,
-      "event_count": 100,
-      "market_move": 1.94,
-      "coverage": 100,
-      "trend": "rising",
-      "parts": {
-        "news_volume": 66.2,
-        "news_accel": 100.0,
-        "social_volume": 0.0,
-        "social_accel": 0.0,
-        "official": 73.0,
-        "market": 12.4
-      },
-      "summary": "量子運算 熱度分數 48，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
-      "why_hot": [
-        "過去 72 小時聚出 100 個相關事件，其中綜合媒體報導 5 則",
-        "最近 24 小時的報導量比前兩天平均高出 384%",
-        "有 11 筆官方重大訊息／月營收變動落在這個產業"
-      ],
-      "key_events": [
-        "3231 緯創｜月營收年增 +99.9%"
-      ],
-      "ai_generated": false,
-      "confidence": 0.0,
-      "stocks": [
-        {
-          "code": "2330",
-          "name": "台積電",
-          "highlighted": true
         },
         {
-          "code": "2317",
-          "name": "鴻海",
-          "highlighted": true
-        },
-        {
-          "code": "6187",
-          "name": "萬潤",
-          "highlighted": true
-        }
-      ],
-      "events": [
-        {
-          "id": "f8d0694245bec8f5",
-          "title": "3231 緯創｜月營收年增 +99.9%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3231&t=rev",
-          "sources": [
-            "證交所·月營收"
-          ],
-          "count": 6,
-          "published_at": "2026-12-15T00:00:00+08:00",
-          "industries": [
-            "ai-server",
-            "cooling",
-            "gpu",
-            "quantum"
-          ],
-          "source_types": [
-            "official"
-          ]
-        },
-        {
-          "id": "cdc772d6040016cc",
-          "title": "2330 台積電｜月營收年增 +63.5%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2330&t=rev",
-          "sources": [
-            "證交所·月營收"
-          ],
-          "count": 4,
-          "published_at": "2026-12-15T00:00:00+08:00",
-          "industries": [
-            "adv-packaging",
-            "atp",
-            "cowos",
-            "foundry",
-            "gpu",
-            "hbm",
-            "quantum"
-          ],
-          "source_types": [
-            "official"
-          ]
-        },
-        {
-          "id": "9623cc585301268e",
-          "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
+          "id": "86b79bb118168475",
+          "title": "和椿打造250坪機器人數據採集中心！攜安格、晶翔機電搶商機 - 壹蘋新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcW5ucVVYSk5KUms4VXZ4cUJ6blpNNzFUYXR3S0RwblNCRzJxX053czN6ck9ZRDNtOW5UYk90ckxlRmwwLTRnVWZjTHlJVVJrWHVHNzExUXFudGkwUExUYUhybEt5ZFVuWmRhYkhBems5NFlRdVFlR2JudXN6cTRpYzBR?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 3,
-          "published_at": "2026-12-16T19:45:40+08:00",
+          "count": 2,
+          "published_at": "2026-12-16T17:18:00+08:00",
           "industries": [
-            "foundry",
-            "quantum"
+            "robotics"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "0bfcbe04cda33111",
-          "title": "Silo Pharma旗下QwikAgents與Scryptin簽署後量子密碼學協議 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GY0FSU3VQMXFpVHhsaXZ5bVFua0JqOWRHSzJZSklhQkJzWkt6NUVwME5zRnZITzRHYlJELWpGaGYzVHYyb3kxaERQRHBpZ00yb08zTzFzVmw1RWtDSTl6Y1d5OVYyVHZlV1pzZHhubGM?oc=5",
+          "id": "6795dc66d91e84f8",
+          "title": "能率布局機器人供應鏈，明年營收、毛利率拚雙升- 新聞 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHBwMUU1a3lZSXVBZEY2SFRqQkJoWHd4OWdFWnZNY2x5Q2lTMEdYMGtIZkotUGowczd6VFFDelA4QkFKZmtFdm9mTkpLSHdlNU1icmJKTzdjOURNUzlpUnY0QVFmQ0IwMVBGMlIxWmF4MzJ6VFhsM1laMkE2TUNCREk3c3A5NDVrSm5UYkxaQTZJUQ?oc=5",
           "sources": [
-            "Google News"
+            "Google News",
+            "MoneyDJ"
           ],
           "count": 2,
-          "published_at": "2026-12-16T21:38:13+08:00",
+          "published_at": "2026-12-16T17:10:00+08:00",
           "industries": [
-            "quantum"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "f1b16d7a36e6fb1e",
-          "title": "台日經濟架構協議正式簽署 半導體、AI、量子等列入優先合作項目 - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPaXdyblplcFl2SFVpQ1ZVYkI2bHQxazFLVE9RR3piamNsYTkxNDY0MUplckl5WlBLWjViR0RJNXBPOXJsbVRTR1RHbTNPRUYzSzFSTmJmdUpFcmJlREh4TjJyaUdST0xucnBNLUJaU0s5YkFOanhJOC1wcldPbHNwb21hN09OZjZoNXpCRU9DNHFwQy16VkV5U0dlcnV0NDEzMVowakxuUUVzYk0zRmVxdTlISW5uUzdYRV9yS1pnWnFXcWFWbzl6dlJIazdMOC02R1l1Y3o1bC03enIwTDFuRjRwNXJubEZTZF9hV3ZNbVBsc0lTcjdYNlhUQ09PNUJFVkgyU1ZWNVhxVUl1aTBTMHF4eUVYbktBYnMwWjRwbHpKQmtRQjdMS0ZtUkZycjEtY2pkQnhlblZKeWowOWFab3Y0cVY4R1FnR3VEU1paNWlqMlYwSTdlSXlHenJ0YkRfQXZOMWJlX21EVVh4WTBCNE00X2xhVi1BbVoweDZ2Tkd1N3Q5alJlYjdDc3NWNld6d0YzSmsxZ2E?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T17:33:00+08:00",
-          "industries": [
-            "quantum"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "fab2f7a306fd9a99",
-          "title": "國儀公司(688828.SH)：量子測量設備成本已呈持續下降趨勢 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NOE44RnFpUGVDdUtlQW9GMWlWOGhjRXNzODFqV1JscnlBWEc1aHhlWEN6Zk44LV9WX01fbGtuaW0yNUtzNm85Zy1IM1ZIbW5oWWdqUFhRTU1XLWd1Yjk4Y1A0dVJQQkNsNVE?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T16:31:24+08:00",
-          "industries": [
-            "quantum"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "873f566d8eaed191",
-          "title": "公司問答丨太極股份：目前未涉及量子安全相關業務 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pZGVKbHpPLVhBR0NLUmRSMDEyOTdMWjhnWlpxa3NuQ1RCYnNvMHFHYm91UHZSMEtjSG5uVlVFR2RHS2NJajRiVmRQMHQwYm9zd2JNNUhScTRQYzd5TjZNWE9UdEZjQjhxenc?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T15:24:12+08:00",
-          "industries": [
-            "quantum"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "4ae86df836b78264",
-          "title": "Quantum Space (QSPC)資產負債表歷史明細 | 財務報表 - CMoney 美股股市 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NGRyRm1YUi05WDFXckhMOVZQTFRKY0pjazdnbHRJbnVNb1VpeXdYcFJ6ampjTkszV0ZSZlp0SnIzRVFMN2lSUXJ2aHpsbGRyUWR0eWZ3?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T12:58:54+08:00",
-          "industries": [
-            "quantum"
+            "robotics"
           ],
           "source_types": [
             "news"
@@ -794,63 +615,66 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "optical",
       "name": "光通訊",
       "group": "通訊",
-      "heat_score": 47.6,
-      "acceleration": 179.1,
+      "heat_score": 50.1,
+      "acceleration": 212.2,
       "news_count": 12,
       "social_mentions": 0,
       "official_events": 3,
-      "event_count": 93,
+      "event_count": 94,
       "market_move": 2.21,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 94.7,
-        "news_accel": 91.4,
+        "news_volume": 97.2,
+        "news_accel": 100.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 0.0,
         "market": 18.8
       },
-      "summary": "光通訊 熱度分數 48，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "近期光通訊產業聚焦CPO與矽光子布局，雷射光源、檢測服務及量產交付成為主要進展。台鋼集團跨界合作布局AI光通訊，新產線預計2028年放量，市場討論度明顯升高。",
       "why_hot": [
-        "過去 72 小時聚出 93 個相關事件，其中綜合媒體報導 12 則",
-        "最近 24 小時的報導量比前兩天平均高出 179%",
-        "有 3 筆官方重大訊息／月營收變動落在這個產業"
+        "CPO量產與批量交付題材升溫",
+        "矽光子檢測及光源新品接連推出",
+        "AI光通訊新產線布局加速"
       ],
       "key_events": [
-        "閎康攜是德科技建矽光子完整服務鏈 - 經濟日報"
+        "光焱推Insertion 3雷射光源新品 擴大矽光子檢測布局",
+        "天孚通信(300394.SZ)：公司CPO配套產品已進入批量交付階段，客户需求較為明確",
+        "台鋼跨AI光通訊市場看好主權AI 新產線2028年放量",
+        "聯手搶攻矽光子！成大與聯電深化產學合作"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.9,
       "stocks": [
         {
           "code": "3363",
           "name": "上詮",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "4979",
           "name": "華星光",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "4977",
           "name": "眾達-KY",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "6869",
           "name": "雷科",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3234",
           "name": "光環",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "8054",
@@ -860,29 +684,13 @@
       ],
       "events": [
         {
-          "id": "fd5a8410649f533a",
-          "title": "閎康攜是德科技建矽光子完整服務鏈 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlpUQU40STFHdmNhY3dZbzlXbDFuQ3NJbEZ1MzB5b2FzRzBnWFdIR3ZCSzJLWFU4YXFyXzVvS01mOXZIWUQ1bGVhNVREMS1aY3cwc3g5djVQcW9hRElJRGVBckRSQ3FkN0JaS2UxZFlQQnpjZ3pQaXVNaTloR0dIeNIBX0FVX3lxTE1ia1FfUmtrYzJaYkczamEyRFFUbFJ1aFFMVU1CVDRtNTVuUW84WXFuRWxXWDMwTlJSSS1tV2NUMFFrSnZIMFpYUjVJQndjMU1LNVRGd0thTWI0SThJSUZJ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 4,
-          "published_at": "2026-12-14T15:59:06+08:00",
-          "industries": [
-            "optical"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
           "id": "2bbb639d4ac2f3c1",
           "title": "光焱推Insertion 3雷射光源新品 擴大矽光子檢測布局 - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wZnFWazVLNzhCQ2dnSWxXQ1NNaERLcG11WXk1RjBjSDVNNTNFcWFXUm44LVZGTHdqQV9JRk1idGI1dHM5M18tWHRsVWN4MWZtM012OEdoOTRNeVc1bFAw0gFkQVVfeXFMTkQwa3lnQkZxYV9sN1lzMnNtYlphNkRjSHdqOC1NQUxwUGtiX0JkdjdOUzNrMzVOeVNfa1V0WG92aUVfSm1MMkVudmZkMnlHT1lwUktINFFtUEEyQ0VYck9wbm9fMg?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 3,
+          "count": 4,
           "published_at": "2026-12-15T14:50:30+08:00",
           "industries": [
             "optical"
@@ -892,14 +700,47 @@
           ]
         },
         {
-          "id": "115fc32519965e5c",
-          "title": "台鋼集團AI光通訊生態系發表會 搶攻企業主權AI (圖) - Yahoo新聞",
-          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOcldJRDlFa3l2VFhFR1Btd0thdHFtNV9mbERQTV9qUG5Qa0RlSS0ydUhURXpVc2laY2g5djNoakUxSTd2WDhZZWZjTGQxaXhUUUhGc3VRb1ktek5UWndXdDBmZkoyZWUxN29CSUZZcGVzUXRQT1RMQWJ2WE5yZFlDdVVFX3M1c2pBeks1UTNmX1VPeVlKTV9RMWlSVERFWHBnRGdocWhqS3RJSHBWOXdXZEJHMzdIVkJPLWVMSWItRVItUnV5VllqVDFTS29BaU4yRUd3ZTIwbXlkOHlEUV91ZFQ4NWdXZ0lCRllab1BrZnN5Q1lZY1A1YXROR0FLa3pxSkwwWUwxMFUzV1lkNExYWGZzYi1IWHlIV1piX2gxQWItMnVUWTR3MHBfbzk1ZURuVzYxMXRMTkVaejZUMDhrQjhvd1VnNzVUWGQ4?oc=5",
+          "id": "724d7a9912af4ead",
+          "title": "閎康攜手是德科技深化矽光子布局 建構完整服務鏈 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3UW9XbUdZWWhjdV93dkVGVE9TckZMaUFJUWVFclc5bldMVG5lWTZFZ3c4UUZ4SnQ1T3pQbmtwdjZIOHdDOTRESlU5Tmp5NVN3TlhwUW9pUm9Ea3FCSjZV0gFkQVVfeXFMTjRRNHEtZU9JMWlnYUF3dnRIaDJyYkh5Ni1LQ1U5TlFPQ21MTkhJTWJvU1llSEZ1eDUzdEhQLUR6Zjg1eWFDMXlPNWVFUGxtTWx2QTk5S3lJOV95RHkwTDM4akJqVA?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-14T11:40:29+08:00",
+          "industries": [
+            "optical"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "49d503ff204a10fe",
+          "title": "天孚通信(300394.SZ)：公司CPO配套產品已進入批量交付階段，客户需求較為明確 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vSkcyUHplVENNa0tQZDNxYjh4a2JwenBfS0VkeThsWFNsTGxlWl9teVpWY29OTThHcF9CdlBvdU5FVXppY3RLQmZjUnlaTW4talZpalNtMGh5R01FZnVYbTB5cnhXaFpzUUE?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T22:06:21+08:00",
+          "published_at": "2026-12-16T22:19:09+08:00",
+          "industries": [
+            "optical"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "084671b798d27c5b",
+          "title": "台鋼跨AI光通訊市場看好主權AI 新產線2028年放量",
+          "url": "https://money.udn.com/money/story/5612/9944679",
+          "sources": [
+            "Google News",
+            "經濟日報"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T22:00:45+08:00",
           "industries": [
             "optical"
           ],
@@ -958,32 +799,211 @@
           ]
         },
         {
-          "id": "9b8fa7fc3185cdcd",
-          "title": "光焱科技發表Insertion 3雷射測試光源系列！矽光子檢測版圖延伸，CPO市場估2030年逾390億美元！ - JUKSY 街星",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MamhLMDFodnhHZjFNNlNUWlpKWkVIN3cxVzlQZHNoQmtld3paQ0g2cDBmbFN0c0ZXcjV6WUZPdG43WjkzMUVoV1VEM0w?oc=5",
+          "id": "6dbbf4af8a7e8347",
+          "title": "鋼鐵大亨攻AI光通訊商機！謝裕民集結台鋼集團5家上市櫃公司喊：已入賽道「極速狂奔」 - 鏡報",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03bXZPVzROcWdTRGpyRnRhUllBNVV5amhZcGpXOS1FRXMtX0F4a0pSdmpYRTd5MHNLSGdWUmVHcmJSWnlhTV95ZnJqYm13eUs5cFY0?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T10:00:29+08:00",
+          "published_at": "2026-12-16T15:49:00+08:00",
           "industries": [
             "optical"
           ],
           "source_types": [
             "news"
           ]
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "quantum",
+      "name": "量子運算",
+      "group": "新應用",
+      "heat_score": 48.3,
+      "acceleration": 364.5,
+      "news_count": 5,
+      "social_mentions": 0,
+      "official_events": 11,
+      "event_count": 99,
+      "market_move": 1.94,
+      "coverage": 100,
+      "trend": "rising",
+      "parts": {
+        "news_volume": 67.9,
+        "news_accel": 100.0,
+        "social_volume": 0.0,
+        "social_accel": 0.0,
+        "official": 73.0,
+        "market": 12.4
+      },
+      "summary": "近 72 小時量子科技焦點集中於抗量子密碼、出口管制、量子測量成本下降，以及 IBM 投入量子電腦新賽道。台積電與緯創月營收年增，台日簽署經濟架構協議並將半導體、AI、量子列為優先合作項目。",
+      "why_hot": [
+        "抗量子密碼與測試網消息密集",
+        "美國擴大量子科技及晶片出口管制",
+        "台日將量子列入優先合作項目"
+      ],
+      "key_events": [
+        "台日經濟架構協議正式簽署 半導體、AI、量子等列入優先合作項目",
+        "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度",
+        "國儀公司(688828.SH)：量子測量設備成本已呈持續下降趨勢",
+        "Conflux：后量子专用测试网已上线，预计明年1月向社区开放",
+        "IBM攻量子電腦新賽道拚重返榮耀| 經濟日報 - LINE TODAY"
+      ],
+      "ai_generated": true,
+      "confidence": 0.84,
+      "stocks": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "highlighted": false
         },
         {
-          "id": "aa8b0c71d935c386",
-          "title": "盤中速報 - 櫃買市場加權指數下跌-8.46點至272.31點，跌幅3.01%",
-          "url": "https://news.cnyes.com/news/id/6694831",
+          "code": "2317",
+          "name": "鴻海",
+          "highlighted": false
+        },
+        {
+          "code": "6187",
+          "name": "萬潤",
+          "highlighted": false
+        }
+      ],
+      "events": [
+        {
+          "id": "f8d0694245bec8f5",
+          "title": "3231 緯創｜月營收年增 +99.9%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3231&t=rev",
           "sources": [
-            "鉅亨網·台股"
+            "證交所·月營收"
+          ],
+          "count": 6,
+          "published_at": "2026-12-15T00:00:00+08:00",
+          "industries": [
+            "ai-server",
+            "cooling",
+            "gpu",
+            "quantum"
+          ],
+          "source_types": [
+            "official"
+          ]
+        },
+        {
+          "id": "cdc772d6040016cc",
+          "title": "2330 台積電｜月營收年增 +63.5%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2330&t=rev",
+          "sources": [
+            "證交所·月營收"
+          ],
+          "count": 4,
+          "published_at": "2026-12-15T00:00:00+08:00",
+          "industries": [
+            "adv-packaging",
+            "atp",
+            "cowos",
+            "foundry",
+            "gpu",
+            "hbm",
+            "quantum"
+          ],
+          "source_types": [
+            "official"
+          ]
+        },
+        {
+          "id": "4ae86df836b78264",
+          "title": "Quantum Space (QSPC)資產負債表歷史明細 | 財務報表 - CMoney 美股股市 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NGRyRm1YUi05WDFXckhMOVZQTFRKY0pjazdnbHRJbnVNb1VpeXdYcFJ6ampjTkszV0ZSZlp0SnIzRVFMN2lSUXJ2aHpsbGRyUWR0eWZ3?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-16T12:58:54+08:00",
+          "industries": [
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "0bfcbe04cda33111",
+          "title": "Silo Pharma旗下QwikAgents與Scryptin簽署後量子密碼學協議 作者 Investing.com - Investing.com 香港 - 股市報價& 財經新聞",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GY0FSU3VQMXFpVHhsaXZ5bVFua0JqOWRHSzJZSklhQkJzWkt6NUVwME5zRnZITzRHYlJELWpGaGYzVHYyb3kxaERQRHBpZ00yb08zTzFzVmw1RWtDSTl6Y1d5OVYyVHZlV1pzZHhubGM?oc=5",
+          "sources": [
+            "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T09:08:06+08:00",
+          "published_at": "2026-12-16T21:38:13+08:00",
           "industries": [
-            "optical"
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "9623cc585301268e",
+          "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T19:45:40+08:00",
+          "industries": [
+            "foundry",
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "f1b16d7a36e6fb1e",
+          "title": "台日經濟架構協議正式簽署 半導體、AI、量子等列入優先合作項目 - Yahoo新聞",
+          "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPaXdyblplcFl2SFVpQ1ZVYkI2bHQxazFLVE9RR3piamNsYTkxNDY0MUplckl5WlBLWjViR0RJNXBPOXJsbVRTR1RHbTNPRUYzSzFSTmJmdUpFcmJlREh4TjJyaUdST0xucnBNLUJaU0s5YkFOanhJOC1wcldPbHNwb21hN09OZjZoNXpCRU9DNHFwQy16VkV5U0dlcnV0NDEzMVowakxuUUVzYk0zRmVxdTlISW5uUzdYRV9yS1pnWnFXcWFWbzl6dlJIazdMOC02R1l1Y3o1bC03enIwTDFuRjRwNXJubEZTZF9hV3ZNbVBsc0lTcjdYNlhUQ09PNUJFVkgyU1ZWNVhxVUl1aTBTMHF4eUVYbktBYnMwWjRwbHpKQmtRQjdMS0ZtUkZycjEtY2pkQnhlblZKeWowOWFab3Y0cVY4R1FnR3VEU1paNWlqMlYwSTdlSXlHenJ0YkRfQXZOMWJlX21EVVh4WTBCNE00X2xhVi1BbVoweDZ2Tkd1N3Q5alJlYjdDc3NWNld6d0YzSmsxZ2E?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T17:33:00+08:00",
+          "industries": [
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "fab2f7a306fd9a99",
+          "title": "國儀公司(688828.SH)：量子測量設備成本已呈持續下降趨勢 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NOE44RnFpUGVDdUtlQW9GMWlWOGhjRXNzODFqV1JscnlBWEc1aHhlWEN6Zk44LV9WX01fbGtuaW0yNUtzNm85Zy1IM1ZIbW5oWWdqUFhRTU1XLWd1Yjk4Y1A0dVJQQkNsNVE?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T16:31:24+08:00",
+          "industries": [
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "72f9fe65d4dd1ae6",
+          "title": "IBM攻量子電腦新賽道拚重返榮耀| 經濟日報 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mdVRRb193M2JKWWRwc09oTUEzdVBBYlYza2N4UmdINmVlcndJc0NDOENFOHNVUUFmSG1PX2d4cksyOXZobEFBVTBGZWdySVhWb3VEZ05n?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-15T02:52:25+08:00",
+          "industries": [
+            "quantum"
           ],
           "source_types": [
             "news"
@@ -996,59 +1016,63 @@
       "id": "ev",
       "name": "電動車",
       "group": "新應用",
-      "heat_score": 47.0,
-      "acceleration": 210.5,
+      "heat_score": 47.5,
+      "acceleration": 218.9,
       "news_count": 5,
       "social_mentions": 0,
       "official_events": 7,
-      "event_count": 89,
+      "event_count": 88,
       "market_move": 3.59,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 66.2,
+        "news_volume": 67.9,
         "news_accel": 100.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 46.1,
         "market": 51.3
       },
-      "summary": "電動車 熱度分數 47，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "近72小時電動車產業焦點集中在政策與競爭變化：日本擬按車重課稅，英國考慮加徵中國電動車關稅，Faraday則宣布退出電動車製造。另一條主線是布局與配套升級，鴻海波蘭合資案預定簽約，澎湖公布充電設備指引，宜蘭消防局也強化電動車火災搶救量能。",
       "why_hot": [
-        "過去 72 小時聚出 89 個相關事件，其中綜合媒體報導 5 則",
-        "最近 24 小時的報導量比前兩天平均高出 210%",
-        "有 7 筆官方重大訊息／月營收變動落在這個產業"
+        "聯合再生月營收年增59.1%",
+        "日本重量稅與英國對中國EV關稅受關注",
+        "鴻海波蘭合資及充電、消防配套進展受關注"
       ],
       "key_events": [
-        "3576 聯合再生｜月營收年增 +59.1%"
+        "3576 聯合再生｜月營收年增 +59.1%",
+        "日本擬對電動車按重量課稅！最多每年加徵1800元 插電式混合動力車兩種稅都要繳",
+        "12年燒40億美元 交車不到 20 輛！法拉第未來宣布退出電動車製造",
+        "討論牆 | 鴻海波蘭電動車合資案 預定16日簽約",
+        "英國考慮加徵中國電動車關稅 比亞迪(01211)發警告"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.86,
       "stocks": [
         {
           "code": "2308",
           "name": "台達電",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2231",
           "name": "為升",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "1536",
           "name": "和大",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "6805",
           "name": "富世達",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3665",
           "name": "貿聯-KY",
-          "highlighted": true
+          "highlighted": false
         }
       ],
       "events": [
@@ -1192,8 +1216,8 @@
       "id": "ic-design",
       "name": "IC設計",
       "group": "半導體",
-      "heat_score": 44.6,
-      "acceleration": 254.3,
+      "heat_score": 45.1,
+      "acceleration": 229.7,
       "news_count": 4,
       "social_mentions": 0,
       "official_events": 8,
@@ -1202,29 +1226,31 @@
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 59.4,
+        "news_volume": 61.0,
         "news_accel": 100.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 53.9,
         "market": 27.4
       },
-      "summary": "IC設計 熱度分數 45，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "IC設計產業近期焦點集中於月營收成長、HBM競爭，以及產能與IP投資。聯電擴充產能並向智原取得IP，瑞昱與世芯-KY月營收皆呈現高年增。",
       "why_hot": [
-        "過去 72 小時聚出 86 個相關事件，其中綜合媒體報導 4 則",
-        "最近 24 小時的報導量比前兩天平均高出 254%",
-        "有 8 筆官方重大訊息／月營收變動落在這個產業"
+        "瑞昱、世芯-KY月營收年增",
+        "聯電擴充產能並取得智原IP",
+        "三星擬投資Rebellions布局晶片設計"
       ],
       "key_events": [
-        "3661 世芯-KY｜月營收年增 +520.9%"
+        "3661 世芯-KY｜月營收年增 +520.9%（來源：證交所·月營收）",
+        "2379 瑞昱｜月營收年增 +55.1%（來源：證交所·月營收）",
+        "聯電砸1389億擴充產能 同步斥資近億元買下智原科IP | 產業動態 | 財經 - NOWnews今日新聞（來源：Google News）"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.82,
       "stocks": [
         {
           "code": "2454",
           "name": "聯發科",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3035",
@@ -1234,22 +1260,22 @@
         {
           "code": "3443",
           "name": "創意",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "6526",
           "name": "達發",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3034",
           "name": "聯詠",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2379",
           "name": "瑞昱",
-          "highlighted": false
+          "highlighted": true
         }
       ],
       "events": [
@@ -1392,34 +1418,39 @@
       "id": "heavy-electric",
       "name": "重電",
       "group": "能源",
-      "heat_score": 42.5,
-      "acceleration": 50.9,
+      "heat_score": 43.5,
+      "acceleration": 51.7,
       "news_count": 11,
       "social_mentions": 0,
       "official_events": 10,
-      "event_count": 88,
+      "event_count": 89,
       "market_move": 1.81,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 91.8,
-        "news_accel": 38.9,
+        "news_volume": 94.2,
+        "news_accel": 40.4,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 67.3,
         "market": 9.3
       },
-      "summary": "重電 熱度分數 42，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "AI 電力需求進入篩選期，重電業的供電、儲能與電網布局受到關注。美國第3季儲能建置衝上6.7GW破紀錄且最大電網面臨供電缺口，台灣則擴大微電網應用，民生電價凍結至117年1月。",
       "why_hot": [
-        "過去 72 小時聚出 88 個相關事件，其中綜合媒體報導 11 則",
-        "最近 24 小時的報導量比前兩天平均高出 51%",
-        "有 10 筆官方重大訊息／月營收變動落在這個產業"
+        "AI電力需求進入篩選期，重電業成焦點",
+        "美國第3季儲能建置6.7GW，破紀錄",
+        "美國最大電網供電缺口，新電廠卡關"
       ],
       "key_events": [
-        "3576 聯合再生｜月營收年增 +59.1%"
+        "討論牆 | 美國第3季儲能建置衝上6.7GW破紀錄 平均系統造價年減9%",
+        "討論牆 | 美國最大電網面臨供電缺口 高電價難解新電廠卡關危機",
+        "討論牆 | 從防災據點到區域電網 ，台電擴大微電網應用布局",
+        "AI 電力需求進入篩選期 重電業迎變局？華城、士電仍看俏",
+        "1504 東元｜月營收年增 +28.1%",
+        "115年下半年電價不調整 經部支持民生電價凍漲至117年1月"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.82,
       "stocks": [
         {
           "code": "1519",
@@ -1439,12 +1470,12 @@
         {
           "code": "1513",
           "name": "中興電",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2371",
           "name": "大同",
-          "highlighted": true
+          "highlighted": false
         }
       ],
       "events": [
@@ -1551,6 +1582,22 @@
           ]
         },
         {
+          "id": "b99ce1cef775950c",
+          "title": "AI 電力需求進入篩選期 重電業迎變局？華城、士電仍看俏 | 經濟日報 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wbWE5bEUzS0pIQk9vOVdrZklldWFFMndieDlRckp1Zmw4Nm15Z1FfNEFzajFtVnBzb19OU3l6T2JkSUktbjh0WUdWU05HNVVFaTJybE5B?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T15:09:12+08:00",
+          "industries": [
+            "heavy-electric"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "40e98a5b5c35667d",
           "title": "臺南市爭取8,489萬元中央補助 強化區域防災微電網建設 - 蕃新聞",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VamI5UU1ZTXpNZTJxMDQ0akFWQ294anpaWmdKaHNlTEJDS21FTzU5SU5iWGFJSlgwWEZuZmR3TmRoUDZmUnNhcHRZQ2QxejRJMVE?oc=5",
@@ -1565,18 +1612,211 @@
           "source_types": [
             "news"
           ]
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "ai-server",
+      "name": "AI伺服器",
+      "group": "AI",
+      "heat_score": 39.7,
+      "acceleration": 64.4,
+      "news_count": 7,
+      "social_mentions": 0,
+      "official_events": 8,
+      "event_count": 79,
+      "market_move": 2.72,
+      "coverage": 100,
+      "trend": "rising",
+      "parts": {
+        "news_volume": 78.8,
+        "news_accel": 45.5,
+        "social_volume": 0.0,
+        "social_accel": 0.0,
+        "official": 53.9,
+        "market": 30.8
+      },
+      "summary": "AI伺服器產業近72小時聚焦CES開放模型與伺服器租賃，出貨仍受供應鏈牽動，廠商擴產與算力投資消息並升。緯創營收年增、緯穎漲停及鴻海旗下超算取得設備，是市場關注焦點。",
+      "why_hot": [
+        "黃仁勳明年1月CES聚焦伺服器租賃",
+        "川湖提前擴產，出貨仍受供應鏈牽動",
+        "AI伺服器銷售上看1.08兆美元"
+      ],
+      "key_events": [
+        "3231 緯創｜月營收年增 +99.9%",
+        "6669 緯穎- 緯穎漲停收1505元 AI伺服器族群齊揚- 股市爆料同學會",
+        "川湖提前擴產，AI伺服器出貨仍受供應鏈牽動",
+        "AI伺服器銷售上看1.08兆美元4大代工廠續強| 科技 - 非凡新聞台",
+        "鴻海旗下亞灣超算斥資273.26億元 取得算力叢集及相關設備"
+      ],
+      "ai_generated": true,
+      "confidence": 0.86,
+      "stocks": [
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "highlighted": true
         },
         {
-          "id": "2988e6b64be1f7aa",
-          "title": "討論牆 | 美國12區電網碳排強度超車中國 肯塔基州每度電排碳飆破700克 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EekV5MjRHVmthSFVlYmRtU0ZPWmVKRnVEQ0dZdGR2bTJFU3N2cHJSbWQ2ZlpsYVJNVkV1Mk9nZUF5NjNWRHI4S3FwMWQ3SkszOVl2QWgycjkwWlAxNHp0NWpUZXA?oc=5",
+          "code": "2382",
+          "name": "廣達",
+          "highlighted": false
+        },
+        {
+          "code": "6669",
+          "name": "緯穎",
+          "highlighted": true
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "highlighted": true
+        },
+        {
+          "code": "2356",
+          "name": "英業達",
+          "highlighted": false
+        },
+        {
+          "code": "2377",
+          "name": "微星",
+          "highlighted": false
+        },
+        {
+          "code": "3017",
+          "name": "奇鋐",
+          "highlighted": false
+        }
+      ],
+      "events": [
+        {
+          "id": "f8d0694245bec8f5",
+          "title": "3231 緯創｜月營收年增 +99.9%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3231&t=rev",
+          "sources": [
+            "證交所·月營收"
+          ],
+          "count": 6,
+          "published_at": "2026-12-15T00:00:00+08:00",
+          "industries": [
+            "ai-server",
+            "cooling",
+            "gpu",
+            "quantum"
+          ],
+          "source_types": [
+            "official"
+          ]
+        },
+        {
+          "id": "9ac83ee2030c58d9",
+          "title": "黃仁勳明年1月現身CES演講 開放模型與AI伺服器租賃成兩大看點 - BigGo 財經",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yU2JRZDBSLXc2b1YyRExYTGM4WEdyNEtEbEthYzFvamktTFdVdWQ0ZFRpRHJja3BfWEtYeTdkMTk0S2RiLUVoRVVNc1JDZ3JhbDRYWFVvQjgyODdDVzhSc0c5NjBuYXVpVzBJN3RlZmF5ZXdEMXhBOXhn?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T08:27:30+08:00",
+          "published_at": "2026-12-16T13:55:00+08:00",
           "industries": [
-            "heavy-electric"
+            "ai-server"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "4c6e82cc072f4db6",
+          "title": "【10:26 即時新聞】嘉澤(3533)股價走強，AI伺服器連接器題材再受關注 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3lRS3BkY3RVYlBaS3h1WU0wVlE3c3VOVmFkeVloZ0FRX1N5aEhVM1JTeXZuQk1JOEJPaGlzamdnRE95Q0k0Y3Q4NlJHUEFJMGVvT0wwYUZvZFowcV9mcTd2OUs2ZEJnU2Jwd3o0ZHFFZGlPNTM1TW9KNEVqTGRpTTNpQVFFNlRBbFZjVk13?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T10:27:10+08:00",
+          "industries": [
+            "ai-server",
+            "high-speed"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "d08b3f326f482c94",
+          "title": "川湖提前擴產，AI伺服器出貨仍受供應鏈牽動 - 台視全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWJHWHlobGF5S3hCNm1zRmxERm5NQ2pvdEtBVE1WSTBZS09HSE5FcGRDaFVtREprTElhMUlZc3dyOW11S1h0WHlqbVktbGxQWTdYS01rZFNTdngzTVNCcmRpbERGbFFja0RmU3hUdlE2TTVXcTVIUmR5RmVucnd4VFExWWpqTFBabGM4VThDUVYwUQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T10:07:16+08:00",
+          "industries": [
+            "ai-server"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "1b5eb9eff7153fc2",
+          "title": "今年EPS上看145元！「這大廠」受惠AWS大單 目標價喊2600元 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSnMxYnZ2WnNyUDdzZUlYeFBhWmRxay00OGdGa2J1TjhqRVE5NnRSUkNGNHBsV0ptNmJ3ZG1ITkRqT0I3dE9Fa2s5cw?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T02:03:56+08:00",
+          "industries": [
+            "ai-server"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "886b6aba77fceea8",
+          "title": "DRAM一路缺到2027年！「這大廠」11月營收飆473億 目標價喊570元 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTUxsVXp0NGxPVU1xem4tN2pnaEFwQU1zRlEtdEZEbmZobTFKZ1l5RThRUzZOSXg4ZExfRnBaaE85ak5xeU84LUFRaw?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-15T02:09:50+08:00",
+          "industries": [
+            "ai-server"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "05640ea21d9b098f",
+          "title": "討論牆 | 備戰AI伺服器電源、BBU需求 光寶再砸6.8億升級高雄廠供電 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZEZqbzQxdFpXV0dzcFhMcnVQV2xYNkkxYVpUam9rTHA0eER1NEJBbDR3TjhYMkRkU3doV1ZqdGZUaFpuRF9fUGJ6VzJIZ2ZLRmNGaXRjR1prRmpoSVdkVWZwanU?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-14T20:52:24+08:00",
+          "industries": [
+            "ai-server"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "ca15825f1ef8c16e",
+          "title": "Extreme Vision Signs RMB450 Million AI Server Supply Agreement, RMB90 Million Advance Received - Minichart",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYnhva09nQTVvM1psUUdoaGtZaWRXRmF6eDA1SEdMS2lySF84RldQZ1VsOUd4NzFOVWV1VExVYkI0eGh2OFBxcC1tRV9BVHl2d2hGVUo5bzBYZmdicERWRi02TFplQTBWcnVUZk1kQ1pNQ1BNcm56QU1KSkZXX3hUcUVoX3hTWUltaTNBTlBHS1B5bG5Genp6Tm1vc0NtTENZZGR6VGIwcnRQNzNYbURpX2F3bzVKT01ISjBoQS1NN0JUMFFRUlpfOWNsYlI0a1lMRUhlNVVyQVlqektzVnY3NTZnUE14YmJuVDlsaERzSGEtdmotcVNLYUFmVklINENaQi1QR3NR?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 1,
+          "published_at": "2026-12-16T22:31:00+08:00",
+          "industries": [
+            "ai-server"
           ],
           "source_types": [
             "news"
@@ -1585,68 +1825,72 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "id": "pcb",
       "name": "PCB",
       "group": "零組件",
-      "heat_score": 39.3,
-      "acceleration": 180.0,
+      "heat_score": 37.3,
+      "acceleration": 151.2,
       "news_count": 2,
       "social_mentions": 0,
       "official_events": 7,
-      "event_count": 94,
+      "event_count": 95,
       "market_move": 4.92,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 40.6,
-        "news_accel": 91.8,
+        "news_volume": 41.6,
+        "news_accel": 80.4,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 46.1,
         "market": 82.6
       },
-      "summary": "PCB 熱度分數 39，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "PCB與載板族群近期成為盤面焦點，但股價明顯分化，出現集體重摔與個股反彈並存的情況。先進封裝、高階PCB及光模塊PCB供不應求題材仍受關注，南電月營收年增89.2%。",
       "why_hot": [
-        "過去 72 小時聚出 94 個相關事件，其中綜合媒體報導 2 則",
-        "最近 24 小時的報導量比前兩天平均高出 180%",
-        "有 7 筆官方重大訊息／月營收變動落在這個產業"
+        "南電月營收年增89.2%",
+        "光模塊PCB仍供不應求",
+        "載板三雄重挫，族群波動升溫"
       ],
       "key_events": [
-        "8046 南電｜月營收年增 +89.2%"
+        "8046 南電｜月營收年增 +89.2%",
+        "討論牆｜庫藏股救不了！載板三雄早盤慘遭血洗 景碩打入跌停、欣興重挫近9",
+        "台股綠到發光！PCB大哥直接躺平 族群集體重摔",
+        "光模塊PCB仍供不應求！「PCB大廠」今止跌回彈逾4% 外資不領情連7賣脫手7056張",
+        "先進封裝設備、高階PCB族群吸睛"
       ],
-      "ai_generated": false,
-      "confidence": 0.0,
+      "ai_generated": true,
+      "confidence": 0.86,
       "stocks": [
         {
           "code": "3037",
           "name": "欣興",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2368",
           "name": "金像電",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "6269",
           "name": "台郡",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "3189",
           "name": "景碩",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "2316",
           "name": "楠梓電",
-          "highlighted": true
+          "highlighted": false
         },
         {
           "code": "8046",
           "name": "南電",
-          "highlighted": false
+          "highlighted": true
         }
       ],
       "events": [
@@ -1783,89 +2027,82 @@
       ]
     },
     {
-      "rank": 10,
-      "id": "ai-server",
-      "name": "AI伺服器",
-      "group": "AI",
-      "heat_score": 38.5,
-      "acceleration": 60.0,
-      "news_count": 7,
+      "rank": 11,
+      "id": "adv-packaging",
+      "name": "先進封裝",
+      "group": "半導體",
+      "heat_score": 32.0,
+      "acceleration": 25.7,
+      "news_count": 5,
       "social_mentions": 0,
-      "official_events": 8,
-      "event_count": 78,
-      "market_move": 2.72,
+      "official_events": 5,
+      "event_count": 48,
+      "market_move": 3.87,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 76.8,
-        "news_accel": 42.6,
+        "news_volume": 67.9,
+        "news_accel": 30.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
-        "official": 53.9,
-        "market": 30.8
+        "official": 27.0,
+        "market": 58.0
       },
-      "summary": "AI伺服器 熱度分數 38，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "先進封裝 熱度分數 32，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 78 個相關事件，其中綜合媒體報導 7 則",
-        "最近 24 小時的報導量比前兩天平均高出 60%",
-        "有 8 筆官方重大訊息／月營收變動落在這個產業"
+        "過去 72 小時聚出 48 個相關事件，其中綜合媒體報導 5 則",
+        "最近 24 小時的報導量比前兩天平均高出 26%",
+        "有 5 筆官方重大訊息／月營收變動落在這個產業"
       ],
       "key_events": [
-        "3231 緯創｜月營收年增 +99.9%"
+        "2330 台積電｜月營收年增 +63.5%"
       ],
       "ai_generated": false,
       "confidence": 0.0,
       "stocks": [
         {
-          "code": "2317",
-          "name": "鴻海",
+          "code": "2330",
+          "name": "台積電",
           "highlighted": true
         },
         {
-          "code": "2382",
-          "name": "廣達",
+          "code": "3711",
+          "name": "日月光投控",
           "highlighted": true
         },
         {
-          "code": "6669",
-          "name": "緯穎",
+          "code": "6239",
+          "name": "力成",
           "highlighted": true
         },
         {
-          "code": "3231",
-          "name": "緯創",
+          "code": "2449",
+          "name": "京元電子",
           "highlighted": true
         },
         {
-          "code": "2356",
-          "name": "英業達",
+          "code": "3374",
+          "name": "精材",
           "highlighted": true
-        },
-        {
-          "code": "2377",
-          "name": "微星",
-          "highlighted": false
-        },
-        {
-          "code": "3017",
-          "name": "奇鋐",
-          "highlighted": false
         }
       ],
       "events": [
         {
-          "id": "f8d0694245bec8f5",
-          "title": "3231 緯創｜月營收年增 +99.9%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3231&t=rev",
+          "id": "cdc772d6040016cc",
+          "title": "2330 台積電｜月營收年增 +63.5%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2330&t=rev",
           "sources": [
             "證交所·月營收"
           ],
-          "count": 6,
+          "count": 4,
           "published_at": "2026-12-15T00:00:00+08:00",
           "industries": [
-            "ai-server",
-            "cooling",
+            "adv-packaging",
+            "atp",
+            "cowos",
+            "foundry",
             "gpu",
+            "hbm",
             "quantum"
           ],
           "source_types": [
@@ -1873,113 +2110,115 @@
           ]
         },
         {
-          "id": "9ac83ee2030c58d9",
-          "title": "黃仁勳明年1月現身CES演講 開放模型與AI伺服器租賃成兩大看點 - BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yU2JRZDBSLXc2b1YyRExYTGM4WEdyNEtEbEthYzFvamktTFdVdWQ0ZFRpRHJja3BfWEtYeTdkMTk0S2RiLUVoRVVNc1JDZ3JhbDRYWFVvQjgyODdDVzhSc0c5NjBuYXVpVzBJN3RlZmF5ZXdEMXhBOXhn?oc=5",
+          "id": "499b0a76417dbaa6",
+          "title": "璦司柏電子深耕系統級先進封裝- 產業特刊- 工商時報 - 中時新聞網",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NVlNDZXJUQWRRUDdmcmM1cXhxekhzaGE5Z19CWnJaZTBkWkVpd2Qzc0xnQkJWUmJlQl9xVzl0M2o0MFNPdmlnSVdBQlRaTGtQTjMzZUFBWjV3M0JsUzI3OEtWcmc0SklYMWhv?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 2,
-          "published_at": "2026-12-16T13:55:00+08:00",
+          "count": 3,
+          "published_at": "2026-12-16T04:10:00+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "4c6e82cc072f4db6",
-          "title": "【10:26 即時新聞】嘉澤(3533)股價走強，AI伺服器連接器題材再受關注 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3lRS3BkY3RVYlBaS3h1WU0wVlE3c3VOVmFkeVloZ0FRX1N5aEhVM1JTeXZuQk1JOEJPaGlzamdnRE95Q0k0Y3Q4NlJHUEFJMGVvT0wwYUZvZFowcV9mcTd2OUs2ZEJnU2Jwd3o0ZHFFZGlPNTM1TW9KNEVqTGRpTTNpQVFFNlRBbFZjVk13?oc=5",
+          "id": "cea22af64962a83e",
+          "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDb3RNak5NVEtJMUNjdklfZ3RtdE44aUJwbGVxSkV3bzRHWjdDQ3VQMzNnWmZFX3pPNTNrN1lVWGNaYTZ2d19UcDMzQXoxQkxrX3JXM21rWDdrd9IBX0FVX3lxTE11a21sWFgtODVnX01FQVl1cnRqTGNLWmJDTUNySDgwcTFlR3RQQjUyNXU3VmJjbnh4Z25sRUlZYVVKQzhvdWRneFFEYXF5d2FKbkZuRlQwMy1rTWRuMUFB?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 2,
-          "published_at": "2026-12-16T10:27:10+08:00",
+          "count": 3,
+          "published_at": "2026-12-15T16:00:00+08:00",
           "industries": [
-            "ai-server",
-            "high-speed"
+            "adv-packaging"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "d08b3f326f482c94",
-          "title": "川湖提前擴產，AI伺服器出貨仍受供應鏈牽動 - 台視全球資訊網",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdWJHWHlobGF5S3hCNm1zRmxERm5NQ2pvdEtBVE1WSTBZS09HSE5FcGRDaFVtREprTElhMUlZc3dyOW11S1h0WHlqbVktbGxQWTdYS01rZFNTdngzTVNCcmRpbERGbFFja0RmU3hUdlE2TTVXcTVIUmR5RmVucnd4VFExWWpqTFBabGM4VThDUVYwUQ?oc=5",
+          "id": "9ed0d3ee574a3777",
+          "title": "討論牆 | 瞄準先進封裝、光電融合與半導體供應鏈合作契機 洪進揚率 TDUA 赴日交流 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10c2Q2U1JVTnlaeVgydThEa1BLUmUyVURYQjQ5U3hza2lwN0ZZQmI3clk3TVNWQ3lLQjNvR0xPQnAzYWJsbkZoUzNXdmNCYnFLaXVmVWZxaGxyQVREY2c4bnUtMU4?oc=5",
           "sources": [
             "Google News"
           ],
-          "count": 2,
-          "published_at": "2026-12-16T10:07:16+08:00",
+          "count": 3,
+          "published_at": "2026-12-15T15:57:01+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "1b5eb9eff7153fc2",
-          "title": "今年EPS上看145元！「這大廠」受惠AWS大單 目標價喊2600元 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CSnMxYnZ2WnNyUDdzZUlYeFBhWmRxay00OGdGa2J1TjhqRVE5NnRSUkNGNHBsV0ptNmJ3ZG1ITkRqT0I3dE9Fa2s5cw?oc=5",
+          "id": "8c4609ba54963681",
+          "title": "Touch Taiwan展開出新賽道 明年預期先進封裝攤位占比過半 - UDN",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUTm1IU2FmTHlwSEtQWmlVNzBqU29zU1dUTm5SWDlQTGdWOVZmVHhTTHNPMzV0UlNfRUItT1FmbWY0WV9zQm5XZnJJQ2V5QnFM0gFWQVVfeXFMTVUxTDdvWndzWmxwa0cyaFdYeDdCbWpuUDFscW9XZmJ5dVVnUXlUOTJlZjdfaFNRZTFCRjhTYW5MakpEZjhGZDJEN0xuc19rSHU4SElqeVE?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T02:03:56+08:00",
+          "published_at": "2026-12-16T02:41:17+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "886b6aba77fceea8",
-          "title": "DRAM一路缺到2027年！「這大廠」11月營收飆473億 目標價喊570元 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTUxsVXp0NGxPVU1xem4tN2pnaEFwQU1zRlEtdEZEbmZobTFKZ1l5RThRUzZOSXg4ZExfRnBaaE85ak5xeU84LUFRaw?oc=5",
+          "id": "5e35448c688ff674",
+          "title": "討論牆| 台積電2029先進封裝路線圖拆解：SRAM儲存頻寬最高提升830倍封裝競賽成AI算力新戰場 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ODR5TUJCSDFYWjJNVGNJNVFKWl84TVlpQi1qOFhrMWNyNW9SWnF0TlRJRVJOQ29ZZXhtQ3NPVnN5QUVyV2dnYW5lWUlxNllreHZ4QnNRX1FhV0xWYnYyTzlpNzA?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-15T02:09:50+08:00",
+          "published_at": "2026-12-15T20:37:04+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging",
+            "hbm"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "05640ea21d9b098f",
-          "title": "討論牆 | 備戰AI伺服器電源、BBU需求 光寶再砸6.8億升級高雄廠供電 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZEZqbzQxdFpXV0dzcFhMcnVQV2xYNkkxYVpUam9rTHA0eER1NEJBbDR3TjhYMkRkU3doV1ZqdGZUaFpuRF9fUGJ6VzJIZ2ZLRmNGaXRjR1prRmpoSVdkVWZwanU?oc=5",
+          "id": "e390091a71b46273",
+          "title": "東捷總座交棒！策略投資鼎極科技 搶攻先進封裝3大應用 - 壹蘋新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkRMRmF2V21rRmlTemc0bHVMdEwyRnliLS1KMVpaSWRvTTBWZnJrLThSMWZvOGs3VTZ5ZFd1Q2t1UzF3a2NZb1RTRUpvcjM3Wms2X0xFU0E0UXRrTlhiLW83TVZkVE0tbGU3eGQwX3JEYW40MEZ1UmFPSEpmc1VmeFp3?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-14T20:52:24+08:00",
+          "published_at": "2026-12-15T09:23:00+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging"
           ],
           "source_types": [
             "news"
           ]
         },
         {
-          "id": "c45719cdf7a97679",
-          "title": "聯電、技嘉、瑞昱全遭蛋雕！換股金絲雀00713成分股洗牌揭曉 航海王、AI伺服器大廠報到 - FTNN 新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nM2w1Qy1hakZJakhfdTl0Y1VpZmwtSWlESlhaeGhIbFNTejJLc0k0YkRZQW9kOUZmZVBPLVppNlZvVWZZeVFnMmFQWQ?oc=5",
+          "id": "bff55509b7569cc0",
+          "title": "DIGITIMES：聯發科拱台積電、英特爾「混種先進封裝」方案？TPU v10見分曉 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekhVUnc5TXMxUF9FVjhjMTYwTGkwRXExdGluR2JiOWl5NkZlTVdSMmtka1dfQnM5V3BZT1drRVJ4eEJjY3MtS1lCeHRFczVGa013V3hnVGRnOWJUNnBGczJmaGNCWXZlekxkX3NJYUdieFR6OVVOYmFPaFJzYm04LTB4M25sT3VG?oc=5",
           "sources": [
+            "DigiTimes",
             "Google News"
           ],
-          "count": 1,
-          "published_at": "2026-12-16T22:00:00+08:00",
+          "count": 2,
+          "published_at": "2026-12-15T08:00:00+08:00",
           "industries": [
-            "ai-server"
+            "adv-packaging",
+            "asic"
           ],
           "source_types": [
             "news"
@@ -1988,22 +2227,22 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "id": "shipping",
       "name": "航運",
       "group": "傳產",
-      "heat_score": 32.3,
-      "acceleration": 200.0,
+      "heat_score": 31.5,
+      "acceleration": 187.2,
       "news_count": 1,
       "social_mentions": 0,
       "official_events": 6,
-      "event_count": 86,
+      "event_count": 87,
       "market_move": 2.2,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 25.6,
-        "news_accel": 100.0,
+        "news_volume": 26.3,
+        "news_accel": 94.8,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 37.2,
@@ -2011,8 +2250,8 @@
       },
       "summary": "航運 熱度分數 32，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 86 個相關事件，其中綜合媒體報導 1 則",
-        "最近 24 小時的報導量比前兩天平均高出 200%",
+        "過去 72 小時聚出 87 個相關事件，其中綜合媒體報導 1 則",
+        "最近 24 小時的報導量比前兩天平均高出 187%",
         "有 6 筆官方重大訊息／月營收變動落在這個產業"
       ],
       "key_events": [
@@ -2129,22 +2368,6 @@
           ]
         },
         {
-          "id": "2b3a192af9a94239",
-          "title": "2603 長榮 - 台灣航運三雄綠油油- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xR0l2Z3B3cTBmeFBzOFpTWExoQTdkUXA0eG9Jcy0xR1UxMUxPQUlsSFQ0MnJZV1hSNUR1a0F6V2xhYTRiaG5Oc2dFbG40TzExM3hzUkwxZDI?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T11:47:48+08:00",
-          "industries": [
-            "shipping"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
           "id": "ee7809959d98ff9b",
           "title": "北北基計程車新運價 明年4月1日起實施 - 大紀元新聞網",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sZEhfV2VlWUZDTkdIb25DNVpQcDFkNjhRWkZlVXc3ZXczNkpMb3o5UXNucFRYSDFkOEptQnBlMmZUdThSdndxTG5ETFcwVWMydW84MHpjVGFUVUhYemZ4aDV30gFnQVVfeXFMUFNPcnBKWXcwRHhSRXhTc3VlaUhhMV9xMHV3YnJmMzF0cmxCZDU5NzF5YmxodHM0b2RaaXB3a000WFluYWpsZXlaVjM2QWl2bzJhUTlHdnNEYWZ4MlJLeUtpdWtlTWFvSQ?oc=5",
@@ -2175,200 +2398,18 @@
           "source_types": [
             "news"
           ]
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "id": "adv-packaging",
-      "name": "先進封裝",
-      "group": "半導體",
-      "heat_score": 31.2,
-      "acceleration": 25.7,
-      "news_count": 5,
-      "social_mentions": 0,
-      "official_events": 5,
-      "event_count": 47,
-      "market_move": 3.87,
-      "coverage": 100,
-      "trend": "rising",
-      "parts": {
-        "news_volume": 66.2,
-        "news_accel": 28.6,
-        "social_volume": 0.0,
-        "social_accel": 0.0,
-        "official": 27.0,
-        "market": 58.0
-      },
-      "summary": "先進封裝 熱度分數 31，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
-      "why_hot": [
-        "過去 72 小時聚出 47 個相關事件，其中綜合媒體報導 5 則",
-        "最近 24 小時的報導量比前兩天平均高出 26%",
-        "有 5 筆官方重大訊息／月營收變動落在這個產業"
-      ],
-      "key_events": [
-        "2330 台積電｜月營收年增 +63.5%"
-      ],
-      "ai_generated": false,
-      "confidence": 0.0,
-      "stocks": [
-        {
-          "code": "2330",
-          "name": "台積電",
-          "highlighted": true
         },
         {
-          "code": "3711",
-          "name": "日月光投控",
-          "highlighted": true
-        },
-        {
-          "code": "6239",
-          "name": "力成",
-          "highlighted": true
-        },
-        {
-          "code": "2449",
-          "name": "京元電子",
-          "highlighted": true
-        },
-        {
-          "code": "3374",
-          "name": "精材",
-          "highlighted": true
-        }
-      ],
-      "events": [
-        {
-          "id": "cdc772d6040016cc",
-          "title": "2330 台積電｜月營收年增 +63.5%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2330&t=rev",
-          "sources": [
-            "證交所·月營收"
-          ],
-          "count": 4,
-          "published_at": "2026-12-15T00:00:00+08:00",
-          "industries": [
-            "adv-packaging",
-            "atp",
-            "cowos",
-            "foundry",
-            "gpu",
-            "hbm",
-            "quantum"
-          ],
-          "source_types": [
-            "official"
-          ]
-        },
-        {
-          "id": "499b0a76417dbaa6",
-          "title": "璦司柏電子深耕系統級先進封裝- 產業特刊- 工商時報 - 中時新聞網",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NVlNDZXJUQWRRUDdmcmM1cXhxekhzaGE5Z19CWnJaZTBkWkVpd2Qzc0xnQkJWUmJlQl9xVzl0M2o0MFNPdmlnSVdBQlRaTGtQTjMzZUFBWjV3M0JsUzI3OEtWcmc0SklYMWhv?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-16T04:10:00+08:00",
-          "industries": [
-            "adv-packaging"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "cea22af64962a83e",
-          "title": "2030年市占將狠甩對手！先進封裝戰 台積電大贏家 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDb3RNak5NVEtJMUNjdklfZ3RtdE44aUJwbGVxSkV3bzRHWjdDQ3VQMzNnWmZFX3pPNTNrN1lVWGNaYTZ2d19UcDMzQXoxQkxrX3JXM21rWDdrd9IBX0FVX3lxTE11a21sWFgtODVnX01FQVl1cnRqTGNLWmJDTUNySDgwcTFlR3RQQjUyNXU3VmJjbnh4Z25sRUlZYVVKQzhvdWRneFFEYXF5d2FKbkZuRlQwMy1rTWRuMUFB?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T16:00:00+08:00",
-          "industries": [
-            "adv-packaging"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "9ed0d3ee574a3777",
-          "title": "討論牆 | 瞄準先進封裝、光電融合與半導體供應鏈合作契機 洪進揚率 TDUA 赴日交流 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10c2Q2U1JVTnlaeVgydThEa1BLUmUyVURYQjQ5U3hza2lwN0ZZQmI3clk3TVNWQ3lLQjNvR0xPQnAzYWJsbkZoUzNXdmNCYnFLaXVmVWZxaGxyQVREY2c4bnUtMU4?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T15:57:01+08:00",
-          "industries": [
-            "adv-packaging"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "1781817da7bfb3ec",
-          "title": "聯電攜手Silicon Box搶攻先進封裝 面板級中介層整合告捷 - 壹蘋新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0JveXNTMEpWNjFjVWRDVlNmeTYxM1VBcFoyT3lFbzNUUUc4cUZsbFVodlROaDhRTXJMajRBRi12UHBHckJ3MEQwVjh4RWhZbWl4d1hqUkk3R3kwLTdjeEhMU3ozNDg4NDBBVzNaTFpFUjNpQTJpQWFRWnBuQWVweFNR?oc=5",
+          "id": "26a755b8cadbfd70",
+          "title": "《航運股》陽明重返蘇伊士 三路向錢衝 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjFhWEF3TWZWeXVtNmJJbURmeFhaWDhleHFtTjBEUlN6V1Y0ekhIcWtIMTliRUNCU29NWWJUWGlESWY2NmdIci1ONGx3ODQ1TVZYNlBGOTZVZXBPa29WakFFYWt0Zk5HSkZHaDEzUHhyVUZVLTJJVWJ3Ty1vMk5oemRESXN0a1FD?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-16T18:31:00+08:00",
+          "published_at": "2026-12-16T08:32:00+08:00",
           "industries": [
-            "adv-packaging"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "8c4609ba54963681",
-          "title": "Touch Taiwan展開出新賽道 明年預期先進封裝攤位占比過半 - UDN",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUTm1IU2FmTHlwSEtQWmlVNzBqU29zU1dUTm5SWDlQTGdWOVZmVHhTTHNPMzV0UlNfRUItT1FmbWY0WV9zQm5XZnJJQ2V5QnFM0gFWQVVfeXFMTVUxTDdvWndzWmxwa0cyaFdYeDdCbWpuUDFscW9XZmJ5dVVnUXlUOTJlZjdfaFNRZTFCRjhTYW5MakpEZjhGZDJEN0xuc19rSHU4SElqeVE?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T02:41:17+08:00",
-          "industries": [
-            "adv-packaging"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "5e35448c688ff674",
-          "title": "討論牆| 台積電2029先進封裝路線圖拆解：SRAM儲存頻寬最高提升830倍封裝競賽成AI算力新戰場 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43ODR5TUJCSDFYWjJNVGNJNVFKWl84TVlpQi1qOFhrMWNyNW9SWnF0TlRJRVJOQ29ZZXhtQ3NPVnN5QUVyV2dnYW5lWUlxNllreHZ4QnNRX1FhV0xWYnYyTzlpNzA?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-15T20:37:04+08:00",
-          "industries": [
-            "adv-packaging",
-            "hbm"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "e390091a71b46273",
-          "title": "東捷總座交棒！策略投資鼎極科技 搶攻先進封裝3大應用 - 壹蘋新聞網",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkRMRmF2V21rRmlTemc0bHVMdEwyRnliLS1KMVpaSWRvTTBWZnJrLThSMWZvOGs3VTZ5ZFd1Q2t1UzF3a2NZb1RTRUpvcjM3Wms2X0xFU0E0UXRrTlhiLW83TVZkVE0tbGU3eGQwX3JEYW40MEZ1UmFPSEpmc1VmeFp3?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-15T09:23:00+08:00",
-          "industries": [
-            "adv-packaging"
+            "shipping"
           ],
           "source_types": [
             "news"
@@ -2381,18 +2422,18 @@
       "id": "asic",
       "name": "ASIC",
       "group": "AI",
-      "heat_score": 27.5,
+      "heat_score": 28.0,
       "acceleration": 110.0,
       "news_count": 2,
       "social_mentions": 0,
       "official_events": 5,
-      "event_count": 71,
+      "event_count": 69,
       "market_move": 1.41,
       "coverage": 100,
       "trend": "rising",
       "parts": {
-        "news_volume": 40.6,
-        "news_accel": 63.1,
+        "news_volume": 41.6,
+        "news_accel": 63.8,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 27.0,
@@ -2400,7 +2441,7 @@
       },
       "summary": "ASIC 熱度分數 28，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 71 個相關事件，其中綜合媒體報導 2 則",
+        "過去 72 小時聚出 69 個相關事件，其中綜合媒體報導 2 則",
         "最近 24 小時的報導量比前兩天平均高出 110%",
         "有 5 筆官方重大訊息／月營收變動落在這個產業"
       ],
@@ -2456,6 +2497,22 @@
           ]
         },
         {
+          "id": "d6d6c8aa1bb4b877",
+          "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUzFsU05qVXZJS2N5QW5tV0VOaG9tYTJPSHlyQ04ybUNBMU9pdEtqSGRDNjhKNnNxVEVESlVoQnNNVmF5bVBuYVhySmpUTzRUdXFNOTBENkdCd9IBX0FVX3lxTE9iQ1l3VXFYWmdUVk4ybnNYV3lsODJwbkRKZzBTUTN4VFMxcXZIUlhfX2ZVNkswRkZOV0ExTU1NRW5VcWlGQzV0N0hOeFFDNktGbGpETjJRUmFjaDF1TDQ0?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-16T05:00:00+08:00",
+          "industries": [
+            "asic"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "bdd3ed19fa73ce16",
           "title": "討論牆 | 〈一詮法說〉ASIC、800G/1.6T 網通雙引擎 散熱片全自動線明年1月底完工 - LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5scmk1blk3amtPVVNRa0dwUzNPNE1NWkx2TGxFVFhYOUFpRWY0VUNQbklhc0ZYbXRxQ25tZ0tjd25ISnNKbTJtMEdSSDlFdzRDQjMtaWdsbkVKSDU3YnRHZl9icHA?oc=5",
@@ -2468,6 +2525,22 @@
             "asic",
             "cooling",
             "networking"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "4bf9c06e613f9470",
+          "title": "【產業戰報】輝達跌倒，ASIC吃飽? - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYjBfMzNCc1RTRWUzTGRVUzNERlg0LW9zVWQ5NFF5VWFrRVFzanBvNGNaTFpzWFdoX1dBVW95ZC1CWm53NF9vajI1WWJSVEtzdl91NTRONGEybGc0aUxrR2ZOckxpUnM?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T22:39:07+08:00",
+          "industries": [
+            "asic"
           ],
           "source_types": [
             "news"
@@ -2506,38 +2579,6 @@
           ]
         },
         {
-          "id": "f40f265305dde95d",
-          "title": "2027台股展望 ASIC、CPU雙引擎崛起 新興需求升級 - 聚財網",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5PRFlMMXIwVHlGTHRMZmtCdmZzU2l5YmF3SUN2cGJxa1oyT1c2LXhZNjcyRkxiQjZ4OWpRM2pIZmhZQ0Z0ZXBJQlY0NVA?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T09:10:36+08:00",
-          "industries": [
-            "asic"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "d6d6c8aa1bb4b877",
-          "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUzFsU05qVXZJS2N5QW5tV0VOaG9tYTJPSHlyQ04ybUNBMU9pdEtqSGRDNjhKNnNxVEVESlVoQnNNVmF5bVBuYVhySmpUTzRUdXFNOTBENkdCd9IBX0FVX3lxTE9iQ1l3VXFYWmdUVk4ybnNYV3lsODJwbkRKZzBTUTN4VFMxcXZIUlhfX2ZVNkswRkZOV0ExTU1NRW5VcWlGQzV0N0hOeFFDNktGbGpETjJRUmFjaDF1TDQ0?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T05:00:00+08:00",
-          "industries": [
-            "asic"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
           "id": "afc7d557f770f1c0",
           "title": "討論牆 | ASIC、CPU 崛起 低軌衛星、散熱與電力需求同步升級 - LINE TODAY",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FVk9pTUp6Z2ZER2VqWjdhNkN5OFA0SmZIMFBuS0VNbG15d0lMMVFYSW85NVBUMDk2aWpJNC1JdWhnU2JtZktacF9RSFBCVGg0ODZvZUl6SVNtY3NlRXdORFpsS0I?oc=5",
@@ -2555,14 +2596,14 @@
           ]
         },
         {
-          "id": "b91292dd6e6823f4",
-          "title": "聯發科（2454）ASIC搶單還有戲嗎－熱門話題｜股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQVGZMY2txbnhjNnd4UVB5MS1KaGw5MzBMV3JRZHRla0JOdy1QNEdtUUpkSHlEbzdxQWd3Qk1KMFEzNm91N1FnbkRhWFJoelNLQy0zR0JYaE1qLUlISkJzSEphdUttQWRac1lxQVllWmVaZXE0MElCQXdRa3c0YkI0VjhqQ3pHV3NXeFhQYzBvMGhEX01JQUl5emZaZV9tTXhTZW5KbjBMaTBhOGw1OHpSejFITTNJSXdPYnRpdTdLN1NHVHhUOEJYeENReVh3aW02VWUyYms1akpiM3RIRS1fQlYyLUJfc3dXOHJ3ekEyb1EzX2FVRnl1anBORWpwN0dZZDN2eUJhbng4UDV2TEhfVVFIYlZxNWt4ZUxubVNqbFlYTTdTU0E?oc=5",
+          "id": "a05a662c63e70335",
+          "title": "討論牆 | 2027台股展望 ASIC、CPU雙引擎崛起 新興需求升級 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nUnFYeHlXN09KdG1CR0N5SVE5SHV5a0lSWk1rMlhVaS1xVE5IRDA1X25VQVNTeW04eDBQeUJhSlRBZllQT2tFV0tRWERaZHd1c3NzN3BYc3UzRjJaR0tTNmMyWUM?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-15T09:02:14+08:00",
+          "published_at": "2026-12-15T23:41:33+08:00",
           "industries": [
             "asic"
           ],
@@ -2577,7 +2618,7 @@
       "id": "ess",
       "name": "儲能",
       "group": "能源",
-      "heat_score": 25.4,
+      "heat_score": 26.1,
       "acceleration": 17.1,
       "news_count": 3,
       "social_mentions": 0,
@@ -2587,14 +2628,14 @@
       "coverage": 100,
       "trend": "flat",
       "parts": {
-        "news_volume": 51.2,
-        "news_accel": 25.0,
+        "news_volume": 52.5,
+        "news_accel": 26.5,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 46.1,
         "market": 8.4
       },
-      "summary": "儲能 熱度分數 25，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "儲能 熱度分數 26，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
         "過去 72 小時聚出 57 個相關事件，其中綜合媒體報導 3 則",
         "有 7 筆官方重大訊息／月營收變動落在這個產業",
@@ -2771,203 +2812,10 @@
     },
     {
       "rank": 15,
-      "id": "high-speed",
-      "name": "高速傳輸",
-      "group": "通訊",
-      "heat_score": 25.1,
-      "acceleration": 62.5,
-      "news_count": 1,
-      "social_mentions": 0,
-      "official_events": 6,
-      "event_count": 30,
-      "market_move": 5.66,
-      "coverage": 100,
-      "trend": "rising",
-      "parts": {
-        "news_volume": 25.6,
-        "news_accel": 43.6,
-        "social_volume": 0.0,
-        "social_accel": 0.0,
-        "official": 37.2,
-        "market": 100.0
-      },
-      "summary": "高速傳輸 熱度分數 25，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
-      "why_hot": [
-        "過去 72 小時聚出 30 個相關事件，其中綜合媒體報導 1 則",
-        "最近 24 小時的報導量比前兩天平均高出 62%",
-        "有 6 筆官方重大訊息／月營收變動落在這個產業"
-      ],
-      "key_events": [
-        "2383 台光電｜月營收年增 +226.1%"
-      ],
-      "ai_generated": false,
-      "confidence": 0.0,
-      "stocks": [
-        {
-          "code": "2313",
-          "name": "華通",
-          "highlighted": true
-        },
-        {
-          "code": "3665",
-          "name": "貿聯-KY",
-          "highlighted": true
-        },
-        {
-          "code": "6807",
-          "name": "峰岧",
-          "highlighted": true
-        },
-        {
-          "code": "3023",
-          "name": "信邦",
-          "highlighted": true
-        }
-      ],
-      "events": [
-        {
-          "id": "5184e73932cf6187",
-          "title": "2383 台光電｜月營收年增 +226.1%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2383&t=rev",
-          "sources": [
-            "證交所·月營收"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T00:00:00+08:00",
-          "industries": [
-            "ccl",
-            "high-speed"
-          ],
-          "source_types": [
-            "official"
-          ]
-        },
-        {
-          "id": "55b5ec416b39838b",
-          "title": "鎧俠開發全新 EG8 系列 PCIe 5.0 客戶端 SSD - 巴士的報",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTjFxRFduQ3hnMnRVeGVsYUtGOEtqdDNiRV9VeEJ5bW1hYm1VMHYzeWRUcUs4c2FnUlRXWTJET0hzaVljVmpsUDB4RXotLWVYNFlZQXFKbGdVOUxxTjhZVk5UeWc3RS0td0NoQkd3cHNudTRzMzk5aUg4RWZoTHhnUjRCOU9hWnNfcmN0ZEZ2QkJJdFc2NkU4SV9BV0pTQjZhYk5naDFtMzliMVdQMmUyVkJ5MFlFUEV5RlNZdlpvWGd4QVRwOTQ4Vl9aMzlwcGhKN0hkLWFkNldKcmZoY01ZTFRNNGdxSzNfUGtUN28yYi03Y19XOFp5cS11Uk02NzBydUU4?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T10:46:25+08:00",
-          "industries": [
-            "high-speed",
-            "nand"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "4c6e82cc072f4db6",
-          "title": "【10:26 即時新聞】嘉澤(3533)股價走強，AI伺服器連接器題材再受關注 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3lRS3BkY3RVYlBaS3h1WU0wVlE3c3VOVmFkeVloZ0FRX1N5aEhVM1JTeXZuQk1JOEJPaGlzamdnRE95Q0k0Y3Q4NlJHUEFJMGVvT0wwYUZvZFowcV9mcTd2OUs2ZEJnU2Jwd3o0ZHFFZGlPNTM1TW9KNEVqTGRpTTNpQVFFNlRBbFZjVk13?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T10:27:10+08:00",
-          "industries": [
-            "ai-server",
-            "high-speed"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "24b9a5e28d4bb2ee",
-          "title": "Edge AI帶動SSD散熱新商機！宇瞻推三大散熱技術 工作溫度最高降27% - 鏡報",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zMWljbmkzUDk4dDJCZ25JZFpFRUdwVW10ZjliVEJYNWNKRV9HcG1UMHRqaHFxNmc5M19lYURtTVRISjZsN2FEMUZLNkRudmJ4a0Yw?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-15T11:47:00+08:00",
-          "industries": [
-            "cooling",
-            "high-speed",
-            "nand"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "20bc5c0f0d254a39",
-          "title": "12檔成分股集體亮燈！它今日狂飆近9％ 成台股最狂被動ETF - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JV040d3RBdUtQZmhvbUtVZzVNQ0ktbXJJMkx2ejQxbnl1dlVLajRDZlktTTU4bFpULVBGcmhWSEhjd1B3aHpOOEZxUQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 1,
-          "published_at": "2026-12-16T22:10:04+08:00",
-          "industries": [
-            "high-speed"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "917d8a466e80dd80",
-          "title": "台鋼3.0啟動 集結五虎攻光通訊生態系 友訊扮出海口明年Q4啟動出貨",
-          "url": "https://news.cnyes.com/news/id/6692969",
-          "sources": [
-            "鉅亨網·台股"
-          ],
-          "count": 1,
-          "published_at": "2026-12-16T17:28:34+08:00",
-          "industries": [
-            "high-speed",
-            "optical",
-            "quantum"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "b9cc904282eb2c8e",
-          "title": "Palit同德入列NVIDIA RTX Spark夥伴推出搭載N1X與128GB統一記憶體的迷你電腦 (254920) - Cool3c",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZQlFjdjE5QWl6RncxNDBna2lTM1RwcUdWa051TWZSVkhmWlgyckVzWGpMVE04dkgtalB4d1BrRDFPTU9Fd0lGSEcteHFDQQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 1,
-          "published_at": "2026-12-16T15:35:00+08:00",
-          "industries": [
-            "high-speed"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "b2db880eaddf559a",
-          "title": "意法半導體收購雷射晶片技術擬在法國量產| 優分析 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSVI0YWI1VVp3SGFRZVI0V0hoZHc4eTBXZTZTX2ZlRzNpYldsRWMwY1BQTjZoRzBNLTNTMWQ0MHRBV3QwTnRwU19vZGQ5aWVHQ1Q5MlN3?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 1,
-          "published_at": "2026-12-16T15:25:14+08:00",
-          "industries": [
-            "high-speed"
-          ],
-          "source_types": [
-            "news"
-          ]
-        }
-      ]
-    },
-    {
-      "rank": 16,
       "id": "gpu",
       "name": "GPU",
       "group": "AI",
-      "heat_score": 25.0,
+      "heat_score": 25.8,
       "acceleration": -40.5,
       "news_count": 3,
       "social_mentions": 0,
@@ -2977,14 +2825,14 @@
       "coverage": 100,
       "trend": "falling",
       "parts": {
-        "news_volume": 51.2,
-        "news_accel": 1.4,
+        "news_volume": 52.5,
+        "news_accel": 3.4,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 78.4,
         "market": 30.7
       },
-      "summary": "GPU 熱度分數 25，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "GPU 熱度分數 26，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
         "過去 72 小時聚出 89 個相關事件，其中綜合媒體報導 3 則",
         "最近 24 小時報導量比前兩天平均少 40%，熱度在退",
@@ -3155,12 +3003,394 @@
       ]
     },
     {
+      "rank": 16,
+      "id": "high-speed",
+      "name": "高速傳輸",
+      "group": "通訊",
+      "heat_score": 25.7,
+      "acceleration": 64.7,
+      "news_count": 1,
+      "social_mentions": 0,
+      "official_events": 6,
+      "event_count": 32,
+      "market_move": 5.66,
+      "coverage": 100,
+      "trend": "rising",
+      "parts": {
+        "news_volume": 26.3,
+        "news_accel": 45.7,
+        "social_volume": 0.0,
+        "social_accel": 0.0,
+        "official": 37.2,
+        "market": 100.0
+      },
+      "summary": "高速傳輸 熱度分數 26，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "why_hot": [
+        "過去 72 小時聚出 32 個相關事件，其中綜合媒體報導 1 則",
+        "最近 24 小時的報導量比前兩天平均高出 65%",
+        "有 6 筆官方重大訊息／月營收變動落在這個產業"
+      ],
+      "key_events": [
+        "2383 台光電｜月營收年增 +226.1%"
+      ],
+      "ai_generated": false,
+      "confidence": 0.0,
+      "stocks": [
+        {
+          "code": "2313",
+          "name": "華通",
+          "highlighted": true
+        },
+        {
+          "code": "3665",
+          "name": "貿聯-KY",
+          "highlighted": true
+        },
+        {
+          "code": "6807",
+          "name": "峰岧",
+          "highlighted": true
+        },
+        {
+          "code": "3023",
+          "name": "信邦",
+          "highlighted": true
+        }
+      ],
+      "events": [
+        {
+          "id": "5184e73932cf6187",
+          "title": "2383 台光電｜月營收年增 +226.1%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2383&t=rev",
+          "sources": [
+            "證交所·月營收"
+          ],
+          "count": 3,
+          "published_at": "2026-12-15T00:00:00+08:00",
+          "industries": [
+            "ccl",
+            "high-speed"
+          ],
+          "source_types": [
+            "official"
+          ]
+        },
+        {
+          "id": "55b5ec416b39838b",
+          "title": "鎧俠開發全新 EG8 系列 PCIe 5.0 客戶端 SSD - 巴士的報",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTjFxRFduQ3hnMnRVeGVsYUtGOEtqdDNiRV9VeEJ5bW1hYm1VMHYzeWRUcUs4c2FnUlRXWTJET0hzaVljVmpsUDB4RXotLWVYNFlZQXFKbGdVOUxxTjhZVk5UeWc3RS0td0NoQkd3cHNudTRzMzk5aUg4RWZoTHhnUjRCOU9hWnNfcmN0ZEZ2QkJJdFc2NkU4SV9BV0pTQjZhYk5naDFtMzliMVdQMmUyVkJ5MFlFUEV5RlNZdlpvWGd4QVRwOTQ4Vl9aMzlwcGhKN0hkLWFkNldKcmZoY01ZTFRNNGdxSzNfUGtUN28yYi03Y19XOFp5cS11Uk02NzBydUU4?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T10:46:25+08:00",
+          "industries": [
+            "high-speed",
+            "nand"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "4c6e82cc072f4db6",
+          "title": "【10:26 即時新聞】嘉澤(3533)股價走強，AI伺服器連接器題材再受關注 - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ3lRS3BkY3RVYlBaS3h1WU0wVlE3c3VOVmFkeVloZ0FRX1N5aEhVM1JTeXZuQk1JOEJPaGlzamdnRE95Q0k0Y3Q4NlJHUEFJMGVvT0wwYUZvZFowcV9mcTd2OUs2ZEJnU2Jwd3o0ZHFFZGlPNTM1TW9KNEVqTGRpTTNpQVFFNlRBbFZjVk13?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T10:27:10+08:00",
+          "industries": [
+            "ai-server",
+            "high-speed"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "24b9a5e28d4bb2ee",
+          "title": "Edge AI帶動SSD散熱新商機！宇瞻推三大散熱技術 工作溫度最高降27% - 鏡報",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zMWljbmkzUDk4dDJCZ25JZFpFRUdwVW10ZjliVEJYNWNKRV9HcG1UMHRqaHFxNmc5M19lYURtTVRISjZsN2FEMUZLNkRudmJ4a0Yw?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-15T11:47:00+08:00",
+          "industries": [
+            "cooling",
+            "high-speed",
+            "nand"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "20bc5c0f0d254a39",
+          "title": "12檔成分股集體亮燈！它今日狂飆近9％ 成台股最狂被動ETF - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JV040d3RBdUtQZmhvbUtVZzVNQ0ktbXJJMkx2ejQxbnl1dlVLajRDZlktTTU4bFpULVBGcmhWSEhjd1B3aHpOOEZxUQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 1,
+          "published_at": "2026-12-16T22:10:04+08:00",
+          "industries": [
+            "high-speed"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "917d8a466e80dd80",
+          "title": "台鋼3.0啟動 集結五虎攻光通訊生態系 友訊扮出海口明年Q4啟動出貨",
+          "url": "https://news.cnyes.com/news/id/6692969",
+          "sources": [
+            "鉅亨網·台股"
+          ],
+          "count": 1,
+          "published_at": "2026-12-16T17:28:34+08:00",
+          "industries": [
+            "high-speed",
+            "optical",
+            "quantum"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "b9cc904282eb2c8e",
+          "title": "Palit同德入列NVIDIA RTX Spark夥伴推出搭載N1X與128GB統一記憶體的迷你電腦 (254920) - Cool3c",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZQlFjdjE5QWl6RncxNDBna2lTM1RwcUdWa051TWZSVkhmWlgyckVzWGpMVE04dkgtalB4d1BrRDFPTU9Fd0lGSEcteHFDQQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 1,
+          "published_at": "2026-12-16T15:35:00+08:00",
+          "industries": [
+            "high-speed"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "b2db880eaddf559a",
+          "title": "意法半導體收購雷射晶片技術擬在法國量產| 優分析 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSVI0YWI1VVp3SGFRZVI0V0hoZHc4eTBXZTZTX2ZlRzNpYldsRWMwY1BQTjZoRzBNLTNTMWQ0MHRBV3QwTnRwU19vZGQ5aWVHQ1Q5MlN3?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 1,
+          "published_at": "2026-12-16T15:25:14+08:00",
+          "industries": [
+            "high-speed"
+          ],
+          "source_types": [
+            "news"
+          ]
+        }
+      ]
+    },
+    {
       "rank": 17,
+      "id": "dram",
+      "name": "DRAM",
+      "group": "記憶體",
+      "heat_score": 23.2,
+      "acceleration": 53.8,
+      "news_count": 2,
+      "social_mentions": 0,
+      "official_events": 4,
+      "event_count": 57,
+      "market_move": 2.23,
+      "coverage": 100,
+      "trend": "rising",
+      "parts": {
+        "news_volume": 41.6,
+        "news_accel": 41.3,
+        "social_volume": 0.0,
+        "social_accel": 0.0,
+        "official": 14.8,
+        "market": 19.2
+      },
+      "summary": "DRAM 熱度分數 23，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "why_hot": [
+        "過去 72 小時聚出 57 個相關事件，其中綜合媒體報導 2 則",
+        "最近 24 小時的報導量比前兩天平均高出 54%",
+        "有 4 筆官方重大訊息／月營收變動落在這個產業"
+      ],
+      "key_events": [
+        "產業：DRAM盤中報價普遍下跌，其中DDR5 16Gb均價為52.5美元，跌幅1.32% - 富聯網"
+      ],
+      "ai_generated": false,
+      "confidence": 0.0,
+      "stocks": [
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "highlighted": true
+        },
+        {
+          "code": "3006",
+          "name": "晶豪科",
+          "highlighted": true
+        },
+        {
+          "code": "2344",
+          "name": "華邦電",
+          "highlighted": true
+        },
+        {
+          "code": "5347",
+          "name": "世界",
+          "highlighted": true
+        }
+      ],
+      "events": [
+        {
+          "id": "33ce5142c5fb398f",
+          "title": "產業：DRAM盤中報價普遍下跌，其中DDR5 16Gb均價為52.5美元，跌幅1.32% - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dIWnpNY1RSV2xaa1hfTzl6aHN6aWc5U1hDZnVCNE1uUEY2c0VWUl9yeGE2bm1mcnpjeV94YXFJazVQYVpiX2pRM1FieVU5Rl9PcE5aN0FhVWc0ZUdDYUNmaERGcWpQckZselhlUFE1dW4yVEM3NllZUldoY2VzZmNMenkyc3lB?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 6,
+          "published_at": "2026-12-16T11:21:00+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "a3c0ac66231ad58b",
+          "title": "《DRAM報價》12/15 8GbDDR41Gx8(2400MHz)收盤均價37.07美元 - 富聯網",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTRscVlIa3M3NEtnSkFfZUt2cWdkOUkzdHhFVGl6TEd5OS0yN3MycUtoVTJoeGMtdUZ5b3Q2YWJLUUxDRENfRWMwek9aaERLVVU5c3RYLTRBdm5SNG9vb2pJemttQVVpbGc1VU10MnFibklpOExLOTFhZ181RDNTUTFDdDNuVnYw?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-16T07:40:00+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "972cf28b180b6ed0",
+          "title": "Omdia：預估2028年DRAM價格轉跌，2029年跌幅更將擴大至30% - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybTk5YUhuQ1JDSmh1MktuTHhvY2Z0Y3JGbktuY3BXUWMyOVRjcjYyVDFCdlM3WlRIZHo3QTFPdUx1TVF5b2xReHlDSEVEX1FmUldsOFQwcWFQbldnRjNISGZ3dVZXWVlyeWc?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-15T21:02:37+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "41e8e0460bb2dd03",
+          "title": "外資示警記憶體「轉折點」！市場多空分歧：DRAM營收創高、NAND價格走跌 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wcjhVNWRNQTRnbmI3M2w0SnI5N1FYUlRCMFBVUHNBZnY1S2J2Z0hrX1U0TEYyRkcxcmg1SmxhcTJrYTNHQ2llUUZHVQ?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 3,
+          "published_at": "2026-12-15T01:51:15+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "f79343bcc15d74d7",
+          "title": "3006 晶豪科｜月營收年增 +411.8%",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3006&t=rev",
+          "sources": [
+            "證交所·月營收"
+          ],
+          "count": 3,
+          "published_at": "2026-12-15T00:00:00+08:00",
+          "industries": [
+            "dram",
+            "hbm",
+            "nand"
+          ],
+          "source_types": [
+            "official"
+          ]
+        },
+        {
+          "id": "4e6c7eaf5f8652de",
+          "title": "記憶體派對快結束？外資喊DRAM供需重回平衡 「這大廠」目標價850變450 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UTjQ4WHhZcVpVODZvOFpfbWZOS0ZBNS1GblZic2ZZZGtpel9SVFNheEladHZZcndDMHR3R21zMWwyNURvVkE4TGJVOA?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-16T01:05:25+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "2e1ab0622255a123",
+          "title": "三星計劃2027年投入535億美元擴建DRAM產能，Pyeongtaek新產能預計2028年起釋放 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5aVBIVndUbkdSNDZWanRteTB6MEFzcWRnRk1SUHhXYWlIMjI0NTRnQU44OFdVU2hQSTlsdHoxMHpmYUxubUt2cHIyUlhpQ2c?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-15T14:05:11+08:00",
+          "industries": [
+            "dram",
+            "hbm"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
+          "id": "1629b0161f38e3ba",
+          "title": "大行評級｜高盛：SK海力士管理層維持明年正面展望不變，韓股評級“買入” - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWmNxNElQckNhcUNyNmdlVzB0Ty01NzM0Q0ZBWHVwa2JVN2h5UXlzRFNqbHI3Nk9rX0ZyYWNUNXY2b3ZHWERSSm5WcW5ZR3pTLWdpMW1VV1dWOFRPcHlUQzdBQW80UWpxUEE?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-14T14:30:35+08:00",
+          "industries": [
+            "dram"
+          ],
+          "source_types": [
+            "news"
+          ]
+        }
+      ]
+    },
+    {
+      "rank": 18,
       "id": "networking",
       "name": "網通",
       "group": "通訊",
-      "heat_score": 23.5,
-      "acceleration": 11.1,
+      "heat_score": 22.7,
+      "acceleration": -8.8,
       "news_count": 4,
       "social_mentions": 0,
       "official_events": 3,
@@ -3169,14 +3399,14 @@
       "coverage": 100,
       "trend": "flat",
       "parts": {
-        "news_volume": 59.4,
-        "news_accel": 22.6,
+        "news_volume": 61.0,
+        "news_accel": 16.1,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 0.0,
         "market": 24.0
       },
-      "summary": "網通 熱度分數 24，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "網通 熱度分數 23，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
         "過去 72 小時聚出 86 個相關事件，其中綜合媒體報導 4 則",
         "有 3 筆官方重大訊息／月營收變動落在這個產業",
@@ -3349,201 +3579,12 @@
       ]
     },
     {
-      "rank": 18,
-      "id": "dram",
-      "name": "DRAM",
-      "group": "記憶體",
-      "heat_score": 23.4,
-      "acceleration": 63.2,
-      "news_count": 2,
-      "social_mentions": 0,
-      "official_events": 4,
-      "event_count": 57,
-      "market_move": 2.23,
-      "coverage": 100,
-      "trend": "rising",
-      "parts": {
-        "news_volume": 40.6,
-        "news_accel": 43.9,
-        "social_volume": 0.0,
-        "social_accel": 0.0,
-        "official": 14.8,
-        "market": 19.2
-      },
-      "summary": "DRAM 熱度分數 23，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
-      "why_hot": [
-        "過去 72 小時聚出 57 個相關事件，其中綜合媒體報導 2 則",
-        "最近 24 小時的報導量比前兩天平均高出 63%",
-        "有 4 筆官方重大訊息／月營收變動落在這個產業"
-      ],
-      "key_events": [
-        "產業：DRAM盤中報價普遍下跌，其中DDR5 16Gb均價為52.5美元，跌幅1.32% - 富聯網"
-      ],
-      "ai_generated": false,
-      "confidence": 0.0,
-      "stocks": [
-        {
-          "code": "2408",
-          "name": "南亞科",
-          "highlighted": true
-        },
-        {
-          "code": "3006",
-          "name": "晶豪科",
-          "highlighted": true
-        },
-        {
-          "code": "2344",
-          "name": "華邦電",
-          "highlighted": true
-        },
-        {
-          "code": "5347",
-          "name": "世界",
-          "highlighted": true
-        }
-      ],
-      "events": [
-        {
-          "id": "33ce5142c5fb398f",
-          "title": "產業：DRAM盤中報價普遍下跌，其中DDR5 16Gb均價為52.5美元，跌幅1.32% - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dIWnpNY1RSV2xaa1hfTzl6aHN6aWc5U1hDZnVCNE1uUEY2c0VWUl9yeGE2bm1mcnpjeV94YXFJazVQYVpiX2pRM1FieVU5Rl9PcE5aN0FhVWc0ZUdDYUNmaERGcWpQckZselhlUFE1dW4yVEM3NllZUldoY2VzZmNMenkyc3lB?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 6,
-          "published_at": "2026-12-16T11:21:00+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "a3c0ac66231ad58b",
-          "title": "《DRAM報價》12/15 8GbDDR41Gx8(2400MHz)收盤均價37.07美元 - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOTRscVlIa3M3NEtnSkFfZUt2cWdkOUkzdHhFVGl6TEd5OS0yN3MycUtoVTJoeGMtdUZ5b3Q2YWJLUUxDRENfRWMwek9aaERLVVU5c3RYLTRBdm5SNG9vb2pJemttQVVpbGc1VU10MnFibklpOExLOTFhZ181RDNTUTFDdDNuVnYw?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-16T07:40:00+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "972cf28b180b6ed0",
-          "title": "Omdia：預估2028年DRAM價格轉跌，2029年跌幅更將擴大至30% - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBybTk5YUhuQ1JDSmh1MktuTHhvY2Z0Y3JGbktuY3BXUWMyOVRjcjYyVDFCdlM3WlRIZHo3QTFPdUx1TVF5b2xReHlDSEVEX1FmUldsOFQwcWFQbldnRjNISGZ3dVZXWVlyeWc?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T21:02:37+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "41e8e0460bb2dd03",
-          "title": "外資示警記憶體「轉折點」！市場多空分歧：DRAM營收創高、NAND價格走跌 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wcjhVNWRNQTRnbmI3M2w0SnI5N1FYUlRCMFBVUHNBZnY1S2J2Z0hrX1U0TEYyRkcxcmg1SmxhcTJrYTNHQ2llUUZHVQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T01:51:15+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "f79343bcc15d74d7",
-          "title": "3006 晶豪科｜月營收年增 +411.8%",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3006&t=rev",
-          "sources": [
-            "證交所·月營收"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T00:00:00+08:00",
-          "industries": [
-            "dram",
-            "hbm",
-            "nand"
-          ],
-          "source_types": [
-            "official"
-          ]
-        },
-        {
-          "id": "4e6c7eaf5f8652de",
-          "title": "記憶體派對快結束？外資喊DRAM供需重回平衡 「這大廠」目標價850變450 - 三立新聞",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UTjQ4WHhZcVpVODZvOFpfbWZOS0ZBNS1GblZic2ZZZGtpel9SVFNheEladHZZcndDMHR3R21zMWwyNURvVkE4TGJVOA?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-16T01:05:25+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "2e1ab0622255a123",
-          "title": "三星計劃2027年投入535億美元擴建DRAM產能，Pyeongtaek新產能預計2028年起釋放 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5aVBIVndUbkdSNDZWanRteTB6MEFzcWRnRk1SUHhXYWlIMjI0NTRnQU44OFdVU2hQSTlsdHoxMHpmYUxubUt2cHIyUlhpQ2c?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-15T14:05:11+08:00",
-          "industries": [
-            "dram",
-            "hbm"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
-          "id": "1629b0161f38e3ba",
-          "title": "大行評級｜高盛：SK海力士管理層維持明年正面展望不變，韓股評級“買入” - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWmNxNElQckNhcUNyNmdlVzB0Ty01NzM0Q0ZBWHVwa2JVN2h5UXlzRFNqbHI3Nk9rX0ZyYWNUNXY2b3ZHWERSSm5WcW5ZR3pTLWdpMW1VV1dWOFRPcHlUQzdBQW80UWpxUEE?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 2,
-          "published_at": "2026-12-14T14:30:35+08:00",
-          "industries": [
-            "dram"
-          ],
-          "source_types": [
-            "news"
-          ]
-        }
-      ]
-    },
-    {
       "rank": 19,
       "id": "nand",
       "name": "NAND",
       "group": "記憶體",
-      "heat_score": 22.9,
-      "acceleration": 11.1,
+      "heat_score": 22.5,
+      "acceleration": -2.1,
       "news_count": 2,
       "social_mentions": 0,
       "official_events": 9,
@@ -3552,14 +3593,14 @@
       "coverage": 100,
       "trend": "flat",
       "parts": {
-        "news_volume": 40.6,
-        "news_accel": 22.6,
+        "news_volume": 41.6,
+        "news_accel": 18.8,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 60.9,
         "market": 2.2
       },
-      "summary": "NAND 熱度分數 23，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "NAND 熱度分數 22，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
         "過去 72 小時聚出 67 個相關事件，其中綜合媒體報導 2 則",
         "有 9 筆官方重大訊息／月營收變動落在這個產業",
@@ -3738,17 +3779,17 @@
       "name": "散熱",
       "group": "零組件",
       "heat_score": 22.4,
-      "acceleration": -11.1,
+      "acceleration": -20.0,
       "news_count": 2,
       "social_mentions": 0,
       "official_events": 8,
-      "event_count": 75,
+      "event_count": 76,
       "market_move": 3.26,
       "coverage": 100,
       "trend": "flat",
       "parts": {
-        "news_volume": 40.6,
-        "news_accel": 13.5,
+        "news_volume": 41.6,
+        "news_accel": 11.6,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 53.9,
@@ -3756,7 +3797,7 @@
       },
       "summary": "散熱 熱度分數 22，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 75 個相關事件，其中綜合媒體報導 2 則",
+        "過去 72 小時聚出 76 個相關事件，其中綜合媒體報導 2 則",
         "有 8 筆官方重大訊息／月營收變動落在這個產業",
         "成分股當日平均波動 3.26%"
       ],
@@ -3848,22 +3889,6 @@
           ]
         },
         {
-          "id": "08b276c55baf0308",
-          "title": "瑞聲(02018.HK)3.2MW/4.5MW超高功率液冷CDU全球化量產交付財經新聞Financial News - AAstocks",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlE5aW1hazhlZWF0TjF4YnVFX0xhQzNYRjYyd0lnR1RjMS05TkctMnZhaTBXQXN3WlFmMnZlbGszSWdYNWduNWdoZmstUnRMUW4yRXllRkFKU2xSQ0h4T25vb3pRS29wdGpBNm5oMC1ZTTNjTHZoY0czWWJrcm5wbG9hVmhsZw?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-15T14:50:00+08:00",
-          "industries": [
-            "cooling"
-          ],
-          "source_types": [
-            "news"
-          ]
-        },
-        {
           "id": "5b4b72efbcfdd701",
           "title": "8271 宇瞻 - 【即時新聞】宇瞻強攻邊緣AI商機，推出SSD散熱技術最高降溫約27%！ - 股市爆料同學會 - CMoney",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rZ2VVeW80TFlxdXhhc2twMmpYRlZXdWJOclBqOWplSE5mVkU2OGtManpjalNpWjBTQUd5SFNDNFY1S2h4M1c2aVg5WS1MaWl1RW9pdHdyRU0?oc=5",
@@ -3928,6 +3953,22 @@
           "source_types": [
             "news"
           ]
+        },
+        {
+          "id": "debfaeb621f77591",
+          "title": "討論牆 | 〈一詮法說〉直球回應AI雜音 明年散熱營收占比衝逾6成 客戶擴產訂單喊至2028年 - LINE TODAY",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jUHNfOExxbzg3UmxRejM2WGM2bk9xZ0pJOGVKMWZhTV9QdDU5S2VEN1ZqWWw4UWxsOVdrREphc2ozc2VLdFhQR3QxM2JMTk42NUFpbXh5LVBTQzFRWW56X3NuVy0?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 2,
+          "published_at": "2026-12-15T18:07:23+08:00",
+          "industries": [
+            "cooling"
+          ],
+          "source_types": [
+            "news"
+          ]
         }
       ]
     },
@@ -3936,7 +3977,7 @@
       "id": "atp",
       "name": "封裝測試",
       "group": "半導體",
-      "heat_score": 14.9,
+      "heat_score": 15.5,
       "acceleration": -44.0,
       "news_count": 1,
       "social_mentions": 0,
@@ -3946,14 +3987,14 @@
       "coverage": 100,
       "trend": "falling",
       "parts": {
-        "news_volume": 25.6,
-        "news_accel": 0.0,
+        "news_volume": 26.3,
+        "news_accel": 2.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 37.2,
         "market": 70.4
       },
-      "summary": "封裝測試 熱度分數 15，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "封裝測試 熱度分數 16，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
         "過去 72 小時聚出 29 個相關事件，其中綜合媒體報導 1 則",
         "最近 24 小時報導量比前兩天平均少 44%，熱度在退",
@@ -4133,27 +4174,27 @@
       "id": "hbm",
       "name": "HBM",
       "group": "記憶體",
-      "heat_score": 14.5,
-      "acceleration": -42.2,
+      "heat_score": 14.6,
+      "acceleration": -48.9,
       "news_count": 1,
       "social_mentions": 0,
       "official_events": 8,
-      "event_count": 51,
+      "event_count": 52,
       "market_move": 2.53,
       "coverage": 100,
       "trend": "falling",
       "parts": {
-        "news_volume": 25.6,
-        "news_accel": 0.7,
+        "news_volume": 26.3,
+        "news_accel": 0.0,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 53.9,
         "market": 26.3
       },
-      "summary": "HBM 熱度分數 14，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "HBM 熱度分數 15，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 51 個相關事件，其中綜合媒體報導 1 則",
-        "最近 24 小時報導量比前兩天平均少 42%，熱度在退",
+        "過去 72 小時聚出 52 個相關事件，其中綜合媒體報導 1 則",
+        "最近 24 小時報導量比前兩天平均少 49%，熱度在退",
         "有 8 筆官方重大訊息／月營收變動落在這個產業"
       ],
       "key_events": [
@@ -4274,9 +4315,9 @@
           ]
         },
         {
-          "id": "70f7ab8c7463799f",
-          "title": "長約到期迎升價窗口 大摩：美光HBM售價明年有望翻倍 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAybEljbkNrWDNfSlQtN0J3UFZ1ODJGRWFKdTBPZmpaX1lpbmRCcHBaemRDQVJmaV9RTXYyZE9EWGRTUmZxTjNXREdxQzBWQl93UlZUbEI4dHJLckJmWk0zNUt3djUyandQaE1V?oc=5",
+          "id": "2125b65ceced2472",
+          "title": "長約到期迎漲價窗口 大摩：美光HBM售價明年有望翻倍 - AAstocks",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMVVjd0ZBOENMQUk1SFRZRTBmMWhBN3hsRDM1QVQxdXFXcHc0ZHdpS3RhMzZ3WkRoQWRhVE81bDJoQ3NGVU11X3NPMWdnNVRwb2tiVFk2MkJaTUtwQTJWbnhYbnYzbnRFbHRYcDVoTWdFT2JZYnJQbDhpZzRETG9RcGh2X2ZWTUFoRnRsNEZxanlVMTV2VnZBXzhsU0hZdw?oc=5",
           "sources": [
             "Google News"
           ],
@@ -4330,27 +4371,27 @@
       "id": "ccl",
       "name": "CCL",
       "group": "零組件",
-      "heat_score": 10.7,
-      "acceleration": 36.4,
+      "heat_score": 11.5,
+      "acceleration": 42.9,
       "news_count": 0,
       "social_mentions": 0,
       "official_events": 4,
-      "event_count": 35,
+      "event_count": 34,
       "market_move": 3.66,
       "coverage": 100,
       "trend": "rising",
       "parts": {
         "news_volume": 0.0,
-        "news_accel": 32.9,
+        "news_accel": 36.9,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 14.8,
         "market": 53.0
       },
-      "summary": "CCL 熱度分數 11，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "CCL 熱度分數 12，趨勢 上升。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 35 個相關事件，其中綜合媒體報導 0 則",
-        "最近 24 小時的報導量比前兩天平均高出 36%",
+        "過去 72 小時聚出 34 個相關事件，其中綜合媒體報導 0 則",
+        "最近 24 小時的報導量比前兩天平均高出 43%",
         "有 4 筆官方重大訊息／月營收變動落在這個產業"
       ],
       "key_events": [
@@ -4518,28 +4559,28 @@
       "id": "power",
       "name": "電源",
       "group": "零組件",
-      "heat_score": 8.8,
-      "acceleration": -29.4,
+      "heat_score": 9.7,
+      "acceleration": -22.2,
       "news_count": 0,
       "social_mentions": 0,
       "official_events": 9,
-      "event_count": 24,
+      "event_count": 25,
       "market_move": 2.68,
       "coverage": 100,
-      "trend": "falling",
+      "trend": "flat",
       "parts": {
         "news_volume": 0.0,
-        "news_accel": 6.0,
+        "news_accel": 10.7,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 60.9,
         "market": 29.9
       },
-      "summary": "電源 熱度分數 9，趨勢 下降。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
+      "summary": "電源 熱度分數 10，趨勢 持平。以下為依實際抓到的資料統計的結果，未經 AI 改寫。",
       "why_hot": [
-        "過去 72 小時聚出 24 個相關事件，其中綜合媒體報導 0 則",
-        "最近 24 小時報導量比前兩天平均少 29%，熱度在退",
-        "有 9 筆官方重大訊息／月營收變動落在這個產業"
+        "過去 72 小時聚出 25 個相關事件，其中綜合媒體報導 0 則",
+        "有 9 筆官方重大訊息／月營收變動落在這個產業",
+        "成分股當日平均波動 2.68%"
       ],
       "key_events": [
         "3576 聯合再生｜月營收年增 +59.1%"
@@ -4595,6 +4636,22 @@
           ]
         },
         {
+          "id": "ade5847cb34bcfb8",
+          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:e912e9c96094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SbmpXSFlTMEVxVV94UzE1ZHA3VWp5VFFrZWIyMGQ5ODQ0UFcxcmlRYjdJaGtmbC04VGFRZk1ZbHUwV2FpNkRnLXFpQTVGNVdOZzdBUFVPdndxRkc2S2pWcy10dHJYZw?oc=5",
+          "sources": [
+            "Google News"
+          ],
+          "count": 4,
+          "published_at": "2026-12-14T22:12:53+08:00",
+          "industries": [
+            "power"
+          ],
+          "source_types": [
+            "news"
+          ]
+        },
+        {
           "id": "e3d2b472fa537a2f",
           "title": "2301 光寶科｜月營收年增 +54.5%",
           "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2301&t=rev",
@@ -4608,22 +4665,6 @@
           ],
           "source_types": [
             "official"
-          ]
-        },
-        {
-          "id": "52ecb78f57f81124",
-          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:459fe8fe8094b:0 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NGZ3NFVXSHZic3h5S0ZwZWNhelBxR1V6VkpJRVBweXYtRjBJbmdxdzV4MlczSXJtc25ybGFvbThLV2RZRjFqYkpMeHhHSlFKVUljUlpQSVc5T0laQWhjbzFQc0piQQ?oc=5",
-          "sources": [
-            "Google News"
-          ],
-          "count": 3,
-          "published_at": "2026-12-14T21:19:22+08:00",
-          "industries": [
-            "power"
-          ],
-          "source_types": [
-            "news"
           ]
         },
         {
@@ -4691,14 +4732,14 @@
           ]
         },
         {
-          "id": "1280b9ff3aa49d2f",
-          "title": "高階顯卡的強力後盾，振華SUPER FLOWER LEADEX VIII PLATINUM PRO 1200W ATX3.1 白金牌電源供應器-還有Cybenetics 雙白金牌認證加持！ - ePrice.TW",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UOS1KTUQwZVd6cDBFVFJlV0xkakdwQnpFVVdndWZSOUdVWU9xYVhSOUpIRFI5Z0JrWUJ3cG96NmdoWTVpLUhIcjYzX0hLd1NhWTNzN3c1eUx5NFRq?oc=5",
+          "id": "4dce6e8bcf00bc28",
+          "title": "焦點股》台達電：買盤助攻 觸底反彈翻紅 - 自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4OHM1eXJITUhNd2txc2c3SUhaNzBoTU05c2ZaNDd0cWxYZVdVSjZGVUFYci00Nk45NnNBeW5vMXBGd0h1ZXZ5ZlprbXhqWUs4VTR4MDJTczM?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 1,
-          "published_at": "2026-12-16T07:41:00+08:00",
+          "published_at": "2026-12-16T11:14:58+08:00",
           "industries": [
             "power"
           ],
@@ -4713,7 +4754,7 @@
       "id": "cowos",
       "name": "CoWoS",
       "group": "半導體",
-      "heat_score": 8.2,
+      "heat_score": 8.5,
       "acceleration": -33.3,
       "news_count": 0,
       "social_mentions": 0,
@@ -4724,7 +4765,7 @@
       "trend": "falling",
       "parts": {
         "news_volume": 0.0,
-        "news_accel": 4.4,
+        "news_accel": 6.3,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 46.1,
@@ -4792,14 +4833,14 @@
           ]
         },
         {
-          "id": "138386ead89a82fb",
-          "title": "這大廠通吃CoWoS與CPO雙題材 目標價曝光 - 鏡週刊Mirror Media",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKOF9wblBxdW1LWnpfOXZtRko4eDVkV3VKQzVTcnoyUEY1cmpEbk9lZFA2ZFJnSEROaTVndUlmSC1GMjVGQ0NMVVdmQnBYVW1SZ2l5VGVINmRwdDkt?oc=5",
+          "id": "5e2a4433bc99581b",
+          "title": "11月營收年增234%！「這大廠」通吃CoWoS與CPO雙題材 目標價喊1100元 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFblByVjhEYUxlX3BueGFFbllEQTJVczEzcTNUa2hlQ3dkZC11Sjg4SndaQ3E1ckJheUlWSlE1dEF6YzMyVzZxVEJqSQ?oc=5",
           "sources": [
             "Google News"
           ],
           "count": 2,
-          "published_at": "2026-12-15T01:00:00+08:00",
+          "published_at": "2026-12-15T01:04:35+08:00",
           "industries": [
             "cowos"
           ],
@@ -4914,8 +4955,8 @@
       "id": "semi-equip",
       "name": "半導體設備",
       "group": "半導體",
-      "heat_score": 8.1,
-      "acceleration": 23.8,
+      "heat_score": 7.6,
+      "acceleration": 14.3,
       "news_count": 0,
       "social_mentions": 0,
       "official_events": 3,
@@ -4925,7 +4966,7 @@
       "trend": "flat",
       "parts": {
         "news_volume": 0.0,
-        "news_accel": 27.8,
+        "news_accel": 25.4,
         "social_volume": 0.0,
         "social_accel": 0.0,
         "official": 0.0,
@@ -4977,7 +5018,7 @@
           "sources": [
             "Google News"
           ],
-          "count": 5,
+          "count": 4,
           "published_at": "2026-12-16T15:58:35+08:00",
           "industries": [
             "robotics",
@@ -5165,7 +5206,7 @@
       "sources": [
         "MoneyDJ"
       ],
-      "count": 13,
+      "count": 15,
       "published_at": "2026-12-16T18:34:15+08:00",
       "industries": [],
       "source_types": [
@@ -5217,7 +5258,7 @@
       "sources": [
         "MoneyDJ"
       ],
-      "count": 13,
+      "count": 12,
       "published_at": "2026-12-16T16:51:00+08:00",
       "industries": [],
       "source_types": [
@@ -5243,14 +5284,14 @@
           "published_at": "2026-12-16T16:42:00+08:00"
         },
         {
-          "title": "復華貨幣市場基金十一月市場綜合評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXNmLU1xZU5uR3c4X3dDX3kwRVJEanZ5MnVha1ZHMlJ0ZUxjZWZOZDJoMkJYeXdoejl2SXduMEhBUGV2MUNIT2xYakZ3ZzRPZnhEZjJMTTg1d3hpdlJRc1h2YjkwbjFkTnlMU1Jfc3ZTNDJUSE5IR3pFQ3diNmFuV2NUbGtlYU5BUVZ5OVVMVzlMYnJHVXRJ?oc=5",
+          "title": "復華復華基金十一月市場綜合評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHdRcTB0Vy1jc1d2V1JJc3VIY2RnTDd6SDFnWExGNU5neTFXNTZPOW5UWXZ6VE5MSi00cGZFelpjWUZ2OXpPVkVhc1ZEWW5QUGo5RnJ3Vjl6ZE05Y3A0OFVsN2RJdlY3YjdVeVBFSV80N0JEcVpwc2xteFNTRjJhYXdlYWN5WEdocVJ0V1lBaGRqOHRheG4w?oc=5",
           "source": "MoneyDJ",
           "published_at": "2026-12-16T16:40:00+08:00"
         },
         {
-          "title": "復華復華基金十一月市場綜合評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHdRcTB0Vy1jc1d2V1JJc3VIY2RnTDd6SDFnWExGNU5neTFXNTZPOW5UWXZ6VE5MSi00cGZFelpjWUZ2OXpPVkVhc1ZEWW5QUGo5RnJ3Vjl6ZE05Y3A0OFVsN2RJdlY3YjdVeVBFSV80N0JEcVpwc2xteFNTRjJhYXdlYWN5WEdocVJ0V1lBaGRqOHRheG4w?oc=5",
+          "title": "復華貨幣市場基金十一月市場綜合評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXNmLU1xZU5uR3c4X3dDX3kwRVJEanZ5MnVha1ZHMlJ0ZUxjZWZOZDJoMkJYeXdoejl2SXduMEhBUGV2MUNIT2xYakZ3ZzRPZnhEZjJMTTg1d3hpdlJRc1h2YjkwbjFkTnlMU1Jfc3ZTNDJUSE5IR3pFQ3diNmFuV2NUbGtlYU5BUVZ5OVVMVzlMYnJHVXRJ?oc=5",
           "source": "MoneyDJ",
           "published_at": "2026-12-16T16:40:00+08:00"
         },
@@ -5315,58 +5356,6 @@
       ]
     },
     {
-      "id": "a15d7f808d5e96be",
-      "title": "合庫貨幣市場基金十一月份經理人評論 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTVxa2hKY0tlWFhiWWhqZXpXMUcwaDJMS19QRzgyNDdtWnJpRnFnWnZQbUVHTWZ2cERud1ZFNGxacHRISWNFbXVKazluVnhrLWRsbk5yQlRSUDF2NVlLN242RU1zdjVGWERVbTNFX1RxMXBtNXh3LVNkWGxlOTNLUXdrYmc5MnpyS2tRWGJRUEUzek9SMHQ4?oc=5",
-      "sources": [
-        "MoneyDJ"
-      ],
-      "count": 7,
-      "published_at": "2026-12-16T16:29:00+08:00",
-      "industries": [],
-      "source_types": [
-        "news"
-      ],
-      "members": [
-        {
-          "title": "合庫貨幣市場基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTVxa2hKY0tlWFhiWWhqZXpXMUcwaDJMS19QRzgyNDdtWnJpRnFnWnZQbUVHTWZ2cERud1ZFNGxacHRISWNFbXVKazluVnhrLWRsbk5yQlRSUDF2NVlLN242RU1zdjVGWERVbTNFX1RxMXBtNXh3LVNkWGxlOTNLUXdrYmc5MnpyS2tRWGJRUEUzek9SMHQ4?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:29:00+08:00"
-        },
-        {
-          "title": "合庫台灣基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3l0VlJyZVEwOWthY0pvY1dLWXRWZWNscjVQYlZDMlhiMzRHS0xobkJBM29meFk0NkNYS0xoSkw2QVhITEt1N0Y5VXJFdV93VWFrMjduV2lyOXBrRlhXd1A5bE9NdFlCbXFzOU54dXlnSURJZUprZWlPX0YyakozZU9mNl8zNkw1RDdDRTFzS1JDMXRnWnVZ?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:25:00+08:00"
-        },
-        {
-          "title": "兆豐豐台灣基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHhaT2VXMXZSRlBjZ3RKdXFJRkhzZ0hLLVhqbnZLc0ZaMkdlclpUSlpsSFpvQzBrTmlhczV1QWhCQnJCQU0wOWZtdkhFODJzaldRV0YxOXZQUW1vT0ZJNlhHMlZJdnN4UGxKUG1lZHloV1o2bGVsRVVZQ2JYWk82eVd4YWs0VUpnNE10SXZOcmo0bXpCanFj?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:12:00+08:00"
-        },
-        {
-          "title": "兆豐電子基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGcwamk3ZWhHWHdZRUhCbUNHM0VEWjZ1MVkxUVBpZHRidmZhWFVXU1duTWY2UVduZ1g4enY3b2Y3ZDNGOE5BOHhjT2RZU0pqZmdMYXBPNndxUEJ1bTkxMXVfeDFmWGxqNUszVXRsbjcxb24tbkdWU0ppTVNXNmhVNTNMZ1B0YUh0NS1idHJpVUg4WG9XRHBv?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:11:00+08:00"
-        },
-        {
-          "title": "兆豐萬全基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1hxSkRlQVY3dkxpNFFRaGFXUkdxbTVCUUZmc2tOS3NURDgtbDhMdzJ4NmlFYU15NTRLUUlwMjdTSWlHWXEyRjFOc0FSUnFBVzRJOVhGVGc2TkZJaDhqU3VCeXZGNzdWTS16SlQ1YkJ1aDRMYlN5bV92V205cEhZWmJNdy0xUUxhVlVTTWpBTjAxWFNkZFlV?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:10:00+08:00"
-        },
-        {
-          "title": "兆豐第一基金十一月份經理人評論 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmVDNmNfamVGcHp0RUFxUEhtOUdSZDktMUVnWmVtSmN2SGJzeWtudWN6bmhYSVg5QlhfTVBzUEQ3TW84U0x1S2dPNERGanptNkRDSzhEdmZPalNQdGhGeWRZSnE5cVgwcWJYUzdtYUlUUXhQa2pXcDZod3NncE5DSkQ4clZtWDZmZXRkaGtlRzdveEtsWm5Z?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T16:09:00+08:00"
-        }
-      ]
-    },
-    {
       "id": "4a26dc54fc1d5594",
       "title": "3167 大量｜係因本公司有價證券於集中交易市場達公布注意交易資訊標 準，故公布相關財務業務等重大訊息，以利投資人區別瞭解",
       "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3167&t=mops",
@@ -5422,6 +5411,58 @@
       ]
     },
     {
+      "id": "a15d7f808d5e96be",
+      "title": "合庫貨幣市場基金十一月份經理人評論 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTVxa2hKY0tlWFhiWWhqZXpXMUcwaDJMS19QRzgyNDdtWnJpRnFnWnZQbUVHTWZ2cERud1ZFNGxacHRISWNFbXVKazluVnhrLWRsbk5yQlRSUDF2NVlLN242RU1zdjVGWERVbTNFX1RxMXBtNXh3LVNkWGxlOTNLUXdrYmc5MnpyS2tRWGJRUEUzek9SMHQ4?oc=5",
+      "sources": [
+        "MoneyDJ"
+      ],
+      "count": 6,
+      "published_at": "2026-12-16T16:29:00+08:00",
+      "industries": [],
+      "source_types": [
+        "news"
+      ],
+      "members": [
+        {
+          "title": "合庫貨幣市場基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTVxa2hKY0tlWFhiWWhqZXpXMUcwaDJMS19QRzgyNDdtWnJpRnFnWnZQbUVHTWZ2cERud1ZFNGxacHRISWNFbXVKazluVnhrLWRsbk5yQlRSUDF2NVlLN242RU1zdjVGWERVbTNFX1RxMXBtNXh3LVNkWGxlOTNLUXdrYmc5MnpyS2tRWGJRUEUzek9SMHQ4?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:29:00+08:00"
+        },
+        {
+          "title": "合庫台灣基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3l0VlJyZVEwOWthY0pvY1dLWXRWZWNscjVQYlZDMlhiMzRHS0xobkJBM29meFk0NkNYS0xoSkw2QVhITEt1N0Y5VXJFdV93VWFrMjduV2lyOXBrRlhXd1A5bE9NdFlCbXFzOU54dXlnSURJZUprZWlPX0YyakozZU9mNl8zNkw1RDdDRTFzS1JDMXRnWnVZ?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:25:00+08:00"
+        },
+        {
+          "title": "兆豐豐台灣基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOHhaT2VXMXZSRlBjZ3RKdXFJRkhzZ0hLLVhqbnZLc0ZaMkdlclpUSlpsSFpvQzBrTmlhczV1QWhCQnJCQU0wOWZtdkhFODJzaldRV0YxOXZQUW1vT0ZJNlhHMlZJdnN4UGxKUG1lZHloV1o2bGVsRVVZQ2JYWk82eVd4YWs0VUpnNE10SXZOcmo0bXpCanFj?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:12:00+08:00"
+        },
+        {
+          "title": "兆豐電子基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVGcwamk3ZWhHWHdZRUhCbUNHM0VEWjZ1MVkxUVBpZHRidmZhWFVXU1duTWY2UVduZ1g4enY3b2Y3ZDNGOE5BOHhjT2RZU0pqZmdMYXBPNndxUEJ1bTkxMXVfeDFmWGxqNUszVXRsbjcxb24tbkdWU0ppTVNXNmhVNTNMZ1B0YUh0NS1idHJpVUg4WG9XRHBv?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:11:00+08:00"
+        },
+        {
+          "title": "兆豐萬全基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS1hxSkRlQVY3dkxpNFFRaGFXUkdxbTVCUUZmc2tOS3NURDgtbDhMdzJ4NmlFYU15NTRLUUlwMjdTSWlHWXEyRjFOc0FSUnFBVzRJOVhGVGc2TkZJaDhqU3VCeXZGNzdWTS16SlQ1YkJ1aDRMYlN5bV92V205cEhZWmJNdy0xUUxhVlVTTWpBTjAxWFNkZFlV?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:10:00+08:00"
+        },
+        {
+          "title": "兆豐第一基金十一月份經理人評論 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmVDNmNfamVGcHp0RUFxUEhtOUdSZDktMUVnWmVtSmN2SGJzeWtudWN6bmhYSVg5QlhfTVBzUEQ3TW84U0x1S2dPNERGanptNkRDSzhEdmZPalNQdGhGeWRZSnE5cVgwcWJYUzdtYUlUUXhQa2pXcDZod3NncE5DSkQ4clZtWDZmZXRkaGtlRzdveEtsWm5Z?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T16:09:00+08:00"
+        }
+      ]
+    },
+    {
       "id": "33ce5142c5fb398f",
       "title": "產業：DRAM盤中報價普遍下跌，其中DDR5 16Gb均價為52.5美元，跌幅1.32% - 富聯網",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3dIWnpNY1RSV2xaa1hfTzl6aHN6aWc5U1hDZnVCNE1uUEY2c0VWUl9yeGE2bm1mcnpjeV94YXFJazVQYVpiX2pRM1FieVU5Rl9PcE5aN0FhVWc0ZUdDYUNmaERGcWpQckZselhlUFE1dW4yVEM3NllZUldoY2VzZmNMenkyc3lB?oc=5",
@@ -5445,7 +5486,7 @@
         },
         {
           "title": "產業：DRAM報價週二普遍下跌，其中DDR5 16Gb均價為53.2美元，跌幅1.48% - 富聯網",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlJ3S1lXS0xzLWhzbnpUbkFTaFE1V1JwT1kxLTdJUWtMSFZZZ2I0N3d5eEZCQWFNVUwwMTlDYTVKTXBoZ2pZeHhRRjZQNUkyTndBbndRVnhEVXU2dFZnYWlnWHFPR216UHFjdXJwc284bFM2SnpaOG13YkRRU0JSOF9aWUVNaWlI?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ0Z0UVpoVkhEQ1pqZkZ2UXlobExBaXFONXI0SG1wdm1nTG0wOGVURzRzRlV5RFAxSVBqQUVpM2tJaTVLd3ZZUEtPbktjV19WNFlDTjlHLWJPb2swdUktcjVMOW5MV2tUYVFNVXE5NlBDT1F2ZzJJcExLMHV0ay1CT3dhR0lzd0d1?oc=5",
           "source": "Google News",
           "published_at": "2026-12-16T08:15:00+08:00"
         },
@@ -5631,55 +5672,6 @@
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0Y1lyT0VLc1JITU9aVHJYdXhWNmhjYzVVUEpGd1pOQTlZRmkyZ1pjTF93c25CY19GSjNQc3Z5eVVwTm5qbmxWR3Q5TFhCTmpJZWd1cXpRbVJfUdIBX0FVX3lxTE5LcUxkX1h2UURUaTFiVTJtSUFQbENwVjQ1T3dzb1NqT3p3eG84UFJURmhCZXVVWkg3OGxELUdMREdyeXVRYjRrTVIwRU1ac3VyVldacnhVMndZUzItWTN3?oc=5",
           "source": "Google News",
           "published_at": "2026-12-16T13:26:29+08:00"
-        }
-      ]
-    },
-    {
-      "id": "b930219ac1d98dba",
-      "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
-      "sources": [
-        "Google News"
-      ],
-      "count": 5,
-      "published_at": "2026-12-16T15:58:35+08:00",
-      "industries": [
-        "robotics",
-        "semi-equip"
-      ],
-      "source_types": [
-        "news"
-      ],
-      "members": [
-        {
-          "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T15:58:35+08:00"
-        },
-        {
-          "title": "ETF洞察｜港股通汽車ETF、機器人ETF和港股汽車ETF近5日升幅居前 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14S1hmLUVmbEtVM282dGp2cWxjMXRyR1hKM0ZlUGVkWTI1bnQ0UDBaQk55aGszVmhZOWhMak5OZk92bkdGSlM2dVo1bU5nQldTOWZzWVVPYS1Ia2NDUk84REVBck5VZzdyNWc?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T15:58:35+08:00"
-        },
-        {
-          "title": "ETF風向標｜半導體、機器人板塊領升，半導體設備ETF升3.55%，科創機械ETF和機器人ETF升2%，科創50ETF、科創半導體ETF和創業板ETF近5日“吸金”居前 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dHlDbm5UWlZRTUk0eWFxYnVYN1BlRmxqaEZJUFpBeThxbGdVRlFfenR2b210UW42cVlfRzVDWVljdWpka01SVFF2YWFNei1xOVEtcGNOOFUzUm92MlZ5V3hiOXJYaFF5S3c?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-15T18:46:16+08:00"
-        },
-        {
-          "title": "ETF收評｜科創50升0.8%，半導體、機器人板塊領升，半導體設備ETF升3.55%，科創半導體ETF、科創機械ETF和機器人ETF升2% - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pU09BbjJ3RWM0cllNYTR0WFdkQ3E5S3hyQ081ZU1VSWJBaF96d3pMV1VWdy1BQllLR0JYMllJSTloMDJPRDExVTFZZlc3M1BqQkUxd3hwNFk3VnNFc0lpOEdGSENEb1J5UUE?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-15T15:11:17+08:00"
-        },
-        {
-          "title": "ETF午評｜科創50升0.63%，機器人、半導體板塊領升，機器人ETF升2%，科創機械ETF、半導體設備ETF升1% - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNemZQR1p5R0xJVHVTVGV1ZzNMZzhUSnl1aUtmUHlCaG9nQ0x2WUcxUlFnNEF3eS0xUG5XVmR5WVY0eXE4X1ZOcmVqdWRNQjczTnhRRGRTYlhpRnY5LVJrT2JvTncyYWJQU0E?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-15T12:05:05+08:00"
         }
       ]
     },
@@ -6104,6 +6096,91 @@
       ]
     },
     {
+      "id": "b930219ac1d98dba",
+      "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
+      "sources": [
+        "Google News"
+      ],
+      "count": 4,
+      "published_at": "2026-12-16T15:58:35+08:00",
+      "industries": [
+        "robotics",
+        "semi-equip"
+      ],
+      "source_types": [
+        "news"
+      ],
+      "members": [
+        {
+          "title": "ETF風向標｜物理AI、算力領升，機器人ETF、通信ETF和創業板人工智能ETF升3%，科創半導體ETF、科創半導體設備ETF近20日升16%，科創50ETF、中證1000ETF和創業板ETF近5日“吸金”居前 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54ckh3NmV6dWtZUHlsN0ZRZ1U5OVlfOTNOLUJUVDFFazUtSGM0Vkd5bWhKZ3Y4eDRNaWdnTzJlZ25Zd2N1Y2Z1S0pMeWtxV3p5N1RybkNoRThITTJ4LVpNb3c2MER6Yk1MNHc?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-16T15:58:35+08:00"
+        },
+        {
+          "title": "ETF風向標｜半導體、機器人板塊領升，半導體設備ETF升3.55%，科創機械ETF和機器人ETF升2%，科創50ETF、科創半導體ETF和創業板ETF近5日“吸金”居前 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dHlDbm5UWlZRTUk0eWFxYnVYN1BlRmxqaEZJUFpBeThxbGdVRlFfenR2b210UW42cVlfRzVDWVljdWpka01SVFF2YWFNei1xOVEtcGNOOFUzUm92MlZ5V3hiOXJYaFF5S3c?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T18:46:16+08:00"
+        },
+        {
+          "title": "ETF收評｜科創50升0.8%，半導體、機器人板塊領升，半導體設備ETF升3.55%，科創半導體ETF、科創機械ETF和機器人ETF升2% - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pU09BbjJ3RWM0cllNYTR0WFdkQ3E5S3hyQ081ZU1VSWJBaF96d3pMV1VWdy1BQllLR0JYMllJSTloMDJPRDExVTFZZlc3M1BqQkUxd3hwNFk3VnNFc0lpOEdGSENEb1J5UUE?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T15:11:17+08:00"
+        },
+        {
+          "title": "ETF午評｜科創50升0.63%，機器人、半導體板塊領升，機器人ETF升2%，科創機械ETF、半導體設備ETF升1% - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNemZQR1p5R0xJVHVTVGV1ZzNMZzhUSnl1aUtmUHlCaG9nQ0x2WUcxUlFnNEF3eS0xUG5XVmR5WVY0eXE4X1ZOcmVqdWRNQjczTnhRRGRTYlhpRnY5LVJrT2JvTncyYWJQU0E?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T12:05:05+08:00"
+        }
+      ]
+    },
+    {
+      "id": "2bbb639d4ac2f3c1",
+      "title": "光焱推Insertion 3雷射光源新品 擴大矽光子檢測布局 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wZnFWazVLNzhCQ2dnSWxXQ1NNaERLcG11WXk1RjBjSDVNNTNFcWFXUm44LVZGTHdqQV9JRk1idGI1dHM5M18tWHRsVWN4MWZtM012OEdoOTRNeVc1bFAw0gFkQVVfeXFMTkQwa3lnQkZxYV9sN1lzMnNtYlphNkRjSHdqOC1NQUxwUGtiX0JkdjdOUzNrMzVOeVNfa1V0WG92aUVfSm1MMkVudmZkMnlHT1lwUktINFFtUEEyQ0VYck9wbm9fMg?oc=5",
+      "sources": [
+        "Google News"
+      ],
+      "count": 4,
+      "published_at": "2026-12-15T14:50:30+08:00",
+      "industries": [
+        "optical"
+      ],
+      "source_types": [
+        "news"
+      ],
+      "members": [
+        {
+          "title": "光焱推Insertion 3雷射光源新品 擴大矽光子檢測布局 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wZnFWazVLNzhCQ2dnSWxXQ1NNaERLcG11WXk1RjBjSDVNNTNFcWFXUm44LVZGTHdqQV9JRk1idGI1dHM5M18tWHRsVWN4MWZtM012OEdoOTRNeVc1bFAw0gFkQVVfeXFMTkQwa3lnQkZxYV9sN1lzMnNtYlphNkRjSHdqOC1NQUxwUGtiX0JkdjdOUzNrMzVOeVNfa1V0WG92aUVfSm1MMkVudmZkMnlHT1lwUktINFFtUEEyQ0VYck9wbm9fMg?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T14:50:30+08:00"
+        },
+        {
+          "title": "光焱推雷射測試光源新品 擴大矽光子檢測版圖 - 台視全球資訊網",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEsxdTJtdkhGeGNhdVhFVGJSS3B3VkFlcnhEd1NIbXFmbzJtVExyQ1dBTjczZVNHMDN0SWJFR1FqZVhqRW9VakVsMm9mUDNfTVl0akd0VUh5cnA3Qm9ZWXlZVGNvaGtJT3ZBajh6Q2FSQ2doYjF3aFN1Z0IwN0xqd3U5Z3pnMlZkVHg0emlpVTlzeVlVS1pCMDMtMG8?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T12:50:31+08:00"
+        },
+        {
+          "title": "光焱推出雷射測試光源系列產品擴大矽光子檢測布局| 產經 - 中央社 CNA",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94UTNnRWxnaVZ0MVRuSmFqYWRKSU1NLWhVN0dicmZ6WmlsNGY4Zzk2bnkwVWo0WXlpc0pPQW43Rnh2YkJOaEV3SFk0SHg3OFlkT1czX0VjVC12eGpUNkE?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T09:51:00+08:00"
+        },
+        {
+          "title": "搶攻AI與CPO龐大商機！光焱今發表雷射測試光源系列 矽光子檢測版圖再擴大 - 知新聞",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZUFA2SW8zUDM2RG1ITmo0dTZmTHJ3OC1JWHlrQmZHdGFjd2dBZ3NsdzVINkNJc0Fka1VwLTFDTzdGR0ZtbzI1a0hUNjYweEFtSks4bEJ5c2E0WFVBMUdENE9KX3paeGlxeW5nSHBqOA?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T09:20:00+08:00"
+        }
+      ]
+    },
+    {
       "id": "a8c8a3483a4ec2f5",
       "title": "討論牆 | 輝達海外GPU改「只租不賣」 下財年營收恐少246億美元 還得自己扛折舊 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMlIzM1RielYybHo4aHJqUE9aTy13aGZ2LUhqcGpFQ1FuOXJDcXdqYnFDTEFId0JZelVzdFVOUEd1aHVzZmJqMVZiaFJjMWIxRFZhbXRMWndtZHVaY2lQNmZWZTI?oc=5",
@@ -6236,44 +6313,44 @@
       ]
     },
     {
-      "id": "fd5a8410649f533a",
-      "title": "閎康攜是德科技建矽光子完整服務鏈 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlpUQU40STFHdmNhY3dZbzlXbDFuQ3NJbEZ1MzB5b2FzRzBnWFdIR3ZCSzJLWFU4YXFyXzVvS01mOXZIWUQ1bGVhNVREMS1aY3cwc3g5djVQcW9hRElJRGVBckRSQ3FkN0JaS2UxZFlQQnpjZ3pQaXVNaTloR0dIeNIBX0FVX3lxTE1ia1FfUmtrYzJaYkczamEyRFFUbFJ1aFFMVU1CVDRtNTVuUW84WXFuRWxXWDMwTlJSSS1tV2NUMFFrSnZIMFpYUjVJQndjMU1LNVRGd0thTWI0SThJSUZJ?oc=5",
+      "id": "ade5847cb34bcfb8",
+      "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:e912e9c96094b:0 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SbmpXSFlTMEVxVV94UzE1ZHA3VWp5VFFrZWIyMGQ5ODQ0UFcxcmlRYjdJaGtmbC04VGFRZk1ZbHUwV2FpNkRnLXFpQTVGNVdOZzdBUFVPdndxRkc2S2pWcy10dHJYZw?oc=5",
       "sources": [
         "Google News"
       ],
       "count": 4,
-      "published_at": "2026-12-14T15:59:06+08:00",
+      "published_at": "2026-12-14T22:12:53+08:00",
       "industries": [
-        "optical"
+        "power"
       ],
       "source_types": [
         "news"
       ],
       "members": [
         {
-          "title": "閎康攜是德科技建矽光子完整服務鏈 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWlpUQU40STFHdmNhY3dZbzlXbDFuQ3NJbEZ1MzB5b2FzRzBnWFdIR3ZCSzJLWFU4YXFyXzVvS01mOXZIWUQ1bGVhNVREMS1aY3cwc3g5djVQcW9hRElJRGVBckRSQ3FkN0JaS2UxZFlQQnpjZ3pQaXVNaTloR0dIeNIBX0FVX3lxTE1ia1FfUmtrYzJaYkczamEyRFFUbFJ1aFFMVU1CVDRtNTVuUW84WXFuRWxXWDMwTlJSSS1tV2NUMFFrSnZIMFpYUjVJQndjMU1LNVRGd0thTWI0SThJSUZJ?oc=5",
+          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:e912e9c96094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SbmpXSFlTMEVxVV94UzE1ZHA3VWp5VFFrZWIyMGQ5ODQ0UFcxcmlRYjdJaGtmbC04VGFRZk1ZbHUwV2FpNkRnLXFpQTVGNVdOZzdBUFVPdndxRkc2S2pWcy10dHJYZw?oc=5",
           "source": "Google News",
-          "published_at": "2026-12-14T15:59:06+08:00"
+          "published_at": "2026-12-14T22:12:53+08:00"
         },
         {
-          "title": "閎康攜手是德科技深化矽光子布局 建構完整服務鏈 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3UW9XbUdZWWhjdV93dkVGVE9TckZMaUFJUWVFclc5bldMVG5lWTZFZ3c4UUZ4SnQ1T3pQbmtwdjZIOHdDOTRESlU5Tmp5NVN3TlhwUW9pUm9Ea3FCSjZV0gFkQVVfeXFMTjRRNHEtZU9JMWlnYUF3dnRIaDJyYkh5Ni1LQ1U5TlFPQ21MTkhJTWJvU1llSEZ1eDUzdEhQLUR6Zjg1eWFDMXlPNWVFUGxtTWx2QTk5S3lJOV95RHkwTDM4akJqVA?oc=5",
+          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:459fe8fe8094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43NGZ3NFVXSHZic3h5S0ZwZWNhelBxR1V6VkpJRVBweXYtRjBJbmdxdzV4MlczSXJtc25ybGFvbThLV2RZRjFqYkpMeHhHSlFKVUljUlpQSVc5T0laQWhjbzFQc0piQQ?oc=5",
           "source": "Google News",
-          "published_at": "2026-12-14T11:40:29+08:00"
+          "published_at": "2026-12-14T21:19:22+08:00"
         },
         {
-          "title": "閎康與是德科技策略合作 建構矽光子完整服務鏈 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuV1ZVblgxWXFYc3RnQy1vbFpPRExqdGREZWpJaVBxZVlnZUN2RFZxWnVZYjdBSTJuTW9hVUwwMlprcHNFS0c1TjExUHRDQlhzci1mMzVfdUR3UdIBX0FVX3lxTE9LcmZtSXFGRTMxQ1o4NFhBMmVrN3dacVJ1S1V3UU5DNURDR19CWi1NZzRTRVZUbUx1VEFZdTVrU1ZWSnYwTk9BNXBGN1AtbDhNdFlHZ2VZY2xtemw1ZnRV?oc=5",
+          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:26c04f68d094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YM3dBcmE2NFdrSnB1dDBtZmpuOHl6dm1CVlNvbjlrRWlwVmRhLW5vcjJCT0pSbDg0QkhETW92Nkd2QWlQVWNrN0tBV1Qwb1pfRWZWTlk2MTdOWnNxTGVOdE5KdzhxQQ?oc=5",
           "source": "Google News",
-          "published_at": "2026-12-14T10:46:28+08:00"
+          "published_at": "2026-12-14T18:44:05+08:00"
         },
         {
-          "title": "閎康攜是德科技建矽光子驗證完整服務鏈 深化策略合作 - 經濟日報",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wbmc1bEJOOU1KNjVwN0p3RkNqSG1fckpEaTlKaUxjckYxM2ppMWV5ZzVZM2MzWVJ1X2wtX05xR0oyTUtGTDd4LWhsaWlsRUZiU1ZFNnN5Sk5vZ9IBX0FVX3lxTFB1NTRSWEZGWmR2eTBtbmlSeW43dUU3YWJVSHdDX1pDbXA3ZTA3bmxmRHZ0Y2VaTDhUd0NKMWxQXzRfdXhob1FlSm9IV3l4Uy02ajNxTTNzWVFCUnc0N19V?oc=5",
+          "title": "TradingView上由CNBC TV18發佈的新聞，2026-12-14 — cnbctv:0aac0416f094b:0 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pT0ZrSGpUZzIxYUJEVmZwSFJ3TzJCbUg5blF0YkhHNUdNVGNFRG0xVjFyUjM5bzJiQXNpQ21qdGxrdnlEaG83MkZTY2JqV3NNRjVCY04wSUtaeGJhUmZPYmNpbDNJdw?oc=5",
           "source": "Google News",
-          "published_at": "2026-12-14T08:26:23+08:00"
+          "published_at": "2026-12-14T16:41:31+08:00"
         }
       ]
     },
@@ -6350,43 +6427,6 @@
       ]
     },
     {
-      "id": "9623cc585301268e",
-      "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
-      "sources": [
-        "Google News"
-      ],
-      "count": 3,
-      "published_at": "2026-12-16T19:45:40+08:00",
-      "industries": [
-        "foundry",
-        "quantum"
-      ],
-      "source_types": [
-        "news"
-      ],
-      "members": [
-        {
-          "title": "討論牆 | 美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mcDNzeGE1aFJSSDNpTkstaW5SUE9vUzJZbVJrelRxdlBmQzl0YUZad0h5d1RyTFpvTFY4Y3gtQUhxMDZJYWY5bmxmVEg0anQ3TnMzYXFRTl9NdmJfSWdaN0lwcEQ?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T19:45:40+08:00"
-        },
-        {
-          "title": "美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度| 科技新報 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Cdm1NXy1VZlZVNXVMX0ZEOGFmNWRJd1gwNTU3Mlo4anZ1b1pUQVgxR05ZU0pnYnF5enRtLTZJTUNjZVBuQWsxOUVIcnRsaXl0N1IzMHNRNmxKUERpbGdMQU5lRmUyRUJVSXAxWFZ5bXRvdi1M?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T17:30:50+08:00"
-        },
-        {
-          "title": "美國擴大量子科技與晶片製程出口管制，四大關鍵技術納入全球許可制度 - TechNews 科技新報",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYk5CMjI3M3ZacW5ncWxzUXpXX3hjRmdLRkF0SC1SYUJDQVUwNjZiWlZZYVN5LU1sVy1wb0VfUTJXa1owSVhySVg2bDJhR1pYbkVlRzVyaVNlWUlIWFZKekd5RlV6NHZGSzRFaGtvQWtHRExBLVFyWVJrTjRrNXYxRUQ0R0gweUUwUVVGNVdEU1Fpay1zTFFCcmE5U2F6UThGRzRtdGdEQ1RUWWl3eS1PaHg0YzdWVm55LTVPM013?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T09:32:07+08:00"
-        }
-      ]
-    },
-    {
       "id": "4d5741b97f84ac6e",
       "title": "6684 安格- 安格搶進人形機器人市場攜手和椿攻AI 視覺商機- 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qQXdYUXF0RWlTRHRoWFgxQVE3TmZwX1ZaLWNOdkZFaENwaGJXdzRvSFRkdVNCcVZBQW0ta01qSUhNM21fa0Q4LXJlZHJtZVBSc1YwLUVENHo?oc=5",
@@ -6457,42 +6497,6 @@
       ]
     },
     {
-      "id": "efe62a71d53fbf37",
-      "title": "討論牆 | 人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ0M1MDZwLVdkWG5TS0w1cGpYb09Iczk2NEluWHdCd2VhT0U0UkJBaHVZQm1JMHo0MWNYSEc4Qk9WOEZRejNqMjkzTml5ODlXNDlDdkd6bFlZai1wQWxGSlNRbjA?oc=5",
-      "sources": [
-        "Google News"
-      ],
-      "count": 3,
-      "published_at": "2026-12-16T16:56:43+08:00",
-      "industries": [
-        "robotics"
-      ],
-      "source_types": [
-        "news"
-      ],
-      "members": [
-        {
-          "title": "討論牆 | 人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTQ0M1MDZwLVdkWG5TS0w1cGpYb09Iczk2NEluWHdCd2VhT0U0UkJBaHVZQm1JMHo0MWNYSEc4Qk9WOEZRejNqMjkzTml5ODlXNDlDdkd6bFlZai1wQWxGSlNRbjA?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T16:56:43+08:00"
-        },
-        {
-          "title": "人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機| 數位時代 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vdDUzUldZX0MyWm5rR3h2a21tUDhsaW50YlNscjBzQmhzNnFKRUFiRlVfLTlMY2dLTzZLWFF4V2VNaERHeF9HYUQzU0k4YXgtSk0tMmtlRk84YU1kMW1ORXZyMUZ0emZUdVh6MmMya3d1RUhU?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T14:43:53+08:00"
-        },
-        {
-          "title": "人形機器人買得到，為何難上工？和椿打造250坪數據採集中心，搶攻實體AI新商機 - 數位時代",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2pQS2EwZ1VNTE54eVJMSmxJcWt2NW1XbWd0anlzbTV6VTc0aFBHVjUzcXBvai1CMFl0ZjBIT3RZUmVPX3ZEUDlpYkFlOE9Ua3Z3WnZSMUdJODBqRkxBaWVqMEtrWHdZWjF6TXpQOElYZXczV3RNY3Bwc0duRmQtSGotOWxwZw?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T14:23:00+08:00"
-        }
-      ]
-    },
-    {
       "id": "fd9a895100cbb308",
       "title": "討論牆 | 庫藏股救不了！載板三雄早盤慘遭血洗 景碩打入跌停、欣興重挫近9 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aVXdHbFdnMG9FLVhTZWdVSHdrMV90cl9jWFlsVEJveWxodm9ZMHBHdUhUSDlfcVpqbGU3aEE0cWFsUzJ3aWR3MjFlYVpJU1Bua19Dd1p6cXBETGxwMi1kOVIyMEo?oc=5",
@@ -6525,6 +6529,40 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNNmROSldrbmhhQkNuX09lT1oyQWUzdWhpWXdla0xGTmstSEJtWTdkZkpyQ082c0hiRjBGTnBpVl9zUUZjZ0NFY3d4YzdGWDB2VjhvNGhodm9mNG8?oc=5",
           "source": "Google News",
           "published_at": "2026-12-16T14:51:18+08:00"
+        }
+      ]
+    },
+    {
+      "id": "48afc0d903738ee5",
+      "title": "美股指數期貨最新報價 15:37 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91cUpoRDNUUUlmcl9MbnYzXzRHT0RlaGE2MEsxMWN3Z3BSZEhITi1pWmhHanp2Q2lVS21Sd1ZCa203MDVaNWZXVEdsMDlRc01WbEhvVnR1SEtvNjBFclY5SFM3UUc1SjlQZWt0d21JclFub3RjSEJidQ?oc=5",
+      "sources": [
+        "MoneyDJ"
+      ],
+      "count": 3,
+      "published_at": "2026-12-16T15:48:00+08:00",
+      "industries": [],
+      "source_types": [
+        "news"
+      ],
+      "members": [
+        {
+          "title": "美股指數期貨最新報價 15:37 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91cUpoRDNUUUlmcl9MbnYzXzRHT0RlaGE2MEsxMWN3Z3BSZEhITi1pWmhHanp2Q2lVS21Sd1ZCa203MDVaNWZXVEdsMDlRc01WbEhvVnR1SEtvNjBFclY5SFM3UUc1SjlQZWt0d21JclFub3RjSEJidQ?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T15:48:00+08:00"
+        },
+        {
+          "title": "美股指數期貨最新報價 9:37-台股 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2s5UWNBVWVXV0taRWtVN2wxVENONkd6bGFuclVBMGx2TmFvOWFvWUJ5YlhXUUk2VFZfdmhCb1VSODBiMHlvdkp1R1d6T0VaaWRJVGZZQ0h2N0dhdVdDekxoRkFTZnVldTJaOUNTc3B2SUcxX0pvakVQOXhvSTZWeGtrbGlEbG5SS3c?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T09:48:23+08:00"
+        },
+        {
+          "title": "美股指數期貨最新報價 8:37-台股 - MoneyDJ",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem5NdmVyejlZS2JhbzkxS2dFcnZkN2Nna3hNYlh1QVljTjlhNklwd3J0U3NIeVE0RFRjd1M3V050cWdYQUNVSEd6ZERJVXlDMTBGUExWTS1oemQybmJEMk1lZDNYVWRTUTV2RmhyT1ZxX190QnBTU0Zsd3hYbHNWeTVYNnZfYXotX2c?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-16T08:48:27+08:00"
         }
       ]
     },
@@ -6624,50 +6662,52 @@
           "published_at": "2026-12-16T15:05:57+08:00"
         },
         {
-          "title": "2330 台積電 - 魏哲家宣布台積電落腳德州，經長：最先進製程一定留在台灣- 股市爆料同學會 - CMoney",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlekUxOXNUeHpCc0I2ZVRnYXB4aE5nNnJWLWNvcVRrbkxtN2Ffc29DbEl0M1I2cVJnYVpzc2hfSVMzYUVlNmpDMUJyb01majgxNVF4bDR4MTE?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T12:49:15+08:00"
-        },
-        {
           "title": "魏哲家宣布台積電落腳德州經長：最先進製程一定留台灣| 產經 - 中央社 CNA",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Tb2ctRFZqMTJfc2pYNkZUbmZ6REFycDdQYnlHeGZGWWw0ZXVkX1VIWnlrR2lic1IxMVZMWklYbDhQU2tma2F1TGJtZ0c2NDI2RHhabXp6bkVudGM3aUE?oc=5",
           "source": "Google News",
           "published_at": "2026-12-16T10:00:00+08:00"
+        },
+        {
+          "title": "2330 台積電 - 魏哲家宣布台積電落腳德州，經長：最先進製程一定留在台灣- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVaV81N0NjVEZmaTltMURGcm5aUm5VRWZnR2hhUTQtT0JDV2t5WFAxNFBzekJjVWc0cXppWW9QUWRWUk1wZFhnRVBMMmsxeEJHOEVwSXItbDg?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T14:28:21+08:00"
         }
       ]
     },
     {
-      "id": "498dde27e8f63068",
-      "title": "美股指數期貨最新報價 11:37 - MoneyDJ",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfdEpDX1VDZE83R01LVzZfc1R5NUZvM1V2c2hFQlpPNjZIbjUwcThUa2xvUmhSMlFuMGUzTjNiSzJXUnBXSm0tdUNPelRvUi1ucE01WkpUSnVKeG1Ody1BY1ZfbHUyQzlSNVZJTHF5YXpBSFFraFBSdA?oc=5",
+      "id": "4ae86df836b78264",
+      "title": "Quantum Space (QSPC)資產負債表歷史明細 | 財務報表 - CMoney 美股股市 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NGRyRm1YUi05WDFXckhMOVZQTFRKY0pjazdnbHRJbnVNb1VpeXdYcFJ6ampjTkszV0ZSZlp0SnIzRVFMN2lSUXJ2aHpsbGRyUWR0eWZ3?oc=5",
       "sources": [
-        "MoneyDJ"
+        "Google News"
       ],
       "count": 3,
-      "published_at": "2026-12-16T11:48:00+08:00",
-      "industries": [],
+      "published_at": "2026-12-16T12:58:54+08:00",
+      "industries": [
+        "quantum"
+      ],
       "source_types": [
         "news"
       ],
       "members": [
         {
-          "title": "美股指數期貨最新報價 11:37 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfdEpDX1VDZE83R01LVzZfc1R5NUZvM1V2c2hFQlpPNjZIbjUwcThUa2xvUmhSMlFuMGUzTjNiSzJXUnBXSm0tdUNPelRvUi1ucE01WkpUSnVKeG1Ody1BY1ZfbHUyQzlSNVZJTHF5YXpBSFFraFBSdA?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T11:48:00+08:00"
+          "title": "Quantum Space (QSPC)資產負債表歷史明細 | 財務報表 - CMoney 美股股市 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41NGRyRm1YUi05WDFXckhMOVZQTFRKY0pjazdnbHRJbnVNb1VpeXdYcFJ6ampjTkszV0ZSZlp0SnIzRVFMN2lSUXJ2aHpsbGRyUWR0eWZ3?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-16T12:58:54+08:00"
         },
         {
-          "title": "美股指數期貨最新報價 9:37-台股 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2s5UWNBVWVXV0taRWtVN2wxVENONkd6bGFuclVBMGx2TmFvOWFvWUJ5YlhXUUk2VFZfdmhCb1VSODBiMHlvdkp1R1d6T0VaaWRJVGZZQ0h2N0dhdVdDekxoRkFTZnVldTJaOUNTc3B2SUcxX0pvakVQOXhvSTZWeGtrbGlEbG5SS3c?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T09:48:23+08:00"
+          "title": "Quantum Space (QSPC)營收盈餘歷史走勢 | 基本分析 - CMoney 美股股市 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nRnAydmtxYVV2Q0haOU1HbFJsLXN4dFBlWndQNFdMOW5YNmhKNDVZdS0tMXFYN2pKN3FFWlNMXzk0OThDLUVOXzR5VnhSN3hUbG1TZU1n?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-16T12:07:29+08:00"
         },
         {
-          "title": "美股指數期貨最新報價 8:37-台股 - MoneyDJ",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOem5NdmVyejlZS2JhbzkxS2dFcnZkN2Nna3hNYlh1QVljTjlhNklwd3J0U3NIeVE0RFRjd1M3V050cWdYQUNVSEd6ZERJVXlDMTBGUExWTS1oemQybmJEMk1lZDNYVWRTUTV2RmhyT1ZxX190QnBTU0Zsd3hYbHNWeTVYNnZfYXotX2c?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-16T08:48:27+08:00"
+          "title": "Quantum Space (QSPC)股價本益比歷史明細 | 基本分析 - CMoney 美股股市 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92TkZxem50VXRTOXFPMWlwYWVZQXlmT1hOTTNTX0hMMmhKeGY0bGJ1cVhBUkFwU1lmbXdyWUtuazlQZkJfN3lFNHZRMFJGbzBFTGo1UEt3?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-16T12:04:36+08:00"
         }
       ]
     },
@@ -6781,6 +6821,42 @@
       ]
     },
     {
+      "id": "d6d6c8aa1bb4b877",
+      "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUzFsU05qVXZJS2N5QW5tV0VOaG9tYTJPSHlyQ04ybUNBMU9pdEtqSGRDNjhKNnNxVEVESlVoQnNNVmF5bVBuYVhySmpUTzRUdXFNOTBENkdCd9IBX0FVX3lxTE9iQ1l3VXFYWmdUVk4ybnNYV3lsODJwbkRKZzBTUTN4VFMxcXZIUlhfX2ZVNkswRkZOV0ExTU1NRW5VcWlGQzV0N0hOeFFDNktGbGpETjJRUmFjaDF1TDQ0?oc=5",
+      "sources": [
+        "Google News"
+      ],
+      "count": 3,
+      "published_at": "2026-12-16T05:00:00+08:00",
+      "industries": [
+        "asic"
+      ],
+      "source_types": [
+        "news"
+      ],
+      "members": [
+        {
+          "title": "AI ASIC 概念股看誰？法人列2027六大半導體趨勢、11檔首選 - 經濟日報",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tUzFsU05qVXZJS2N5QW5tV0VOaG9tYTJPSHlyQ04ybUNBMU9pdEtqSGRDNjhKNnNxVEVESlVoQnNNVmF5bVBuYVhySmpUTzRUdXFNOTBENkdCd9IBX0FVX3lxTE9iQ1l3VXFYWmdUVk4ybnNYV3lsODJwbkRKZzBTUTN4VFMxcXZIUlhfX2ZVNkswRkZOV0ExTU1NRW5VcWlGQzV0N0hOeFFDNktGbGpETjJRUmFjaDF1TDQ0?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-16T05:00:00+08:00"
+        },
+        {
+          "title": "【即時新聞】中砂獲法人列2027年半導體11檔首選，AI ASIC趨勢帶動新契機！ - CMoney投資網誌",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObEJLV2hJanJ1VXljWUhyanJBYzNKQU5nTnI1WE1lenYzQkJ4SDZ4SDFDd19uRVUtSEVvbnBFSmJlVXBraElnN0x3ZGJheTRtbkhnM18zb25pMHpDT0k2X1lRS1B3WWJ2cEdsSzhYNk82UFU4WlRUemFqZ3VZSzRoY295aEhJZXJveDg2VWYyaVQ?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T15:56:18+08:00"
+        },
+        {
+          "title": "2454 聯發科 - AI ASIC 概念股看誰？法人列2027六大半導體趨勢- 股市爆料同學會 - CMoney",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QcFJQNlBzbjhzQ2ZZY3BtTG9aWDNHRGZETUpoSEttNVhmTmFGdVZPZUJzNW9Oc2xzYkV0VzRPVXl2dVBodUZjTEwyeDJRV21CRDNWcUxLV3E?oc=5",
+          "source": "Google News",
+          "published_at": "2026-12-15T14:47:02+08:00"
+        }
+      ]
+    },
+    {
       "id": "499b0a76417dbaa6",
       "title": "璦司柏電子深耕系統級先進封裝- 產業特刊- 工商時報 - 中時新聞網",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NVlNDZXJUQWRRUDdmcmM1cXhxekhzaGE5Z19CWnJaZTBkWkVpd2Qzc0xnQkJWUmJlQl9xVzl0M2o0MFNPdmlnSVdBQlRaTGtQTjMzZUFBWjV3M0JsUzI3OEtWcmc0SklYMWhv?oc=5",
@@ -6813,42 +6889,6 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWbDd1SU9LYVV2SGtVQkNTYWZBZWctcXNwYVFNb2FjQUJHQXJsSjZkVmloamRtV04tR2tvTndmSjRoLVhicjBkUWt4OUFUMGZQeXFnVGozSFBRRU1IbUUw?oc=5",
           "source": "Google News",
           "published_at": "2026-12-14T08:50:00+08:00"
-        }
-      ]
-    },
-    {
-      "id": "05e2fe468cb34326",
-      "title": "SK海力士擬赴日設後段製程廠 宮城縣成首選、投資上看數千億日圓 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WNTJncEpidER6UnNPMWFKRjl2Qk1URWI4aENLVmpDZnlWZVJBNS1XOVVYdmtHRVR3cktDcnBzalRONXZVdzE1R3k2SGJtaTFLck1Bck1sOUdFaE1EdmlqYW1QYUJoc1dPLWpPTERPX19QQlg4RHVDMmxR?oc=5",
-      "sources": [
-        "Google News"
-      ],
-      "count": 3,
-      "published_at": "2026-12-16T02:15:00+08:00",
-      "industries": [
-        "foundry"
-      ],
-      "source_types": [
-        "news"
-      ],
-      "members": [
-        {
-          "title": "SK海力士擬赴日設後段製程廠 宮城縣成首選、投資上看數千億日圓 - BigGo 財經",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WNTJncEpidER6UnNPMWFKRjl2Qk1URWI4aENLVmpDZnlWZVJBNS1XOVVYdmtHRVR3cktDcnBzalRONXZVdzE1R3k2SGJtaTFLck1Bck1sOUdFaE1EdmlqYW1QYUJoc1dPLWpPTERPX19QQlg4RHVDMmxR?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-16T02:15:00+08:00"
-        },
-        {
-          "title": "科技｜SK海力士擬於日本宮城縣建後段製程廠 投資數千億日圓 - Fortune Insight",
-          "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOSXlDa0FCQjNScW1WLW9sOW9CQm9VQzJPVXRVVTNoSGhLSGY0RGljS2Vqd3FrSVBrSHRpY19SOV93UEpnRHlicUhlanZWZ3pFazVmdnRkTHlId1BYUmpDSU1qaTFEOHMyQ2xVd09ua014RzRhak1mUGc4VUQ0NG1DbjNPXzBBTGRkMkpnY1AwalB2OFpIandkbWp4dlEtbFZMLWRzTV81eUxDZWtqOThySGRwbUUtRDZmNDgzODgycHpiNlpWWmk2Y3laaXpidm1iS19wRFdzZ3E1YTg3WnJSbXQ3QTdOZWhqNWlsRjhvWkhTRHlPekdxUXBBM2pqZkNXVjdfSUR2c2Vob01qLTdGMlhtQjV6ZUF0MVF2UTRKN01Nbmc0cVRwNjRPQ2h5VHBMNE10X0t1emtYTTRTVVo4SWV2Y1V0OGJ1Vm5jVHRRakphUUNBSTM1cmtEUG9lZjZBa0h1MXhGcUhFZkV3UUhfRFRDOEx5ZlN2Q0xka0I4YzFTWlVaQUNzLW1qY0NUVTFkX25hWE9aUmFFTFJhd19Z?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-15T12:02:46+08:00"
-        },
-        {
-          "title": "日經：SK海力士擬赴日設後段製程廠 最快2027宣布計畫 | 太報 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RNlFZOWdnUkEtOG9nOHRPOTdOdnV5NWlaVFF3REtIRS1CSHJBakVPNEdpTVNmdlBZWlRtRFpZRjJCSGIyUWxPd1psNE5xUlh2TF9acGlTR2hjSVdXcXRDemFUVVg4YVlaZTd2LVV1Q28?oc=5",
-          "source": "Google News",
-          "published_at": "2026-12-15T09:09:36+08:00"
         }
       ]
     }
