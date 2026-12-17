@@ -50,11 +50,19 @@
     return false;
   }
 
+  function forWindow(r) {
+    var w = r.windows && r.windows[String(state.hours)];
+    if (!w) return r;
+    return Object.assign({}, r, w);
+  }
+
   function visibleIndustries() {
-    return D.industries.filter(function (r) {
+    return D.industries.map(forWindow).filter(function (r) {
       if (state.group !== "全部" && r.group !== state.group) return false;
       if (state.industry && r.id !== state.industry) return false;
       return matchQ(r);
+    }).sort(function (a, b) {
+      return (a.rank || 999) - (b.rank || 999);
     });
   }
 
@@ -219,6 +227,11 @@
 
   function render() {
     var rows = visibleIndustries();
+    var ws = D.window_summaries && D.window_summaries[String(state.hours)];
+    if (ws) $("mkt").textContent = ws;
+    if ($("rankSub")) {
+      $("rankSub").textContent = "依 " + state.hours + " 小時熱度分數排序，不是依新聞時間";
+    }
     renderRank(rows);
     renderWhy(rows);
     var news = visibleNews();

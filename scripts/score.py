@@ -67,9 +67,11 @@ def _clip(v, lo=-ACCEL_CLIP, hi=ACCEL_CLIP):
 
 
 def compute(industries, events, quotes, window_hours=72):
-    """回傳每個產業的分項與總分。"""
+    """回傳每個產業的分項與總分。支援 6 / 24 / 72 小時等任意視窗。"""
     t0 = now()
-    recent_cut = t0 - timedelta(hours=24)
+    win_cut = t0 - timedelta(hours=window_hours)
+    recent_h = 24.0 if window_hours >= 72 else max(1.0, window_hours / 3.0)
+    recent_cut = t0 - timedelta(hours=recent_h)
 
     raw = {}
     for ind in industries:
@@ -79,6 +81,8 @@ def compute(industries, events, quotes, window_hours=72):
 
     for ev in events:
         dt = ev.get("_dt")
+        if window_hours < 72 and (not dt or dt < win_cut):
+            continue
         is_recent = bool(dt and dt >= recent_cut)
         types = set(ev.get("source_types", []))
         n = ev.get("count", 1)
@@ -123,10 +127,10 @@ def compute(industries, events, quotes, window_hours=72):
     news_v = {k: r["news"] for k, r in raw.items()}
     social_v = {k: r["social"] for k, r in raw.items()}
     offi_v = {k: r["official"] for k, r in raw.items()}
-    base_h = max(1.0, window_hours - 24)
-    news_a = {k: _accel(r["news_recent"], r["news_old"] / base_h * 24.0)
+    base_h = max(1.0, window_hours - recent_h)
+    news_a = {k: _accel(r["news_recent"], r["news_old"] / base_h * recent_h)
               for k, r in raw.items()}
-    social_a = {k: _accel(r["social_recent"], r["social_old"] / base_h * 24.0)
+    social_a = {k: _accel(r["social_recent"], r["social_old"] / base_h * recent_h)
                 for k, r in raw.items()}
 
     n_news_v, n_social_v = _log_norm(news_v), _log_norm(social_v)

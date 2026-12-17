@@ -23,9 +23,10 @@ import fetch_social                                     # noqa: E402
 import normalize as N                                   # noqa: E402
 import score as S                                       # noqa: E402
 import summarize as SUM                                 # noqa: E402
-from common import DATA, ROOT, load_json, log, now, save_json   # noqa: E402
+from common import DATA, ROOT, load_json, log, now, parse_dt, save_json   # noqa: E402
 
 WINDOW_HOURS = 72
+WINDOWS = (6, 24, 72)
 TOP_N = 10
 
 
@@ -52,10 +53,15 @@ def should_run(cfg):
         hh = int(str(cfg.get("update_time", "08:00")).split(":")[0])
     except ValueError:
         return True, "update_time 格式看不懂，這次照跑"
-    h = now().hour
-    if h != hh:
-        return False, "現在 %02d 點，設定是每天 %s，跳過" % (h, cfg["update_time"])
-    return True, "現在 %02d 點，對上設定的 %s" % (h, cfg["update_time"])
+    cur = now()
+    if cur.hour < hh:
+        return False, "現在 %02d 點，還沒到每天 %s，跳過" % (cur.hour, cfg["update_time"])
+    prev = load_json("radar.json", {})
+    last_dt = parse_dt(prev.get("generated_at")) if isinstance(prev, dict) else None
+    if last_dt and last_dt.date() == cur.date() and last_dt.hour >= hh:
+        return False, "今天 %s 後已更新過（%02d:%02d），跳過" % (
+            cfg["update_time"], last_dt.hour, last_dt.minute)
+    return True, "現在 %02d 點，今天尚未在 %s 後更新，執行排程更新" % (cur.hour, cfg["update_time"])
 
 
 def main():
@@ -98,10 +104,17 @@ def main():
     log.info("去重後 %d 則 → 聚成 %d 個事件（其中 %d 個由多則併成）",
              len(items), len(events), merged)
 
-    # 5. 計分
-    scores, has = S.compute(industries, events, quotes, WINDOW_HOURS)
-    for iid in scores:
-        scores[iid]["_trend"] = S.trend(scores[iid]["acceleration"])
+    # 5. 計分（同時計算 6 / 24 / 72 小時三套視窗熱度）
+    scores_by_w, rank_by_w, has_by_w = {}, {}, {}
+    for w in WINDOWS:
+        sc, hw = S.compute(industries, events, quotes, w)
+        for iid in sc:
+            sc[iid]["_trend"] = S.trend(sc[iid]["acceleration"])
+        ordered = sorted(industries, key=lambda i: -sc[i["id"]]["heat_score"])
+        rank_by_w[w] = {ind["id"]: idx + 1 for idx, ind in enumerate(ordered)}
+        scores_by_w[w] = sc
+        has_by_w[w] = hw
+    scores, has = scores_by_w[WINDOW_HOURS], has_by_w[WINDOW_HOURS]
     missing = [k for k, v in has.items() if not v]
     if missing:
         log.info("沒有資料的訊號（權重已重新分配）：%s", "、".join(missing))
@@ -144,6 +157,21 @@ def main():
             "ai_generated": a.get("ai_generated", False),
             "confidence": a.get("confidence", 0.0),
             "stocks": [dict(x, highlighted=x["code"] in bene) for x in per_st[iid]],
+            "windows": {
+                str(w): {
+                    "rank": rank_by_w[w][iid],
+                    "heat_score": scores_by_w[w][iid]["heat_score"],
+                    "acceleration": scores_by_w[w][iid]["acceleration"],
+                    "news_count": scores_by_w[w][iid]["news_count"],
+                    "social_mentions": scores_by_w[w][iid]["social_mentions"],
+                    "official_events": scores_by_w[w][iid]["official_events"],
+                    "event_count": scores_by_w[w][iid]["event_count"],
+                    "coverage": scores_by_w[w][iid]["coverage"],
+                    "trend": scores_by_w[w][iid]["_trend"],
+                    "parts": scores_by_w[w][iid]["parts"],
+                }
+                for w in WINDOWS
+            },
             "events": [{k: e[k] for k in
                         ("id", "title", "url", "sources", "count",
                          "published_at", "industries", "source_types")}
@@ -157,21 +185,30 @@ def main():
                                 key=lambda e: (e["count"],
                                                e["_dt"] or D._EPOCH), reverse=True)[:40]]
 
-    hot = rows[:3]
-    if hot and hot[0]["news_count"]:
-        summary = ("過去 %d 小時，討論度最高的是 %s（%.0f 分，%s%.0f%%）。"
-                   % (WINDOW_HOURS, hot[0]["name"], hot[0]["heat_score"],
-                      "加速 +" if hot[0]["acceleration"] >= 0 else "降溫 ",
-                      abs(hot[0]["acceleration"])))
-        rise = [r for r in rows[:10] if r["trend"] == "rising"]
-        if rise:
-            summary += "注意力正在流向：" + "、".join(r["name"] for r in rise[:3]) + "。"
-    else:
-        summary = "這個時段沒有抓到足夠的資料。"
+    def _make_summary(w):
+        sc = scores_by_w[w]
+        ranked_w = sorted(industries, key=lambda i: -sc[i["id"]]["heat_score"])
+        if ranked_w and (sc[ranked_w[0]["id"]]["news_count"] or sc[ranked_w[0]["id"]]["event_count"]):
+            top_ind = ranked_w[0]
+            ts = sc[top_ind["id"]]
+            txt = ("過去 %d 小時，討論度最高的是 %s（%.0f 分，%s%.0f%%）。"
+                   % (w, top_ind["name"], ts["heat_score"],
+                      "加速 +" if ts["acceleration"] >= 0 else "降溫 ",
+                      abs(ts["acceleration"])))
+            rise = [ind["name"] for ind in ranked_w[:10]
+                    if sc[ind["id"]]["_trend"] == "rising" and sc[ind["id"]]["event_count"]]
+            if rise:
+                txt += "注意力正在流向：" + "、".join(rise[:3]) + "。"
+            return txt
+        return "過去 %d 小時沒有抓到足夠的資料。" % w
+
+    window_summaries = {str(w): _make_summary(w) for w in WINDOWS}
+    summary = window_summaries[str(WINDOW_HOURS)]
 
     radar = {
         "generated_at": t.isoformat(), "window_hours": WINDOW_HOURS,
         "market_summary": summary,
+        "window_summaries": window_summaries,
         "ai_enabled": SUM.llm_available(),
         "signals_missing": missing,
         "config": {"auto_update": cfg.get("auto_update", True),
