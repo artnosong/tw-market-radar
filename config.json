@@ -1,6 +1,7 @@
 {
   "auto_update": true,
-  "update_time": "08:00",
+  "update_time": "08:10 / 10:10 / 12:10 / 16:10",
+  "update_times": ["08:10", "10:10", "12:10", "16:10"],
   "timezone": "Asia/Taipei",
   "repo": "artnosong/tw-market-radar",
 

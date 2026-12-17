@@ -32,7 +32,7 @@ TOP_N = 10
 
 def load_config():
     cfg = {"auto_update": True, "update_time": "08:00",
-           "timezone": "Asia/Taipei", "repo": ""}
+           "update_times": None, "timezone": "Asia/Taipei", "repo": ""}
     try:
         user = json.loads(io.open(os.path.join(ROOT, "config.json"),
                                   encoding="utf-8").read())
@@ -46,22 +46,42 @@ def load_config():
     return cfg
 
 
+def _parse_slots(cfg, cur):
+    """解析 config.json 裡的更新時段清單（支援 update_times 陣列或 update_time 字串）。"""
+    raw = cfg.get("update_times")
+    if not raw:
+        raw = [s.strip() for s in str(cfg.get("update_time", "08:00")).split("/") if s.strip()]
+    slots = []
+    for s in raw:
+        parts = str(s).strip().split(":")
+        try:
+            hh = int(parts[0])
+            mm = int(parts[1]) if len(parts) > 1 else 0
+            slots.append(cur.replace(hour=hh, minute=mm, second=0, microsecond=0))
+        except (ValueError, IndexError):
+            continue
+    return sorted(slots)
+
+
 def should_run(cfg):
     if not cfg.get("auto_update", True):
         return False, "config.json 的 auto_update 是 false，自動更新已關閉"
-    try:
-        hh = int(str(cfg.get("update_time", "08:00")).split(":")[0])
-    except ValueError:
-        return True, "update_time 格式看不懂，這次照跑"
     cur = now()
-    if cur.hour < hh:
-        return False, "現在 %02d 點，還沒到每天 %s，跳過" % (cur.hour, cfg["update_time"])
+    slots = _parse_slots(cfg, cur)
+    if not slots:
+        return True, "update_time 格式看不懂，這次照跑"
+    due = [s for s in slots if s <= cur]
+    if not due:
+        nxt = slots[0].strftime("%H:%M")
+        return False, "現在 %s，還沒到今天第一個時段 %s，跳過" % (cur.strftime("%H:%M"), nxt)
+    latest_slot = due[-1]
     prev = load_json("radar.json", {})
     last_dt = parse_dt(prev.get("generated_at")) if isinstance(prev, dict) else None
-    if last_dt and last_dt.date() == cur.date() and last_dt.hour >= hh:
-        return False, "今天 %s 後已更新過（%02d:%02d），跳過" % (
-            cfg["update_time"], last_dt.hour, last_dt.minute)
-    return True, "現在 %02d 點，今天尚未在 %s 後更新，執行排程更新" % (cur.hour, cfg["update_time"])
+    if last_dt and last_dt >= latest_slot:
+        return False, "時段 %s 後已更新過（%s），跳過" % (
+            latest_slot.strftime("%H:%M"), last_dt.strftime("%H:%M"))
+    return True, "現在 %s，時段 %s 尚未更新，執行排程更新" % (
+        cur.strftime("%H:%M"), latest_slot.strftime("%H:%M"))
 
 
 def main():

@@ -11,7 +11,7 @@
   "signals_missing": [],
   "config": {
     "auto_update": true,
-    "update_time": "08:00",
+    "update_time": "08:10 / 10:10 / 12:10 / 16:10",
     "repo": "artnosong/tw-market-radar"
   },
   "counts": {

@@ -2,9 +2,8 @@ name: 更新市場雷達
 
 on:
   schedule:
-    # 每小時醒來一次，真正要不要跑由 config.json 決定
-    #（auto_update 開關 + update_time 時間，都不用改這個檔）
-    - cron: "0 * * * *"
+    # 台灣時間 08:10 / 10:10 / 12:10 / 16:10（對應 UTC 00:10 / 02:10 / 04:10 / 08:10）
+    - cron: "10 0,2,4,8 * * *"
   workflow_dispatch:        # 手動更新：按 Run workflow，或用網頁上的「立即更新」
 
 permissions:
