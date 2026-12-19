@@ -1,5 +1,53 @@
 [
   {
+    "id": "f72f48474ece7954",
+    "title": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797671949.A.3A7.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T17:19:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "26492dc40813de2c",
+    "title": "[新聞] Anthropic祭出重大AI安全限制！下一代Opu",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797668175.A.64D.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T16:16:15+08:00",
+    "industries": []
+  },
+  {
+    "id": "b5dce55a156684cd",
+    "title": "[新聞] 數據中心惹民怨！舒默喊阻止擴建 AI監管",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797667349.A.BDA.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T16:02:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "4b19a078bdcc226d",
+    "title": "[情報] 3466 德晉 澄清報導遭美國商務部列入管制",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797666357.A.150.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T15:45:57+08:00",
+    "industries": []
+  },
+  {
+    "id": "f324c4c421267d3b",
+    "title": "[新聞] 散戶財富高度綁定AI股？摩根大通示警：一",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797658258.A.385.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T13:30:58+08:00",
+    "industries": []
+  },
+  {
+    "id": "5e3ce0bdab196974",
+    "title": "[新聞] 輝達晶片走私台廠遭列名！ 德晉喊冤「積",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797657845.A.8B4.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-19T13:24:05+08:00",
+    "industries": []
+  },
+  {
     "id": "8ada27c2d282ec4c",
     "title": "Re: [新聞] 美國出口黑名單新增47個實體 台灣占12筆",
     "url": "https://www.ptt.cc/bbs/Stock/M.1797654669.A.EB2.html",
@@ -104,55 +152,11 @@
     "industries": []
   },
   {
-    "id": "0baf70ba6e26143b",
-    "title": "[新聞] 中國經濟惡化 比國外唱衰者預期的還糟",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797606424.A.C24.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T23:07:04+08:00",
-    "industries": []
-  },
-  {
-    "id": "06a60a2a8bed30f0",
-    "title": "[新聞] SSD 降價訊號浮現？日本 Buffalo 最高調",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797606321.A.306.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T23:05:21+08:00",
-    "industries": [
-      "nand"
-    ]
-  },
-  {
-    "id": "af68113a35b1c614",
-    "title": "[情報] 115年【11月份金控股】EPS排名(全已公布)",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797606198.A.7A2.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T23:03:18+08:00",
-    "industries": [
-      "finance"
-    ]
-  },
-  {
-    "id": "368900113d5ae385",
-    "title": "[情報] FX戰士久留美第一季完播",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797606077.A.12E.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T23:01:17+08:00",
-    "industries": []
-  },
-  {
-    "id": "5e77bb89a0333da3",
-    "title": "[新聞] 饗賓明年 1 月 5 日上市！明起競拍底價",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797605441.A.BF8.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T22:50:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "1c9c1536ce6bb212",
-    "title": "Re: [新聞] 台股3天狂拉逾4,500點！郭哲榮：34,847恐",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797605286.A.6A2.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-18T22:48:06+08:00",
+    "id": "17f2d5aadf7c308c",
+    "title": "Fw: [公告] 帳號系統更新",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797671109.A.DA8.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-19T17:05:09+08:00",
     "industries": []
   },
   {
@@ -217,14 +221,6 @@
     "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797424412.A.C1C.html",
     "source": "PTT·Tech_Job",
     "published_at": "2026-12-16T20:33:32+08:00",
-    "industries": []
-  },
-  {
-    "id": "6638ed1eefc0cd83",
-    "title": "Re: [新聞] 點名黃仁勳！Anthropic執行長示警：科技",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797413079.A.4A0.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-16T17:24:39+08:00",
     "industries": []
   }
 ]
