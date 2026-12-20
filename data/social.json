@@ -1,5 +1,79 @@
 [
   {
+    "id": "c41f8c3a489262a8",
+    "title": "[新聞] 談輝達「只租不賣」 華碩施崇棠笑回：",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797762193.A.D9F.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T18:23:13+08:00",
+    "industries": []
+  },
+  {
+    "id": "f5089abceaa5f315",
+    "title": "[情報] 2015 豐興 網路資安事件說明",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797760337.A.108.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T17:52:17+08:00",
+    "industries": []
+  },
+  {
+    "id": "d7ae60ce55f2a1e1",
+    "title": "[請益] 如果是你會選哪一個？",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797757722.A.99D.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T17:08:42+08:00",
+    "industries": []
+  },
+  {
+    "id": "45c091c5c014a85f",
+    "title": "[新聞] 川普：「把黃仁勳逼太緊」他恐投奔中國！",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797757307.A.B12.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T17:01:47+08:00",
+    "industries": []
+  },
+  {
+    "id": "95573e0593372234",
+    "title": "[請益] 隆力私募資金投報率",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797754382.A.983.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T16:13:02+08:00",
+    "industries": []
+  },
+  {
+    "id": "dda4d7423dec649b",
+    "title": "[標的] TSLA特斯拉還有救嗎？",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797752235.A.26B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T15:37:15+08:00",
+    "industries": [
+      "ev"
+    ]
+  },
+  {
+    "id": "dabd28323a2133cb",
+    "title": "[新聞] 國安基金「5000億護盤銀彈」遇1攻擊慘了",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797747238.A.C67.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T14:13:58+08:00",
+    "industries": []
+  },
+  {
+    "id": "2253e7a01ae8c748",
+    "title": "[新聞] 美國民主黨公布新國會「100小時議程」：",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797747196.A.B00.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T14:13:16+08:00",
+    "industries": []
+  },
+  {
+    "id": "32317a1fdfe7432e",
+    "title": "[新聞] 國泰世華銀遭外部攻擊 宣布啟動安全應變",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797743373.A.AA4.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-20T13:09:33+08:00",
+    "industries": []
+  },
+  {
     "id": "3b36425df56e7c61",
     "title": "Re: [新聞] Anthropic祭出重大AI安全限制！下一代Opu",
     "url": "https://www.ptt.cc/bbs/Stock/M.1797738151.A.1BB.html",
@@ -64,77 +138,27 @@
     "industries": []
   },
   {
-    "id": "70e07363d23eec42",
-    "title": "[標的] 加權指數 多 Nasdaq出現歷史訊號",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797695653.A.3B3.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T23:54:13+08:00",
+    "id": "da73af0051e4522a",
+    "title": "Fw: [台北] 台大生醫研究團隊－專任計畫行政助理",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797760206.A.D4E.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-20T17:50:06+08:00",
     "industries": []
   },
   {
-    "id": "5ec068119947e46d",
-    "title": "[新聞] 韓對中國反傾銷再下一城！「這工業原料」",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797694736.A.107.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T23:38:56+08:00",
+    "id": "82c4c4b7d829218c",
+    "title": "[問卷] 心理學/工作價值觀研究 抽現金/超商禮券",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797757861.A.D6D.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-20T17:11:01+08:00",
     "industries": []
   },
   {
-    "id": "e3abbe6a0ab41621",
-    "title": "[新聞] 外資買超台股逾207億 敲進金融股、調節",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797687209.A.3C4.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T21:33:29+08:00",
-    "industries": [
-      "finance"
-    ]
-  },
-  {
-    "id": "cd6b380c12bc6e4d",
-    "title": "Re: [新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797686198.A.5A0.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T21:16:38+08:00",
-    "industries": []
-  },
-  {
-    "id": "28707a1dcb100a95",
-    "title": "[心得] 正2的最佳操作方法",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797682686.A.874.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T20:18:06+08:00",
-    "industries": []
-  },
-  {
-    "id": "c50350b87faecf78",
-    "title": "[新聞] 中國華為尊界V800煞車踏板斷裂 官方調查",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797679948.A.FFC.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T19:32:28+08:00",
-    "industries": []
-  },
-  {
-    "id": "1252c55ca466b0a4",
-    "title": "[情報] 2345 智邦 澄清美國出口管制實體清單相關",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797677594.A.3A8.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T18:53:14+08:00",
-    "industries": []
-  },
-  {
-    "id": "2c25f57a04fb54b7",
-    "title": "[心得] 理財聖經改版再現江湖,作者黃培源教授",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797677021.A.ADE.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T18:43:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "f72f48474ece7954",
-    "title": "[新聞] 輝達不賣晶片反而更賺？伯恩斯坦揭「以租",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797671949.A.3A7.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-19T17:19:09+08:00",
+    "id": "390a94dd5802bf88",
+    "title": "Re: [請益] 小英現職迷茫請益",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797742994.A.335.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-20T13:03:14+08:00",
     "industries": []
   },
   {
@@ -191,22 +215,6 @@
     "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797513020.A.E4D.html",
     "source": "PTT·Tech_Job",
     "published_at": "2026-12-17T21:10:20+08:00",
-    "industries": []
-  },
-  {
-    "id": "0f205237a93a601f",
-    "title": "[討論] 現在 RTX Spark 已經變成學生標配了？",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797503997.A.0D3.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-17T18:39:57+08:00",
-    "industries": []
-  },
-  {
-    "id": "afca4d8701727dd4",
-    "title": "[討論] 全拓工業這樣薪資可以了吧",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797488821.A.468.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-17T14:27:01+08:00",
     "industries": []
   }
 ]
