@@ -62,7 +62,7 @@
     "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2月3日",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3489&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T07:00:02+08:00",
+    "published_at": "2026-12-20T07:00:03+08:00",
     "industries": []
   },
   {
@@ -70,7 +70,7 @@
     "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月15日",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6474&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T07:00:02+08:00",
+    "published_at": "2026-12-20T07:00:03+08:00",
     "industries": []
   },
   {
@@ -78,31 +78,7 @@
     "title": "6870 騰雲｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6870&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T07:00:02+08:00",
-    "industries": []
-  },
-  {
-    "id": "e3efc6493f676149",
-    "title": "6968 萬達寵物｜公告本公司財務主管任命案",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6968&t=mops",
-    "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T14:13:05+08:00",
-    "industries": []
-  },
-  {
-    "id": "88d1186ced4d7044",
-    "title": "3466 德晉｜澄清媒體報導本公司遭美國商務部列入出口管制實體清單之事宜",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3466&t=mops",
-    "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T15:38:12+08:00",
-    "industries": []
-  },
-  {
-    "id": "1f3685ae6598eab3",
-    "title": "8444 綠河-KY｜本公司受邀參加統一證券舉辦之線上法人說明會",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8444&t=mops",
-    "source": "櫃買·重大訊息",
-    "published_at": "2026-12-19T16:26:23+08:00",
+    "published_at": "2026-12-20T07:00:03+08:00",
     "industries": []
   },
   {
@@ -1228,6 +1204,14 @@
     "industries": []
   },
   {
+    "id": "ecc897205841d4b1",
+    "title": "公告調整本公司智通期貨(VLF)保證金適用比例，請查照。",
+    "url": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17593",
+    "source": "期交所·公告",
+    "published_at": "2026-12-21T15:08:00+08:00",
+    "industries": []
+  },
+  {
     "id": "d414a343d8541d5c",
     "title": "公告本公司英國富時100期貨2026年12月契約最後結算價",
     "url": "https://www.taifex.com.tw/cht/5/futIndxFSP?commodityIds=36&start_year=2025&start_month=12&end_year=2026&end_month=12",
@@ -1244,35 +1228,11 @@
     "industries": []
   },
   {
-    "id": "60b810c092be77f6",
-    "title": "公告調整本公司美時期貨(SAF)保證金適用比例，請查照。",
-    "url": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17588",
-    "source": "期交所·公告",
-    "published_at": "2026-12-18T14:48:15+08:00",
-    "industries": []
-  },
-  {
-    "id": "532376cc0222308f",
-    "title": "公告本公司臺指選擇權週五到期契約(契約代號:202612F3)最後結算價",
-    "url": "https://www.taifex.com.tw/cht/5/optIndxFSP?commodityIds=2&start_year=2025&start_month=12&end_year=2026&end_month=12",
-    "source": "期交所·公告",
-    "published_at": "2026-12-18T13:50:20+08:00",
-    "industries": []
-  },
-  {
-    "id": "6e9503645616764e",
-    "title": "期交所完成店頭集中結算首次新臺幣IRS部位壓縮，提升業者部位管理及資金運用效率",
-    "url": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=2&idx=17590",
+    "id": "4988ac6b5dd45757",
+    "title": "臺灣期貨交易所於115年12月22日調高智通期貨(VLF)保證金為現行所屬級距適用比例之1.5倍。",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/新聞稿_處置股票_20261221(無ISO).pdf",
     "source": "期交所·新聞稿",
-    "published_at": "2026-12-18T15:52:34+08:00",
-    "industries": []
-  },
-  {
-    "id": "72a531b0e06cfce0",
-    "title": "臺灣期貨交易所於115年12月21日調高美時期貨(SAF)保證金為現行所屬級距適用比例之1.5倍。",
-    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/新聞稿_處置股票_20261218.pdf",
-    "source": "期交所·新聞稿",
-    "published_at": "2026-12-18T14:49:58+08:00",
+    "published_at": "2026-12-21T15:09:36+08:00",
     "industries": []
   }
 ]
