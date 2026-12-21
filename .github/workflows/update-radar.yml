@@ -1,11 +1,9 @@
 name: 更新市場雷達
 
 on:
-  schedule:
-    # 台灣時間 08:10～18:40 每 30 分鐘喚醒一次（避開整點 :00/:30 尖峰）
-    # 實際只在 config.json 指定的 08:10 / 10:10 / 12:10 / 16:10 各跑一次，同一時段不重複跑
-    - cron: "10,40 0-10 * * *"
-  workflow_dispatch:        # 手動更新：按 Run workflow，或用網頁上的「立即更新」
+  # 改由外部 cron-job.org 於台灣時間 08:10 / 10:10 / 12:10 / 16:10 準點呼叫 workflow_dispatch
+  # 避免 GitHub 免費版 schedule 排程延遲 2～5 小時
+  workflow_dispatch:        # 定時（cron-job.org）與手動更新（Run workflow）共用
 
 permissions:
   contents: write
