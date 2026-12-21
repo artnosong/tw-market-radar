@@ -1,21 +1,61 @@
 [
   {
-    "id": "b0cd14221859c3a9",
-    "title": "3432 台端｜依臺灣證券交易所股份有限公司臺證上一字第1121801204 號函辦理",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3432&t=mops",
+    "id": "c8398fdac4e3c74a",
+    "title": "2884 玉山金｜玉山金控公告完成股份轉換案使玉山投信成為100% 持股子公司",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2884&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-19T10:42:35+08:00",
+    "published_at": "2026-12-20T14:57:16+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "5ec0077df899b8df",
+    "title": "2015 豐興｜本公司網路資安事件說明",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2015&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-20T16:37:30+08:00",
     "industries": []
   },
   {
-    "id": "6a4536ca254ddd41",
-    "title": "2345 智邦｜澄清12/19鉅亨網對本公司之報導",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2345&t=mops",
+    "id": "cc818c2d1f2c58d5",
+    "title": "1466 聚隆｜公告本公司芳苑廠發生火災情形及因應措施說明",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1466&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-19T18:18:47+08:00",
-    "industries": [
-      "networking"
-    ]
+    "published_at": "2026-12-20T18:06:55+08:00",
+    "industries": []
+  },
+  {
+    "id": "c203a3ff3d786ea0",
+    "title": "4927 泰鼎-KY｜代重要子公司 Apex Circuit (Thailand) Co., Ltd. 公告一廠發生火災情形及因應措施",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4927&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-20T18:07:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "4e57094d8ab5829d",
+    "title": "7765 中華資安｜本公司受邀參加元大證券舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7765&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-20T21:05:49+08:00",
+    "industries": []
+  },
+  {
+    "id": "6518f862edeb6314",
+    "title": "6589 台康生技｜本公司授權夥伴Sandoz向美國FDA提交生物相似藥EG12014 (trastuzumab biosimilar)150毫克凍晶注射劑藥證",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6589&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-20T21:09:35+08:00",
+    "industries": []
+  },
+  {
+    "id": "77fcd4b3418708fc",
+    "title": "7827 漢康-KY創｜代子公司FBD Biologics Limited公告，向中國大陸國家藥 品監督管理局(NMPA)藥品審評中心(CDE)提出HCB101併用",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7827&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-20T22:09:13+08:00",
+    "industries": []
   },
   {
     "id": "6da5de0024bdf6df",
@@ -1188,6 +1228,14 @@
     "industries": []
   },
   {
+    "id": "4cd37b489141fe8a",
+    "title": "公告本公司美國道瓊期貨、美國標普500期貨、美國那斯達克100期貨及美國費城半導體期貨2026年12月契約最後結算價",
+    "url": "https://www.taifex.com.tw/cht/5/futIndxFSP?commodityIds=27&commodityIds=28&commodityIds=33&commodityIds=39&start_year=2025&start_month=12&end_year=2026&end_month=12",
+    "source": "期交所·公告",
+    "published_at": "2026-12-21T09:03:05+08:00",
+    "industries": []
+  },
+  {
     "id": "60b810c092be77f6",
     "title": "公告調整本公司美時期貨(SAF)保證金適用比例，請查照。",
     "url": "https://www.taifex.com.tw/cht/11/newsDetail?newsType=1&idx=17588",
@@ -1201,14 +1249,6 @@
     "url": "https://www.taifex.com.tw/cht/5/optIndxFSP?commodityIds=2&start_year=2025&start_month=12&end_year=2026&end_month=12",
     "source": "期交所·公告",
     "published_at": "2026-12-18T13:50:20+08:00",
-    "industries": []
-  },
-  {
-    "id": "44e7e3b2eccd8ad0",
-    "title": "轉送主管機關有關華僑及外國人投資證券管理辦法第17條及第18條規定之令1則如附件，請查照。",
-    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/台期交字第1150004041號函.pdf",
-    "source": "期交所·公告",
-    "published_at": "2026-12-18T09:33:07+08:00",
     "industries": []
   },
   {
