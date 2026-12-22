@@ -1,5 +1,127 @@
 [
   {
+    "id": "5ec671eafe694593",
+    "title": "[新聞] 黃仁勳年末致員工信再致歉！承諾不懈努力",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797895749.A.3D7.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-22T07:29:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "3a94022d6c7f64c1",
+    "title": "[新聞] 微軟執行長示警 防駭像永久課稅",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797872385.A.DE8.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-22T00:59:45+08:00",
+    "industries": []
+  },
+  {
+    "id": "34dc041587a8eacd",
+    "title": "[標的] 3481 群創",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797870417.A.250.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-22T00:26:57+08:00",
+    "industries": []
+  },
+  {
+    "id": "fec3666ba93622cd",
+    "title": "[新聞] 桃園新創會參訪 揚秦 「麥味登、炸鷄大",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797868063.A.467.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T23:47:43+08:00",
+    "industries": []
+  },
+  {
+    "id": "729d991150911e0f",
+    "title": "[情報] OpenAI 發佈會設計ASIC的新模型：ADA",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797868054.A.BAA.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T23:47:34+08:00",
+    "industries": []
+  },
+  {
+    "id": "062ab4d2e713f65f",
+    "title": "[標的] 如果用槓桿賺0056高股息利差",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797865869.A.3B1.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T23:11:09+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "823f31d77812fa56",
+    "title": "[新聞] 26年前專家最看好的「這檔股票」今下市！",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797865698.A.6F3.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T23:08:18+08:00",
+    "industries": []
+  },
+  {
+    "id": "c3b1852485ec141f",
+    "title": "[新聞] 美國出口管制加劇！中國AI股先飆漲後暴跌",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797865309.A.B1C.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T23:01:49+08:00",
+    "industries": []
+  },
+  {
+    "id": "9cc8d6163c4d77bb",
+    "title": "[新聞] 陳嘉偉突曬「放空13檔」喊不怕人看！台股",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797865119.A.E4A.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T22:58:39+08:00",
+    "industries": []
+  },
+  {
+    "id": "041f79b9e80a28a7",
+    "title": "[情報] 6214精誠 轉讓持股超過½ 董事謝金河解任",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797862537.A.3AA.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T22:15:37+08:00",
+    "industries": []
+  },
+  {
+    "id": "e7c61ae19b7d3980",
+    "title": "[新聞] 資料中心空汙有多驚人？SpaceX專用電廠排",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797862272.A.61A.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T22:11:12+08:00",
+    "industries": []
+  },
+  {
+    "id": "7de6523655de5324",
+    "title": "[新聞] Anthropic資料中心工地結構坍塌！外媒：",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797861524.A.E25.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T21:58:44+08:00",
+    "industries": []
+  },
+  {
+    "id": "23f955165cc86dac",
+    "title": "[新聞] 放空被罵爆！陳嘉偉YouTube遭檢舉下架 本人嗆：收",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797861172.A.69B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T21:52:52+08:00",
+    "industries": []
+  },
+  {
+    "id": "8583f3bd4b3a7dd8",
+    "title": "[新聞] 又暴走！AI代理「辦婚禮還有女兒」OpenAI",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797861151.A.053.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T21:52:31+08:00",
+    "industries": []
+  },
+  {
+    "id": "1e6a1c63fc192fdd",
+    "title": "[新聞] Anthropic市值飆破2兆美元！超越台積電",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797861039.A.416.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-21T21:50:39+08:00",
+    "industries": []
+  },
+  {
     "id": "5b58193bb4531855",
     "title": "[情報] 115年12月21日信用交易統計",
     "url": "https://www.ptt.cc/bbs/Stock/M.1797858278.A.8FA.html",
@@ -29,142 +151,6 @@
     "url": "https://www.ptt.cc/bbs/Stock/M.1797854595.A.317.html",
     "source": "PTT·Stock",
     "published_at": "2026-12-21T20:03:15+08:00",
-    "industries": []
-  },
-  {
-    "id": "515ccb1a8eeac8a6",
-    "title": "[請益] 第一次指導新手投資有點緊張,求健檢",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797852988.A.AEA.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T19:36:28+08:00",
-    "industries": []
-  },
-  {
-    "id": "a7b3db96872f3c0c",
-    "title": "[情報] 1221 上市櫃股票週轉率排行",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797851153.A.830.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T19:05:53+08:00",
-    "industries": []
-  },
-  {
-    "id": "8d75304d985c2bbf",
-    "title": "Re: [新聞] 群聯搶攻後量子資安商機 揮軍 IP 授權",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797851054.A.8A0.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T19:04:14+08:00",
-    "industries": [
-      "ic-design",
-      "quantum"
-    ]
-  },
-  {
-    "id": "e8eb1001b5170f6f",
-    "title": "[情報] 1221 上市櫃外資投信買超金額排行",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797850706.A.A54.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:58:26+08:00",
-    "industries": []
-  },
-  {
-    "id": "249a38e52e6cc2fe",
-    "title": "[心得] 珍惜生命遠離權證",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797849414.A.D85.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:36:54+08:00",
-    "industries": []
-  },
-  {
-    "id": "0cdfbd30b825f584",
-    "title": "[情報] 3081 聯亞 11月自結:2.31 年增:284%",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797849331.A.F7F.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:35:31+08:00",
-    "industries": []
-  },
-  {
-    "id": "5e00c0debd5b66e0",
-    "title": "[情報] 2026/12/21 注意處置股清單",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797849093.A.2D1.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:31:33+08:00",
-    "industries": []
-  },
-  {
-    "id": "49a08a7b8d850b11",
-    "title": "[情報] 2323 中環賣南亞科1,029張賠10,711,585元",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797849015.A.09C.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:30:15+08:00",
-    "industries": []
-  },
-  {
-    "id": "d5f68ef16ff58f7a",
-    "title": "[情報] 2545 皇翔 賣國巨,聯發科合計約賠3.077億",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797848745.A.570.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T18:25:45+08:00",
-    "industries": []
-  },
-  {
-    "id": "980691d35b60cd86",
-    "title": "[新聞] 英特爾次世代處理器 傳交台積電2奈米製程",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797847071.A.7D8.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T17:57:51+08:00",
-    "industries": [
-      "foundry"
-    ]
-  },
-  {
-    "id": "75385bc2ef8c07c5",
-    "title": "[新聞] 美媒爆料：輝達出口申請竟抄維基 高層稱",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797844734.A.77D.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T17:18:54+08:00",
-    "industries": []
-  },
-  {
-    "id": "6aeb4d7f62f79734",
-    "title": "[情報] 2535 達欣工 清水建設株式會社取得股權",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797843982.A.AAF.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T17:06:22+08:00",
-    "industries": []
-  },
-  {
-    "id": "ec3f0cf3c106c459",
-    "title": "[新聞] 群聯搶攻後量子資安商機 揮軍 IP 授權",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797843424.A.AC2.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T16:57:04+08:00",
-    "industries": [
-      "ic-design",
-      "quantum"
-    ]
-  },
-  {
-    "id": "a4689d42955b8426",
-    "title": "[新聞] 貿聯HPC未見需求減緩，輝達策略轉向反受",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797842750.A.915.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T16:45:50+08:00",
-    "industries": []
-  },
-  {
-    "id": "e66cc2c039273e17",
-    "title": "Re: [請益] 當年網路泡沫一般人有感嗎?",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797841361.A.138.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T16:22:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "a391f10922799767",
-    "title": "Re: [新聞] 楊立昆帶頭喊出「DeClaude」，Anthropic封鎖AI研發，把",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797841248.A.772.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-21T16:20:48+08:00",
     "industries": []
   },
   {
