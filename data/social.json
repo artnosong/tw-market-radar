@@ -1,10 +1,102 @@
 [
   {
-    "id": "ea8be18bad2fc7ad",
-    "title": "Re: [請益] 美國這次禁半導體生產設備",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797991308.A.497.html",
+    "id": "dce36474b383b06b",
+    "title": "Re: [新聞] 伊朗無人機中搜出「輝達晶片」！",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797998651.A.232.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-23T10:01:48+08:00",
+    "published_at": "2026-12-23T12:04:11+08:00",
+    "industries": []
+  },
+  {
+    "id": "06b0cc7d5c4b3dac",
+    "title": "[新聞] Anthropic發布抗量子運算研究報告 比特",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797997953.A.FB6.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T11:52:33+08:00",
+    "industries": [
+      "quantum"
+    ]
+  },
+  {
+    "id": "e39dfc1c7e7848ee",
+    "title": "[新聞] 國安基金首次護盤慘虧500億元？操盤手親",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797997707.A.A7E.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T11:48:27+08:00",
+    "industries": []
+  },
+  {
+    "id": "3f9822a5533e823d",
+    "title": "[新聞] 「全台股ETF」明年要來了！ 確定不配息",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797995959.A.97B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T11:19:19+08:00",
+    "industries": []
+  },
+  {
+    "id": "338d3072117c68d1",
+    "title": "[新聞] 晶片管制連累台股跌超千點 撐盤王者曝",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797995702.A.5AE.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T11:15:02+08:00",
+    "industries": []
+  },
+  {
+    "id": "75e6c4089e7b9fc2",
+    "title": "[新聞] 台股挫逾千點！38K關卡失守 5、10日線全",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797994612.A.1D5.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:56:52+08:00",
+    "industries": []
+  },
+  {
+    "id": "97a480d66ae6496e",
+    "title": "Re: [請益] 美國這次禁半導體生產設備",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797994543.A.1ED.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:55:43+08:00",
+    "industries": []
+  },
+  {
+    "id": "7eef48fc3fe9bd1a",
+    "title": "[新聞] AI引爆搶產能大戰！ 大摩揭MLCC、ABF載板",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797993779.A.456.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:42:59+08:00",
+    "industries": [
+      "pcb"
+    ]
+  },
+  {
+    "id": "56427aae36d23eb6",
+    "title": "[新聞] 伊朗無人機中搜出「輝達晶片」！",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797993660.A.BC4.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:41:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "6f85b92beac809ac",
+    "title": "[心得] 我恐慌了，但我相信台灣",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797992751.A.0E0.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:25:51+08:00",
+    "industries": []
+  },
+  {
+    "id": "108facd3d74858df",
+    "title": "Re: [新聞] 美股早盤／晶片管制法打斷年末行情 費半",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797991986.A.5CD.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:13:06+08:00",
+    "industries": []
+  },
+  {
+    "id": "4637536202dcb1e9",
+    "title": "[新聞] 晶片股跌可能是買進機會？華爾街大多頭：",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1797991890.A.74D.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T10:11:30+08:00",
     "industries": []
   },
   {
@@ -13,62 +105,6 @@
     "url": "https://www.ptt.cc/bbs/Stock/M.1797989087.A.34A.html",
     "source": "PTT·Stock",
     "published_at": "2026-12-23T09:24:47+08:00",
-    "industries": []
-  },
-  {
-    "id": "eabf088077d798e8",
-    "title": "[新聞]黃: NV將打造全球規模最大經常性營收事業",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797987929.A.6C3.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T09:05:29+08:00",
-    "industries": []
-  },
-  {
-    "id": "4020e1a38c73320c",
-    "title": "[新聞] 川普質疑晶片出口管制法案！警告晶片股",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797986427.A.FD8.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T08:40:27+08:00",
-    "industries": []
-  },
-  {
-    "id": "ac3e025f65b3ed87",
-    "title": "[閒聊] 2026/12/23 盤中閒聊",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797985847.A.299.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T08:30:47+08:00",
-    "industries": []
-  },
-  {
-    "id": "2c1f192aa20cbea1",
-    "title": "Re: [標的] 資安 資服 多",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797984579.A.B73.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T08:09:39+08:00",
-    "industries": []
-  },
-  {
-    "id": "7ca560a1e45ad734",
-    "title": "Re: [請益] 資安到底是在漲什麼東西？",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797984018.A.E93.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T08:00:18+08:00",
-    "industries": []
-  },
-  {
-    "id": "f65e2921c2949e63",
-    "title": "[新聞] 美國會通過晶片管制法案！輝達銷陸設限、",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797982114.A.7F6.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T07:28:34+08:00",
-    "industries": []
-  },
-  {
-    "id": "7abcd836831b288d",
-    "title": "[新聞] 輝達信用評等遭降至「AA-」 標普點名2大",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797979099.A.19A.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T06:38:19+08:00",
     "industries": []
   },
   {
