@@ -1,154 +1,170 @@
 [
   {
-    "id": "1b1798bc6fef5745",
+    "id": "6f2e2fd99699876b",
+    "title": "[新聞] 美財長:美中貿易休戰再延半年 至明年7/10",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798068659.A.A7B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-24T07:30:59+08:00",
+    "industries": []
+  },
+  {
+    "id": "99a9c45158192c94",
+    "title": "[請益] 國安基金還在點火GG，是不是要多點火ETF",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798065841.A.F65.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-24T06:44:01+08:00",
+    "industries": []
+  },
+  {
+    "id": "8d747a8eb8ea0714",
+    "title": "Re: [新聞] AI疑慮被誇大了？台積電2董事砸近2640萬",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798059888.A.EAC.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-24T05:04:48+08:00",
+    "industries": []
+  },
+  {
+    "id": "a2090958392b25c7",
+    "title": "Re: [情報] 美國11月核心PCE數據",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798049081.A.A1A.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-24T02:04:41+08:00",
+    "industries": []
+  },
+  {
+    "id": "e033cd38d408d6c6",
+    "title": "[心得] 主力的痕跡",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798045580.A.632.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-24T01:06:20+08:00",
+    "industries": []
+  },
+  {
+    "id": "88d84249a109aac3",
+    "title": "[新聞] 雞排珍奶祭品文之外！ 哲哲捐救護車助桃",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798040792.A.3A5.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T23:46:32+08:00",
+    "industries": []
+  },
+  {
+    "id": "35e0ee1177e9343f",
+    "title": "[新聞] 台股第4季回檔藏契機 瀚亞投信：掌握 20",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798039594.A.A8A.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T23:26:34+08:00",
+    "industries": []
+  },
+  {
+    "id": "7ef194e98a031e44",
+    "title": "[新聞] SpaceX締造歷史！首度完整回收火箭 馬斯",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798039574.A.F2B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T23:26:14+08:00",
+    "industries": []
+  },
+  {
+    "id": "b1900ba610f03528",
+    "title": "[新聞] 陳嘉偉喊「敢拉起來大逆不道」！今放空台",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798038444.A.346.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T23:07:24+08:00",
+    "industries": []
+  },
+  {
+    "id": "291b68026069b047",
+    "title": "[情報] 1101 台泥 12/24起庫藏股43,000張",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798036621.A.59F.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T22:37:01+08:00",
+    "industries": []
+  },
+  {
+    "id": "11b46299f3c3ee36",
+    "title": "[新聞] 傷敵一千、自損八百？美國《MATCH法案》",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798036357.A.6BD.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T22:32:37+08:00",
+    "industries": []
+  },
+  {
+    "id": "fb5a8a5755bb4af2",
+    "title": "[新聞] 紐時：SpaceX 成輝達最大客戶 包辦明年1/",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798035592.A.833.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T22:19:52+08:00",
+    "industries": []
+  },
+  {
+    "id": "9687df8e25c913d4",
+    "title": "[新聞] 國安基金闢謠：9次護盤均獲利 合計繳庫66",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798035096.A.59F.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T22:11:36+08:00",
+    "industries": []
+  },
+  {
+    "id": "ac6a4bcc60829611",
+    "title": "[新聞] 美國11月核心PCE超預期年升3.4% 市場仍押",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798033745.A.AF1.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T21:49:05+08:00",
+    "industries": []
+  },
+  {
+    "id": "e5b5245b2fdcc546",
+    "title": "[情報] 美國11月核心PCE數據",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798033386.A.3C9.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-23T21:43:06+08:00",
+    "industries": []
+  },
+  {
+    "id": "922f1380dac01a61",
     "title": "Re: [請益] 美國這次禁半導體生產設備",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798012194.A.598.html",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798033234.A.756.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-23T15:49:54+08:00",
+    "published_at": "2026-12-23T21:40:34+08:00",
     "industries": []
   },
   {
-    "id": "c7e60ff8fffa3aca",
-    "title": "[新聞] 黃仁勳發年終員工信 輝達 2027 要從地球",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798011813.A.40D.html",
+    "id": "748f5508ac8411e2",
+    "title": "[情報] 115年12月23日信用交易統計",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798033113.A.BB1.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-23T15:43:33+08:00",
+    "published_at": "2026-12-23T21:38:33+08:00",
     "industries": []
   },
   {
-    "id": "b7000624ca5c540d",
-    "title": "[新聞] 評估機構稱AI代理說謊作弊 程度比Anthro",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798011519.A.C20.html",
+    "id": "c90b21c86eb761a2",
+    "title": "[請益] 為什麼今天的台玻融券新增大於平盤以上",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798032938.A.9FA.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-23T15:38:39+08:00",
+    "published_at": "2026-12-23T21:35:38+08:00",
     "industries": []
   },
   {
-    "id": "eb05e3c481a01a5e",
-    "title": "[情報] 115年12月23日 三大法人買賣金額統計表",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798009834.A.93C.html",
+    "id": "b4ac1ecc06f5fd7a",
+    "title": "[情報] 台股距今年高點跌幅前30名（YTD+已還原分割）",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798032108.A.BED.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-23T15:10:34+08:00",
+    "published_at": "2026-12-23T21:21:48+08:00",
     "industries": []
   },
   {
-    "id": "b3c28db44fabcc4b",
-    "title": "[創作] 不要再叫我All In",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798009376.A.C11.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T15:02:56+08:00",
+    "id": "72b7eca89588fa0c",
+    "title": "[討論] 美國的晶片管制法案",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798047996.A.7E8.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-24T01:46:36+08:00",
     "industries": []
   },
   {
-    "id": "6b3e776f4d96efdc",
-    "title": "[情報] 1223 上市投信買賣超排行",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798009183.A.E0E.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:59:43+08:00",
-    "industries": []
-  },
-  {
-    "id": "8d82bec66708a37a",
-    "title": "[新聞] AI疑慮被誇大了？台積電2董事砸近2640萬",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798008593.A.1B6.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:49:53+08:00",
-    "industries": []
-  },
-  {
-    "id": "b7fa55134053f698",
-    "title": "[新聞] 謝金河：台股命運與輝達同步 最壞的已經",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798007473.A.B61.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:31:13+08:00",
-    "industries": []
-  },
-  {
-    "id": "02e01fdba84eeebe",
-    "title": "[新聞] 國安基金翻倍過關 陳冲重砲轟：不該擴編",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798007442.A.109.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:30:42+08:00",
-    "industries": []
-  },
-  {
-    "id": "7a14901dae4855b2",
-    "title": "Re: [新聞] 快訊／國安基金護盤銀彈增至1兆元！",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798007441.A.8B9.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:30:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "c5ea62d1f0de402a",
-    "title": "[新聞]墨西哥擬轉嫁台廠AI晶片順差 經部:恐不符",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798006778.A.D43.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:19:38+08:00",
-    "industries": []
-  },
-  {
-    "id": "5698bdbf9c376afe",
-    "title": "[創作] 演員-薛之謙",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798006541.A.3D2.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:15:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "9cfeae5291eda146",
-    "title": "[新聞] 藥華藥連二漲衝1425元！營收持續創高",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798005663.A.ED3.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:01:03+08:00",
-    "industries": []
-  },
-  {
-    "id": "88b2d436b36470ab",
-    "title": "[閒聊] 2026/12/23 盤後閒聊",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798005613.A.885.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T14:00:13+08:00",
-    "industries": []
-  },
-  {
-    "id": "5cb6033edba47163",
-    "title": "[新聞] 「最近感覺像被公車撞」黃仁勳親曝輝達已",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798005177.A.7A0.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T13:52:57+08:00",
-    "industries": []
-  },
-  {
-    "id": "0f3eb0a0e7254d24",
-    "title": "[心得] 自建AI分析年末美股交易報告",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798003840.A.497.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T13:30:40+08:00",
-    "industries": []
-  },
-  {
-    "id": "9505917d65fbc79a",
-    "title": "[新聞] 快訊／國安基金護盤銀彈增至1兆元！",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798002371.A.501.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T13:06:11+08:00",
-    "industries": []
-  },
-  {
-    "id": "14d9bf3c152935c6",
-    "title": "[請益] 普發現金改成普發etf會如何?",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798002216.A.1F0.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T13:03:36+08:00",
-    "industries": []
-  },
-  {
-    "id": "dce36474b383b06b",
-    "title": "Re: [新聞] 伊朗無人機中搜出「輝達晶片」！",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1797998651.A.232.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-23T12:04:11+08:00",
+    "id": "446a54f7744ac223",
+    "title": "[討論] 同事聚餐酒駕",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798030003.A.210.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-23T20:46:43+08:00",
     "industries": []
   },
   {
@@ -165,54 +181,6 @@
     "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797853490.A.AB7.html",
     "source": "PTT·Tech_Job",
     "published_at": "2026-12-21T19:44:50+08:00",
-    "industries": []
-  },
-  {
-    "id": "939eb0f422bcd566",
-    "title": "[請益] 穿著無塵服脖子聳肩請益",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797787684.A.03F.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-21T01:28:04+08:00",
-    "industries": []
-  },
-  {
-    "id": "4e267d63c316a11a",
-    "title": "[討論] 華碩尾牙宣布加碼",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797782349.A.CF0.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-20T23:59:09+08:00",
-    "industries": []
-  },
-  {
-    "id": "e3928f8ae636c0c5",
-    "title": "[討論] 尾牙地點辦在外縣市的交通車費用",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797776900.A.D71.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-20T22:28:20+08:00",
-    "industries": []
-  },
-  {
-    "id": "b2236373c479de16",
-    "title": "[新聞] 高通全球裁員！中國區7%員工受波及 Q4手",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797770055.A.0AE.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-20T20:34:15+08:00",
-    "industries": []
-  },
-  {
-    "id": "da73af0051e4522a",
-    "title": "Fw: [台北] 台大生醫研究團隊－專任計畫行政助理",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797760206.A.D4E.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-20T17:50:06+08:00",
-    "industries": []
-  },
-  {
-    "id": "82c4c4b7d829218c",
-    "title": "[問卷] 心理學/工作價值觀研究 抽現金/超商禮券",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1797757861.A.D6D.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-20T17:11:01+08:00",
     "industries": []
   }
 ]
