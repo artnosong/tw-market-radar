@@ -1,5 +1,47 @@
 [
   {
+    "id": "6848ac32a0054d70",
+    "title": "[新聞] 麥肯錫報告：台灣半導體優勢不只工時長，",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798257390.A.416.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-26T11:56:30+08:00",
+    "industries": []
+  },
+  {
+    "id": "6297a84539f0f392",
+    "title": "[新聞] 中國掃地機器人巨頭追覓擴張失利 京東出",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798256797.A.527.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-26T11:46:37+08:00",
+    "industries": [
+      "robotics"
+    ]
+  },
+  {
+    "id": "e47d4a6bab64ea3d",
+    "title": "Re: [新聞] 「民主黨是一群笨蛋」威剛董座：美晶片管",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798255509.A.487.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-26T11:25:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "99dc4589a2ea689f",
+    "title": "Re: [情報] 星際之門美國國內園區(2026年11月)",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798252998.A.CA1.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-26T10:43:18+08:00",
+    "industries": []
+  },
+  {
+    "id": "c30bde3e54a925ff",
+    "title": "[新聞] 美晶片出口管制 分析：中國DUV製造技術",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798252030.A.DD8.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-26T10:27:10+08:00",
+    "industries": []
+  },
+  {
     "id": "e6ab87893e396cdb",
     "title": "Re: [新聞] 美國國會鐵了心嚴管晶片技術 擬納台",
     "url": "https://www.ptt.cc/bbs/Stock/M.1798235414.A.E72.html",
@@ -82,64 +124,12 @@
     "industries": []
   },
   {
-    "id": "19828ce7ccb21f3f",
-    "title": "[新聞] 反駁砍單 中際旭創2027續擴產",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798201325.A.D27.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T20:22:05+08:00",
-    "industries": []
-  },
-  {
     "id": "a43c1f4e46b27e59",
     "title": "[新聞] 分析：兩大因素衝擊 中國AI產業深陷陰霾",
     "url": "https://www.ptt.cc/bbs/Stock/M.1798196578.A.A00.html",
     "source": "PTT·Stock",
     "published_at": "2026-12-25T19:02:58+08:00",
     "industries": []
-  },
-  {
-    "id": "fe6bae48a4a0ba6e",
-    "title": "[新聞] 特斯拉獲德國批准收購埃馬克機床資產 人",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798195370.A.406.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T18:42:50+08:00",
-    "industries": [
-      "ev"
-    ]
-  },
-  {
-    "id": "4136350ddad14013",
-    "title": "[新聞] ASML爭取維修中國設備及個案許可",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798191764.A.28D.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T17:42:44+08:00",
-    "industries": []
-  },
-  {
-    "id": "e302466a463d82f7",
-    "title": "[新聞] 宣布了！郭哲榮曝發雞排+珍奶時間 看好台",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798185482.A.CDF.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T15:58:02+08:00",
-    "industries": []
-  },
-  {
-    "id": "9112279dc3b353a3",
-    "title": "[新聞] 技嘉喊明年業績高成長 庫存流動無須擔憂",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798184006.A.501.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T15:33:26+08:00",
-    "industries": []
-  },
-  {
-    "id": "3812eba96ebe906f",
-    "title": "[情報] 12/25 本週 SCFI 指數 +1.79%",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798183828.A.A15.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-25T15:30:28+08:00",
-    "industries": [
-      "shipping"
-    ]
   },
   {
     "id": "f56551480e33a35a",
