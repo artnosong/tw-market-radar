@@ -1,19 +1,40 @@
 [
   {
-    "id": "20bf4f1e4e864331",
-    "title": "6531 愛普*｜公告本公司董事會決議取得有價證券",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6531&t=mops",
+    "id": "a20c391a593ff15a",
+    "title": "1590 亞德客-KY｜代子公司亞德客(中國)有限公司公告處分人民幣計價之銀行可轉讓定期存單",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1590&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-25T09:11:08+08:00",
+    "published_at": "2026-12-26T10:35:51+08:00",
+    "industries": [
+      "robotics"
+    ]
+  },
+  {
+    "id": "33234ee2099581c2",
+    "title": "2248 華勝-KY｜公開發行公司或其子公司新增資金貸與金額 達新臺幣一千萬元以上且達該公開發行公司 最近期財務報表淨值百分之二以上者",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2248&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-26T11:14:53+08:00",
     "industries": []
   },
   {
-    "id": "5678e4bd51df5bab",
-    "title": "4169 泰宗｜代子公司TCM Life Science Inc.公告，向美國食品藥物 管理局(FDA)提出U101之第三期臨床試驗申請(IND)",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4169&t=mops",
+    "id": "7fc3deac0426d88f",
+    "title": "2731 雄獅｜說明本公司資安事件之處理及因應",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2731&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-25T10:19:42+08:00",
+    "published_at": "2026-12-26T13:31:16+08:00",
     "industries": []
+  },
+  {
+    "id": "32a10594452cd9ed",
+    "title": "3006 晶豪科｜本公司網路資訊安全事件說明",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3006&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-26T15:18:42+08:00",
+    "industries": [
+      "dram",
+      "hbm"
+    ]
   },
   {
     "id": "6da5de0024bdf6df",
