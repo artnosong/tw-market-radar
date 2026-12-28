@@ -40,7 +40,7 @@
     "title": "3489 長耀地產｜公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2月3日",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3489&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-26T07:00:03+08:00",
+    "published_at": "2026-12-27T07:00:02+08:00",
     "industries": []
   },
   {
@@ -48,7 +48,7 @@
     "title": "6474 維夫拉克控股｜公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月15日",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6474&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-26T07:00:03+08:00",
+    "published_at": "2026-12-27T07:00:02+08:00",
     "industries": []
   },
   {
@@ -56,15 +56,7 @@
     "title": "6870 騰雲｜公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6870&t=mops",
     "source": "櫃買·重大訊息",
-    "published_at": "2026-12-26T07:00:03+08:00",
-    "industries": []
-  },
-  {
-    "id": "d9a76569d43a6df5",
-    "title": "4924 欣厚-KY｜本公司自辦之法人說明會，說明115年第三季營運成果",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4924&t=mops",
-    "source": "櫃買·重大訊息",
-    "published_at": "2026-12-26T17:18:51+08:00",
+    "published_at": "2026-12-27T07:00:02+08:00",
     "industries": []
   },
   {
@@ -1187,6 +1179,46 @@
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6924&t=rev",
     "source": "證交所·月營收",
     "published_at": "2026-12-17T00:00:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "9f8c391776f8aff7",
+    "title": "公告116年第1季「股票選擇權交易獎勵活動」辦法",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/公告116Q1股票選擇權交易獎勵活動辦法.pdf",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T16:09:24+08:00",
+    "industries": []
+  },
+  {
+    "id": "b424f2c6ee866f7f",
+    "title": "公告116年第1季「臺灣中型100期貨交易獎勵活動」辦法",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/公告116Q1臺灣中型100期貨交易獎勵活動辦法.pdf",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T16:07:13+08:00",
+    "industries": []
+  },
+  {
+    "id": "355099577b2ab566",
+    "title": "公告116年第1季「美國費城半導體期貨及半導體30期貨交易獎勵活動」辦法",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/公告116Q1費城半導體期貨及半導體30期貨交易獎勵活動辦法.pdf",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T16:04:22+08:00",
+    "industries": []
+  },
+  {
+    "id": "ec4afe5d734b472a",
+    "title": "公告更新期貨商得受託從事期貨交易之國外期貨交易契約",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/函_公告(1).pdf",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T15:34:20+08:00",
+    "industries": []
+  },
+  {
+    "id": "532376cc0222308f",
+    "title": "公告本公司臺指選擇權週五到期契約(契約代號:202612F4)最後結算價",
+    "url": "https://www.taifex.com.tw/cht/5/optIndxFSP?commodityIds=2&start_year=2025&start_month=12&end_year=2026&end_month=12",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T13:48:07+08:00",
     "industries": []
   }
 ]
