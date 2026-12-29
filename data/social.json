@@ -1,5 +1,63 @@
 [
   {
+    "id": "2fd900f228e4e2ad",
+    "title": "Re: [標的] 築間 空到下市",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798509781.A.66E.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T10:03:01+08:00",
+    "industries": []
+  },
+  {
+    "id": "1a6c45ee1f459d28",
+    "title": "[新聞] 影／古巴總統親赴美國大使館前抗議！嗆聲",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798509094.A.90C.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T09:51:34+08:00",
+    "industries": []
+  },
+  {
+    "id": "ed104b8273dc2004",
+    "title": "[新聞] 明年全尺寸都漲價！「矽晶圓大廠」獲高",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798508409.A.0CB.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T09:40:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "edb0eb4462b6f557",
+    "title": "Re: [新聞] 中國50銀企平安夜遇駭 有業者被盜數百萬",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798506338.A.ABA.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T09:05:38+08:00",
+    "industries": []
+  },
+  {
+    "id": "4a5807bfd5eeddd5",
+    "title": "[新聞] 下一代HBM開戰！SK海力士明年推3D堆疊DRA",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798505379.A.AE7.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T08:49:39+08:00",
+    "industries": []
+  },
+  {
+    "id": "03b47498d84f761d",
+    "title": "[閒聊] 2026/12/29 盤中閒聊",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798504203.A.7A8.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T08:30:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "dbd5226f23cd3a5e",
+    "title": "[新聞] 成熟製程代工下季漲兩成 力積電、聯電坐",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798503784.A.616.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-29T08:23:04+08:00",
+    "industries": [
+      "foundry"
+    ]
+  },
+  {
     "id": "80b364ffdfe4c644",
     "title": "[新聞] 美國國防部將長鑫儲存移出1260H清單",
     "url": "https://www.ptt.cc/bbs/Stock/M.1798493384.A.E00.html",
@@ -16,14 +74,6 @@
     "industries": [
       "robotics"
     ]
-  },
-  {
-    "id": "d6ffea0efed35c87",
-    "title": "Re: [標的] 築間 空到下市",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798483245.A.130.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T02:40:45+08:00",
-    "industries": []
   },
   {
     "id": "39aa730804273586",
@@ -90,27 +140,11 @@
     "industries": []
   },
   {
-    "id": "7594aa4b563e685b",
-    "title": "[情報] 115年12月28日信用交易統計",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798464304.A.2FC.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-28T21:25:04+08:00",
-    "industries": []
-  },
-  {
-    "id": "aba40cb7308330f5",
-    "title": "[新聞] 禾伸堂現增訂價每股235元折價24.5%",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798463417.A.E2B.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-28T21:10:17+08:00",
-    "industries": []
-  },
-  {
-    "id": "04467759a8bdb664",
-    "title": "[情報] 美國: 所有古巴的美國公民請就地避難。",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798463004.A.805.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-28T21:03:24+08:00",
+    "id": "63be13a6cdc33634",
+    "title": "Re: [心得] 致敬即將消失的軟體工程師",
+    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798509343.A.61A.html",
+    "source": "PTT·Tech_Job",
+    "published_at": "2026-12-29T09:55:43+08:00",
     "industries": []
   },
   {
@@ -127,14 +161,6 @@
     "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798350886.A.53B.html",
     "source": "PTT·Tech_Job",
     "published_at": "2026-12-27T13:54:46+08:00",
-    "industries": []
-  },
-  {
-    "id": "b1d9af53e0583898",
-    "title": "Re: [心得] 致敬即將消失的軟體工程師",
-    "url": "https://www.ptt.cc/bbs/Tech_Job/M.1798339379.A.0D2.html",
-    "source": "PTT·Tech_Job",
-    "published_at": "2026-12-27T10:42:59+08:00",
     "industries": []
   }
 ]
