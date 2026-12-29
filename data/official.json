@@ -1,38 +1,943 @@
 [
   {
-    "id": "941f6bf1f876fef6",
-    "title": "6873 泓德能源｜公告本公司法人董事改派代表人",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6873&t=mops",
+    "id": "4c5761a66ebe884c",
+    "title": "2344 華邦電｜本公司資通安全事故之說明",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2344&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-27T11:19:36+08:00",
+    "published_at": "2026-12-28T00:00:00+08:00",
     "industries": [
-      "ess"
+      "dram",
+      "nand"
     ]
   },
   {
-    "id": "d13dedf21d9cc210",
-    "title": "1522 堤維西｜公告本公司及子公司Beste Motor Co., Ltd.與 VarrocCorp Holding BV 及Varroc Engineer",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1522&t=mops",
+    "id": "c6b72caa7ac6bc4a",
+    "title": "3596 智易｜澄清媒體報導",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3596&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-27T20:09:02+08:00",
+    "published_at": "2026-12-28T10:21:43+08:00",
     "industries": []
   },
   {
-    "id": "61ce52dc560dba14",
-    "title": "3037 欣興｜(補充115/10/13公告)本公司收到桃園市政府勞動檢查處 准予復工通知函",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3037&t=mops",
+    "id": "d22e9dc41161553d",
+    "title": "6515 穎崴｜澄清媒體報導",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6515&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-27T21:13:44+08:00",
+    "published_at": "2026-12-28T11:02:55+08:00",
+    "industries": [
+      "atp"
+    ]
+  },
+  {
+    "id": "6b81d9f1cf139b19",
+    "title": "2351 順德｜澄清12/25經濟日報對本公司之新聞報導",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2351&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T11:04:53+08:00",
+    "industries": []
+  },
+  {
+    "id": "b16e694a2396f361",
+    "title": "2423 固緯｜固緯電子受邀參加台新證券舉辦之線上法說會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2423&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T11:23:28+08:00",
+    "industries": []
+  },
+  {
+    "id": "f04a42b3832dbc57",
+    "title": "3045 台灣大｜說明經濟日報相關報導",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3045&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T11:29:08+08:00",
+    "industries": []
+  },
+  {
+    "id": "bc98940d23fd5e9d",
+    "title": "5285 界霖｜澄清115年12月26日經濟日報B01報導之新聞內容",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5285&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T11:32:53+08:00",
+    "industries": []
+  },
+  {
+    "id": "caec0132526c6785",
+    "title": "2247 汎德永業｜公告本公司汎德台北、汎德台中、汎德台南及汎德高雄 分公司分別與汎德股份有限公司簽訂經銷商合約書",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2247&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T11:35:30+08:00",
+    "industries": []
+  },
+  {
+    "id": "51329a604336d1eb",
+    "title": "2524 京城｜說明三地開發地產公司(1438)於12月24日法說會中與本公司合作 開發個案內容",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2524&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T12:47:56+08:00",
+    "industries": []
+  },
+  {
+    "id": "0dc7e95e21b78ce1",
+    "title": "4977 眾達-KY｜本公司受邀參加凱基證券舉辦之法人說明會。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4977&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T13:32:56+08:00",
+    "industries": [
+      "optical"
+    ]
+  },
+  {
+    "id": "d51d31c3a7aa2f65",
+    "title": "1316 上曜｜公告本公司國內第六次有擔保轉換公司債受託人異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1316&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T13:45:17+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "73ae02b1032b120e",
+    "title": "4414 如興｜本公司受邀參加福邦證券舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4414&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T13:46:44+08:00",
+    "industries": []
+  },
+  {
+    "id": "01c2ffd6aa8a6df2",
+    "title": "2305 全友｜代重要子公司全友電腦科技(吳江)有限公司公告董事會 通過總經理委任案",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2305&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T13:58:12+08:00",
+    "industries": []
+  },
+  {
+    "id": "2ba2299de8dd7eb7",
+    "title": "1538 正峰｜公告本公司副總經理、代理發言人異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1538&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:00:45+08:00",
+    "industries": []
+  },
+  {
+    "id": "d7f95775cb237a83",
+    "title": "2327 國巨*｜代子公司國益控股(蓋曼)有限公司公告 董事會決議盈餘分配",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2327&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:11:59+08:00",
+    "industries": []
+  },
+  {
+    "id": "a8fae07f786bf8a4",
+    "title": "2515 中工｜本公司受邀參加統一證券舉辦之線上法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2515&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:12:37+08:00",
+    "industries": []
+  },
+  {
+    "id": "4db8b23a59b78f98",
+    "title": "1444 力麗｜公告資金貸與事宜。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1444&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:15:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "941f6bf1f876fef6",
+    "title": "6873 泓德能源｜公告本公司董事長及總經理異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6873&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:15:13+08:00",
+    "industries": []
+  },
+  {
+    "id": "cdb7e6895f9033b6",
+    "title": "1447 力鵬｜公告資金貸與事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1447&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:20:17+08:00",
+    "industries": []
+  },
+  {
+    "id": "fdda4b4ff11892ac",
+    "title": "3711 日月光投控｜代子公司矽品精密工業(股)公司公告取得廠務工程",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3711&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:29:10+08:00",
+    "industries": [
+      "adv-packaging",
+      "atp",
+      "cowos",
+      "gpu",
+      "hbm"
+    ]
+  },
+  {
+    "id": "a0cb62e3d1dae6e6",
+    "title": "3026 禾伸堂｜本公司訂定115年現金增資認股基準日等相關事宜(補充公告 每股發行價格)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3026&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:30:55+08:00",
+    "industries": []
+  },
+  {
+    "id": "e0a2a3e2290241ae",
+    "title": "2059 川湖｜公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2059&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:32:12+08:00",
+    "industries": []
+  },
+  {
+    "id": "b8276f3b5ab5584c",
+    "title": "2606 裕民｜代重要子公司裕民航運(新加坡)私人有限公司公告 發放現金股利事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2606&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:36:05+08:00",
+    "industries": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "6538d7468ec431ad",
+    "title": "2243 宏旭-KY｜公告本公司董事會決議更換會計師事務所及簽證會計師",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2243&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:43:19+08:00",
+    "industries": []
+  },
+  {
+    "id": "3e06a3d137359ca3",
+    "title": "8478 東哥遊艇｜公告本公司取得使用權資產(續租)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8478&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T14:54:22+08:00",
+    "industries": []
+  },
+  {
+    "id": "30e93c16046b9b5e",
+    "title": "1526 日馳｜本公司將於115年12月29日召開法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1526&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:01:11+08:00",
+    "industries": []
+  },
+  {
+    "id": "4adac3b22551759a",
+    "title": "2412 中華電｜本公司將召開線上法說會說明115年第4季營運成果",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2412&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:02:14+08:00",
+    "industries": [
+      "networking"
+    ]
+  },
+  {
+    "id": "270abc2dc569ea0f",
+    "title": "2885 元大金｜元大金控代子公司元大證券公告向元大銀行原取得使用權資產 租賃範圍調整",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2885&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:04:02+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "7cfd04712563be1d",
+    "title": "2880 華南金｜代子公司華南銀行公告董事會決議解散其子公司華南國際 租賃股份有限公司",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2880&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:08:06+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "de0d753ff4367b51",
+    "title": "7901 大大寬頻｜公告本公司上市掛牌首五個營業日穩定價格操作結果",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7901&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:10:15+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "dcd6536f46e57e7b",
+    "title": "6272 驊陞｜代子公司江蘇驊盛車用電子(股)公司公告董事會決議召開2027年 第1次臨時股東大會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6272&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:10:55+08:00",
+    "industries": []
+  },
+  {
+    "id": "0a383203f5f35330",
+    "title": "5531 鄉林｜公告本公司召開法人說明會相關資訊",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5531&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:16:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "8739fa8ed3b66848",
+    "title": "4919 新唐｜(補充公告)本公司115年現金增資之每股發行價格、 委託代收股款銀行及存儲專戶銀行。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4919&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:17:16+08:00",
+    "industries": []
+  },
+  {
+    "id": "f39d7297906f2ef8",
+    "title": "6937 天虹｜本公司限制員工權利新股收回註銷完成實收資本額變更登記事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6937&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:17:56+08:00",
+    "industries": []
+  },
+  {
+    "id": "27ce2df5a0b08e7d",
+    "title": "2612 中航｜代子公司Chinese Maritime Transport (UK) Limited 公告取得有價證券達三億元",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2612&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:18:36+08:00",
+    "industries": []
+  },
+  {
+    "id": "ac73d646c597def9",
+    "title": "8422 可寧衛*｜本公司受邀參加德信證券法⼈說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8422&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:31:41+08:00",
+    "industries": []
+  },
+  {
+    "id": "c395b20cc436f526",
+    "title": "3047 訊舟｜補充公告本公司總經理收到臺灣臺北地方法院刑事判決結果",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3047&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:33:32+08:00",
+    "industries": []
+  },
+  {
+    "id": "a05a4b21114ff3b9",
+    "title": "2498 宏達電｜代子公司宏達通訊有限公司公告向關係人取得使用權資產",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2498&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:33:44+08:00",
+    "industries": []
+  },
+  {
+    "id": "d707e37de37d3d97",
+    "title": "2301 光寶科｜公告本公司本次買回庫藏股達新台幣三億元以上",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2301&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:35:34+08:00",
+    "industries": [
+      "power"
+    ]
+  },
+  {
+    "id": "46ba6ff811e023a1",
+    "title": "6142 友勁｜本公司受邀參加群益金鼎證券舉辦之線上法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6142&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:41:51+08:00",
+    "industries": []
+  },
+  {
+    "id": "048588f2c78010b8",
+    "title": "7689 大鵬科CLMX｜公告本公司法人董事代表人異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7689&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:47:05+08:00",
+    "industries": []
+  },
+  {
+    "id": "1a06ffdae555114e",
+    "title": "6994 富威電力｜公告本公司12月28日董事會之議決事項，未經審計委員會通過， 而經全體董事三分之二以上同意通過者",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6994&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:48:57+08:00",
+    "industries": []
+  },
+  {
+    "id": "3e01e31c4040d517",
+    "title": "1530 亞崴｜本公司受邀參加元大證券舉辦之線上法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1530&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:49:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "3cca6208d16552bd",
+    "title": "7843 英柏得｜公告本公司上市掛牌首五個營業日穩定價格操作結果",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7843&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:53:17+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "f9bfeff55accc166",
+    "title": "2439 美律｜代重要子公司DANNY DYNAMICS LIMITED公告董事會決議盈 餘分配案",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2439&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T15:55:54+08:00",
+    "industries": []
+  },
+  {
+    "id": "0591503d0c5198ae",
+    "title": "5608 四維航｜本公司受邀參加由富邦證券舉辦之法人說明會。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5608&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:00:04+08:00",
+    "industries": []
+  },
+  {
+    "id": "a85800cb1be07ccc",
+    "title": "8105 凌巨｜公告凌巨科技受邀參加元大證券線上法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8105&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:01:39+08:00",
+    "industries": []
+  },
+  {
+    "id": "a956ee73e4e54fc0",
+    "title": "6165 浪凡｜浪凡庫藏股買回達一定標準申報",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6165&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:02:24+08:00",
+    "industries": []
+  },
+  {
+    "id": "6b93d8ffb84ef437",
+    "title": "1723 中碳｜公告本公司副總經理職務異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1723&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:03:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "f93086d4dd631b94",
+    "title": "2038 海光｜代重要子公司証統環保科技(股)公司公告董事會決議通過 興建廠房供出租使用之不動產投資案",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2038&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:03:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "04433777b05e8efa",
+    "title": "4555 氣立｜代重要子公司FULL ASSET GROUP L.L.C. 公告董事會決議發放股利",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4555&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:03:10+08:00",
+    "industries": []
+  },
+  {
+    "id": "88a81177611faf9b",
+    "title": "2204 中華｜代子公司綠捷(股)公司公告承租中華汽車工業(股)公司 一筆使用權資產(提前終止租約)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2204&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:06:13+08:00",
+    "industries": []
+  },
+  {
+    "id": "e2e8c9906960397a",
+    "title": "2646 星宇航空｜公告本公司115年現金增資催繳股款相關事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2646&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:07:32+08:00",
+    "industries": []
+  },
+  {
+    "id": "af2a3e1eaebd789c",
+    "title": "2239 英利-KY｜代子公司長春英利汽車工業股份有限公司依「公開發行公司資金 貸與及背書保證處理準則」第二十二條第一項第三款規定公告",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2239&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:23:09+08:00",
+    "industries": []
+  },
+  {
+    "id": "69055fc559c90f3f",
+    "title": "6605 帝寶｜本公司受邀參加國票綜合證券舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6605&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:25:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "fb6c90ecbcee2be4",
+    "title": "4148 全宇生技-KY｜代子公司SSHF公告董事會決議股利分配",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4148&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:35:22+08:00",
+    "industries": []
+  },
+  {
+    "id": "6e3a993d1b71af09",
+    "title": "2368 金像電｜代重要子公司Goldex Holding Limited公告 董事會決議發放股利事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2368&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:35:49+08:00",
     "industries": [
       "pcb"
     ]
   },
   {
-    "id": "b0cd14221859c3a9",
-    "title": "3432 台端｜依臺灣證券交易所股份有限公司臺證上一字第1121801204 號函辦理",
-    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3432&t=mops",
+    "id": "0525e9e7e1c3b9a8",
+    "title": "4943 康控-KY｜公告本公司召開線上法說會相關資訊",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4943&t=mops",
     "source": "證交所·重大訊息",
-    "published_at": "2026-12-27T22:30:38+08:00",
+    "published_at": "2026-12-28T16:40:41+08:00",
+    "industries": []
+  },
+  {
+    "id": "f87261db6cad3741",
+    "title": "2231 為升｜為升受邀參加康和證券舉辦之線上法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2231&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:42:19+08:00",
+    "industries": [
+      "ev"
+    ]
+  },
+  {
+    "id": "88a92ba29c10d36e",
+    "title": "3673 TPK-KY｜子公司Optera TPK Holding Pte. Ltd.對 子公司TPK Universal Solutions Limited 美元",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3673&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:44:52+08:00",
+    "industries": []
+  },
+  {
+    "id": "32a10594452cd9ed",
+    "title": "3006 晶豪科｜代子公司晶湛投資（股）公司公告取得有價證券",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3006&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:47:57+08:00",
+    "industries": [
+      "dram",
+      "hbm"
+    ]
+  },
+  {
+    "id": "2ee1e960820923d2",
+    "title": "2891 中信金｜代子公司中國信託育樂股份有限公司公告向關係人取得使用權資產",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2891&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:48:32+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "1561f3c69f4461ed",
+    "title": "7788 松川精密｜代重要子公司台興電子企業股份有限公司公告 副總經理異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7788&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:48:49+08:00",
+    "industries": []
+  },
+  {
+    "id": "3e939a71dda01339",
+    "title": "1583 程泰｜本公司受邀參加元大證券舉辦之線上法說會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1583&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:48:54+08:00",
+    "industries": []
+  },
+  {
+    "id": "163f6a073d540026",
+    "title": "2233 宇隆｜公告本公司法人董事改派代表人",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2233&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:50:41+08:00",
+    "industries": []
+  },
+  {
+    "id": "64f479d34777ea65",
+    "title": "1727 中華化｜公告本公司國內第二次無擔保轉換公司債轉換價格調整",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1727&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:52:52+08:00",
+    "industries": []
+  },
+  {
+    "id": "c88b12fd8213d71e",
+    "title": "8411 福貞-KY｜代子公司福建福貞金屬包裝有限公司公告新增背書保證金額達 處理準則第二十五條第一項第三、四款規定辦理公告相關事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8411&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:54:14+08:00",
+    "industries": []
+  },
+  {
+    "id": "180e0eb69ddada65",
+    "title": "2006 東和鋼鐵｜本公司決議出租使用權資產予子公司東鋼鋼結 構(股)公司、東鋼風力發電(股)公司、東鋼營 造工程(股)公司",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2006&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:55:55+08:00",
+    "industries": []
+  },
+  {
+    "id": "b7f433cdd64d4d85",
+    "title": "3311 閎暉｜公告本公司舉辦115年度法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3311&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:58:07+08:00",
+    "industries": []
+  },
+  {
+    "id": "2a4a4e7d6844fe1f",
+    "title": "2025 千興｜公告本公司召開法人說明會相關資訊",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2025&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T16:59:19+08:00",
+    "industries": []
+  },
+  {
+    "id": "2fc44760c01aea96",
+    "title": "1439 雋揚｜公告本公司受邀參加福邦證券舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1439&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:01:02+08:00",
+    "industries": []
+  },
+  {
+    "id": "d1a5b4008ee8ac4b",
+    "title": "2308 台達電｜本公司代子公司Delta International Holding Limited B.V.公告決議召集115年股東臨時會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2308&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:02:13+08:00",
+    "industries": [
+      "ess",
+      "ev",
+      "power",
+      "robotics"
+    ]
+  },
+  {
+    "id": "86ca1ebe9cde0b65",
+    "title": "3543 州巧｜更新本公司向關係人取得不動產使用權資產(每坪租金)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3543&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:02:36+08:00",
+    "industries": []
+  },
+  {
+    "id": "d307a41695899270",
+    "title": "2414 精技｜公告本公司115年度現金增資催繳期間屆滿暨股票發放事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2414&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:03:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "d5925187ac3894c3",
+    "title": "2408 南亞科｜公告本公司取得機器設備",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2408&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:06:21+08:00",
+    "industries": [
+      "dram"
+    ]
+  },
+  {
+    "id": "62be7b73eb23120a",
+    "title": "6464 台數科｜代子公司佳聯有線電視(股)公司依公開發行公司資金貸與及 背書保證處理準則第二十二條第一項第三款規定公告。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6464&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:06:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "7806082f18adaa0e",
+    "title": "2882 國泰金｜代子公司國泰世華銀行公告向霖園公寓大廈管理維護股份有限公司取得使用權資產1筆",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2882&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:08:01+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "c4dc2e6697f27878",
+    "title": "1304 台聚｜公告本公司研發主管異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1304&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:10:37+08:00",
+    "industries": []
+  },
+  {
+    "id": "5460ce474be8a92f",
+    "title": "2474 可成｜公告本公司買回股份金額達新台幣三億元以上",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2474&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:11:01+08:00",
+    "industries": []
+  },
+  {
+    "id": "b3733d890e1eec9a",
+    "title": "2236 百達-KY｜代子公司鏷偉科技(重慶)有限公司公告 現金減資退還股款",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2236&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:11:02+08:00",
+    "industries": []
+  },
+  {
+    "id": "94d177a96437d216",
+    "title": "2362 藍天｜代子公司百腦匯(中國)投資有限公司公告向關係人取得使用權資產 相關事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2362&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:11:07+08:00",
+    "industries": []
+  },
+  {
+    "id": "84d440341bc43d82",
+    "title": "9935 慶豐富｜代子公司慶越責任有限公司公告取得土地使用權資產案(補充公告)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=9935&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:15:36+08:00",
+    "industries": []
+  },
+  {
+    "id": "29fcd06d46ee752a",
+    "title": "5215 科嘉-KY｜代子公司蘇州嘉吉/科德/嘉財/艾普來/百宏/嘉皇/嘉駿 公告一年內累積處分同一有價證券達實收資本額20%",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5215&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:16:15+08:00",
+    "industries": []
+  },
+  {
+    "id": "71fa498ed6ed709b",
+    "title": "2610 華航｜(補充公告114/12/31重大訊息)與華儲公司土地租賃合約續約",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2610&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:16:25+08:00",
+    "industries": []
+  },
+  {
+    "id": "2246e004e0ec8c22",
+    "title": "6923 中台｜本公司受邀參加德信證券法⼈說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6923&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:17:28+08:00",
+    "industries": []
+  },
+  {
+    "id": "5738f7f3351885c1",
+    "title": "3593 力銘｜取消本公司115年12月14日董事會決議115年第1次私募 普通股訂價事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3593&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:17:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "35fea6abdf0a7dc1",
+    "title": "2886 兆豐金｜代本公司之子公司兆豐國際商業銀行補充公告發行 116年度第1期無擔保無到期日非累積次順位金融債券， 發行金額新臺幣壹拾參億柒仟萬元整。",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2886&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:28:26+08:00",
+    "industries": [
+      "finance"
+    ]
+  },
+  {
+    "id": "ff57b42bfeb8ae53",
+    "title": "1229 聯華｜本公司董事會決議參與神達控股股份有限公司現金增資案【補充公告】",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1229&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:29:01+08:00",
+    "industries": []
+  },
+  {
+    "id": "b25add3323f219c3",
+    "title": "6446 藥華藥｜本公司向馬來西亞國家藥品管理局（NPRA）申請新藥 BESREMi（Ropeginterferon alfa-2b）新增適應症，新增 適應症",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6446&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:29:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "484a3dc259e96c93",
+    "title": "4190 佐登-KY｜公告本公司董事會通過審計委員會更名為審計暨風險管理委員會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4190&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:36:06+08:00",
+    "industries": []
+  },
+  {
+    "id": "c20645261c9c0c9d",
+    "title": "2603 長榮｜公告本公司總經理異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2603&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:37:51+08:00",
+    "industries": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "d59c4161eae71595",
+    "title": "5284 jpp-KY｜代重要子公司泰國經寶精密股份有限公司公告 董事會決議期中股利分派案",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5284&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:38:38+08:00",
+    "industries": []
+  },
+  {
+    "id": "05828497ef81c7b2",
+    "title": "3706 神達｜代子公司神雲科技(股)公司公告與關係人取得不動產使用權資產(增加租賃範圍)",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3706&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:41:56+08:00",
+    "industries": []
+  },
+  {
+    "id": "21edd99957068361",
+    "title": "2607 榮運｜公告本公司取得不動產使用權資產",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2607&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:42:40+08:00",
+    "industries": [
+      "shipping"
+    ]
+  },
+  {
+    "id": "ad8665a5bc4193af",
+    "title": "1783 和康生｜本公司受邀參加凱基證券舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1783&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:55:28+08:00",
+    "industries": []
+  },
+  {
+    "id": "747782bd6e51ad1b",
+    "title": "3702 大聯大｜代子公司世平興業(股)公司公告新增資金貸與金額達處理準則 第二十二條第一項第二款及第三款標準",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=3702&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:56:34+08:00",
+    "industries": []
+  },
+  {
+    "id": "b77bdcd0aa4c3eaf",
+    "title": "6191 精成科｜代孫公司怡寬電子(深圳)有限公司公告累計取得及處分有價證券達公告標準",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6191&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T17:58:15+08:00",
+    "industries": []
+  },
+  {
+    "id": "173916a7b1cb2deb",
+    "title": "8487 愛爾達-創｜本公司受邀參加宏遠證券所舉辦之法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=8487&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:00:28+08:00",
+    "industries": []
+  },
+  {
+    "id": "f605c647fcfbedc4",
+    "title": "4934 太極｜公告本公司召開法人說明會",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4934&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:04:42+08:00",
+    "industries": []
+  },
+  {
+    "id": "5f16ef5eda1f961a",
+    "title": "9940 信義｜代子公司安新建築經理股份有限公司公告取得不動產使用權資產",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=9940&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:19:53+08:00",
+    "industries": []
+  },
+  {
+    "id": "a6116383eef89b03",
+    "title": "6781 AES-KY｜代重要子公司Trend Power Technology (Samoa) Co.,Ltd. 公告董事會決議發放現金股利",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6781&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:21:58+08:00",
+    "industries": []
+  },
+  {
+    "id": "43f920507b310774",
+    "title": "2323 中環｜公告本公司取得有價證券",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2323&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:33:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "eebfb8fe19f2569f",
+    "title": "1598 岱宇｜代子公司統一塑膠製品廠股份有限公 司依公開發行公司資金貸與及背書保 證處理準則第25條規定公告事宜",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=1598&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:38:23+08:00",
+    "industries": []
+  },
+  {
+    "id": "368b6ed91cdff3a9",
+    "title": "4958 臻鼎-KY｜代子公司禮鼎半導體科技(深圳)股份有限公司公告取得機器設備",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=4958&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:38:50+08:00",
+    "industries": []
+  },
+  {
+    "id": "a001d6862a5c9c2a",
+    "title": "5522 遠雄｜公告本公司董事會重要決議",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5522&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T18:52:45+08:00",
+    "industries": []
+  },
+  {
+    "id": "826d1101c7c5d04e",
+    "title": "2801 彰銀｜公告本公司財務主管(財務處處長)異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2801&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:00:22+08:00",
+    "industries": []
+  },
+  {
+    "id": "65d38421a3b58775",
+    "title": "2945 三商家購｜說明本公司及子公司資訊安全事件",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2945&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:04:55+08:00",
+    "industries": []
+  },
+  {
+    "id": "15ea511afc27f7d4",
+    "title": "5880 合庫金｜公告本公司發言人異動",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=5880&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:22:03+08:00",
+    "industries": []
+  },
+  {
+    "id": "717565ab0e71ef05",
+    "title": "7749 意騰-KY｜公告本公司115年第1次股東臨時會重要決議事項",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=7749&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:38:43+08:00",
+    "industries": []
+  },
+  {
+    "id": "b64773205140e920",
+    "title": "2545 皇翔｜公告取得有價證券",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2545&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:44:53+08:00",
+    "industries": []
+  },
+  {
+    "id": "2d9d8e59ec03af13",
+    "title": "2023 燁輝｜公告本公司召開重大訊息說明記者會內容",
+    "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=2023&t=mops",
+    "source": "證交所·重大訊息",
+    "published_at": "2026-12-28T19:46:08+08:00",
     "industries": []
   },
   {
@@ -1179,6 +2084,14 @@
     "url": "https://mopsov.twse.com.tw/mops/web/t05st01?co=6924&t=rev",
     "source": "證交所·月營收",
     "published_at": "2026-12-17T00:00:00+08:00",
+    "industries": []
+  },
+  {
+    "id": "d266a42ebcde40d1",
+    "title": "公告116年第1季「黃金類商品交易獎勵活動」辦法",
+    "url": "https://www.taifex.com.tw/file/taifex/CHINESE/11/attach/公告116Q1黃金類商品交易獎勵活動辦法.pdf",
+    "source": "期交所·公告",
+    "published_at": "2026-12-28T16:12:15+08:00",
     "industries": []
   },
   {
