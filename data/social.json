@@ -1,10 +1,46 @@
 [
   {
-    "id": "78a57c2e6497fc78",
-    "title": "Re: [新聞] MyData近46萬戶個資外洩 數發部致歉、明",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798595710.A.AAF.html",
+    "id": "e9cc4e7e8fc0cc63",
+    "title": "[新聞] 東捷資訊搶資安商機 將導入後量子密碼技",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798603606.A.A54.html",
     "source": "PTT·Stock",
-    "published_at": "2026-12-30T09:55:10+08:00",
+    "published_at": "2026-12-30T12:06:46+08:00",
+    "industries": [
+      "quantum"
+    ]
+  },
+  {
+    "id": "7cadde41592c0eec",
+    "title": "[新聞] 資安族群漲停噴出 三財報指標找出長線贏",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798602345.A.FDB.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-30T11:45:45+08:00",
+    "industries": []
+  },
+  {
+    "id": "293bc446430ee23d",
+    "title": "[新聞] 輝達下場拚兆級參數模型 從晶片到散熱",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798601508.A.5C2.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-30T11:31:48+08:00",
+    "industries": [
+      "cooling"
+    ]
+  },
+  {
+    "id": "bf8501d058f9da85",
+    "title": "Re: [新聞] MyData近46萬戶個資外洩 數發部致歉、明",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798600769.A.89B.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-30T11:19:29+08:00",
+    "industries": []
+  },
+  {
+    "id": "d26df7a2f52ef281",
+    "title": "[標的] 持股健檢",
+    "url": "https://www.ptt.cc/bbs/Stock/M.1798599114.A.CD6.html",
+    "source": "PTT·Stock",
+    "published_at": "2026-12-30T10:51:54+08:00",
     "industries": []
   },
   {
@@ -117,46 +153,6 @@
     "url": "https://www.ptt.cc/bbs/Stock/M.1798550326.A.24F.html",
     "source": "PTT·Stock",
     "published_at": "2026-12-29T21:18:46+08:00",
-    "industries": []
-  },
-  {
-    "id": "1f0e087a88f1a15b",
-    "title": "[新聞] AI 變局衝擊波 1／美國晶片法案受害者：",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798548783.A.57C.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T20:53:03+08:00",
-    "industries": []
-  },
-  {
-    "id": "bb3ed52ed2257b56",
-    "title": "[新聞] Anthropic被曝在Claude隱藏掃描軟體！詳",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798546955.A.173.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T20:22:35+08:00",
-    "industries": []
-  },
-  {
-    "id": "4d9a1fdaa8ddbee5",
-    "title": "[新聞] 台股收復3萬8大關！郭哲榮喊「明年上看6",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798546661.A.196.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T20:17:41+08:00",
-    "industries": []
-  },
-  {
-    "id": "8c364694216771d4",
-    "title": "[新聞] 首度揮軍百貨！王品啟動西堤大改版",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798545053.A.DC1.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T19:50:53+08:00",
-    "industries": []
-  },
-  {
-    "id": "64952e6e42daf8ed",
-    "title": "[情報] 2545 皇翔 賣聯發科250張，賠97,921仟元",
-    "url": "https://www.ptt.cc/bbs/Stock/M.1798544945.A.7B0.html",
-    "source": "PTT·Stock",
-    "published_at": "2026-12-29T19:49:05+08:00",
     "industries": []
   },
   {
